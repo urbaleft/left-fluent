@@ -1,0 +1,107 @@
+# ==============================================================================
+# LEFT Fluent — .gitignore (Python 3.12 + Next.js App Router + Cloud / GCP)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Variables de Entorno y Secretos Cloud (NUNCA versionar credenciales)
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# Credenciales locales de Google Cloud / Service Accounts
+# (Exclusiones específicas para NO ignorar package.json, tsconfig.json, manifest.json ni curriculum/*.json)
+*service-account*.json
+*gcp-key*.json
+*credentials*.json
+.gcloud/
+application_default_credentials.json
+
+# ------------------------------------------------------------------------------
+# 2. Backend — Python 3.12 / FastAPI / SQLAlchemy / Testing
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/build/
+develop-eggs/
+backend/dist/
+downloads/
+eggs/
+.eggs/
+backend/lib/
+backend/lib64/
+!frontend/src/lib/
+parts/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Entornos virtuales Python
+.venv/
+venv/
+env/
+ENV/
+
+# Cachés de tipado, linting y pruebas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Caché local temporal de TTS en desarrollo offline
+.local_tts_cache/
+
+# ------------------------------------------------------------------------------
+# 3. Frontend — Next.js / Node.js / TypeScript / PWA
+# ------------------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.js
+
+# Artefactos de compilación Next.js y Turborepo
+.next/
+out/
+.turbo/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+
+# Artefactos autogenerados de Workbox en compilación (si aplica; sw.js propio sí se versiona)
+frontend/public/sw.js.map
+frontend/public/workbox-*.js
+frontend/public/workbox-*.js.map
+
+# Logs de gestores de paquetes
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ------------------------------------------------------------------------------
+# 4. Contenedores, Bases de Datos Locales y Sistema Operativo / IDEs
+# ------------------------------------------------------------------------------
+postgres_data/
+*.sqlite3
+*.db
+*.log
+tmp/
+temp/
+
+# Sistema Operativo e IDEs
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~

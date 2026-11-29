@@ -1,0 +1,1270 @@
+{
+  "cefr_level": "C1",
+  "version": "2.0.0",
+  "nodes": [
+    {
+      "node_slug": "c1-speaking-diplomatic-pushback-01",
+      "cefr_level": "C1",
+      "skill_focus": "speaking",
+      "order_index": 1,
+      "domain": "executive_diplomacy",
+      "title": "Desacuerdo diplomático, mitigación (*hedging*) y límites ejecutivos",
+      "summary_es": "Cuestiona premisas débiles en comités de dirección sin detonar defensividad.\nDomina 'While I see the merit in...', 'push back gently' y 'reservations about'.",
+      "glossary": [
+        {
+          "lexeme": "see the merit in",
+          "meaning_es": "reconocer el valor de una idea",
+          "example_en": "While I see the merit in moving fast, compliance comes first.",
+          "tts_sha256": "c33a07e71f042890a6562a04e68055ba9517368ad845584fbf22ad313552fef8"
+        },
+        {
+          "lexeme": "have reservations about",
+          "meaning_es": "tener reparos / reservas frente a",
+          "example_en": "We have strong reservations about single-sourcing this chip.",
+          "tts_sha256": "8bbf08309b5a6f74e0c9a878b8b752a9065f2d55e3cccd39c30f90384094b3ec"
+        },
+        {
+          "lexeme": "a more viable path",
+          "meaning_es": "una vía más factible",
+          "example_en": "A more viable path would be a phased regional rollout.",
+          "tts_sha256": "9e5352f40bdacd495a17326275b18ed3af114a7718f4131993bc51787175d672"
+        },
+        {
+          "lexeme": "push back on",
+          "meaning_es": "objetar / frenar con criterio",
+          "example_en": "Don't hesitate to push back on unrealistic assumptions.",
+          "tts_sha256": "57a7edec041eb9ac69b59cd02239991a72532d120e7913d6a1c6ff1b7c74d2ff"
+        }
+      ],
+      "grammar_notes_es": [
+        "En nivel C1 el desacuerdo nunca empieza con 'I disagree': concede valor parcial con 'While...' y redirige con condicional atenuado ('would be').",
+        "'Reservations' en plural significa dudas o reparos fundados ('have reservations about + sustantivo/-ing')."
+      ],
+      "missions_es": [
+        "Conceder valor estratégico parcial abriendo con 'While I see the merit in...'",
+        "Expresar reparos técnicos usando 'have reservations about'",
+        "Redirigir la decisión proponiendo 'a more viable path would be...'"
+      ],
+      "writing_prompt_en": "Write a 95-word response to a VP proposing an immediate global price hike: acknowledge the revenue goal using 'While I see the merit in...', voice one reservation, and propose a more viable path.",
+      "exercises": [
+        {
+          "item_id": "c1_n1_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Un director propone lanzar sin pruebas de carga. ¿Cómo objetas con autoridad C1?",
+          "prompt_en": "___ accelerating the launch, skipping stress tests exposes us to severe reputational risk.",
+          "target_lexeme": "While I see the merit in + -ing",
+          "grammar_tag": "c1_diplomatic_concession_opener",
+          "explanation_es": "'While I see the merit in + -ing' valida la intención ejecutiva antes de desmontar el riesgo con datos.",
+          "tts_text": "While I see the merit in accelerating the launch, skipping stress tests exposes us to severe reputational risk.",
+          "tts_sha256": "e93b055383a0512249b99811abd80cf6b34371e2e443ba66b2a01c0a18d07029",
+          "canonical_answer": "While I see the merit in",
+          "accepted_answers": [
+            "While I see the merit in"
+          ],
+          "options": [
+            "While I see the merit in",
+            "Although I give reason to",
+            "Even if is good",
+            "Despite to understand"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n1_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha cómo el CFO expresa reparos serios sin sonar hostil:",
+          "prompt_en": "Frankly, I have serious ___ about locking ourselves into a five-year exclusivity clause.",
+          "target_lexeme": "have reservations about",
+          "grammar_tag": "c1_hedging_reservations",
+          "explanation_es": "'Have reservations about' comunica oposición meditada y profesional en lugar de rechazo impulsivo.",
+          "tts_text": "Frankly, I have serious reservations about locking ourselves into a five-year exclusivity clause.",
+          "tts_sha256": "2e15739a79a6edad3aa9058bc869774d0511b22609ba7e6291358082d56e0f23",
+          "canonical_answer": "reservations",
+          "accepted_answers": [
+            "reservations",
+            "concerns"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Frankly, I have serious ___ about locking ourselves into a five-year exclusivity clause.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n1_ex3",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Eleva este desacuerdo brusco a registro diplomático C1:",
+          "prompt_en": "Your forecast is wrong and too optimistic for Q1.",
+          "target_lexeme": "may be somewhat + adjective",
+          "grammar_tag": "c1_strategic_hedging_modals",
+          "explanation_es": "Despersonaliza ('Our/The forecast' en vez de 'Your') y atenúa con 'may be somewhat' respaldado por evidencia ('given...').",
+          "tts_text": "Our Q1 forecast may be somewhat optimistic given current conversion trends.",
+          "tts_sha256": "692e0007d981013a46fe318f60b0e97c07fced96e7b954d258849d706de324f1",
+          "canonical_answer": "Our Q1 forecast may be somewhat optimistic given current conversion trends.",
+          "accepted_answers": [
+            "Our Q1 forecast may be somewhat optimistic given current conversion trends.",
+            "The Q1 forecast seems slightly optimistic given current trends."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Your forecast is wrong and too optimistic for Q1."
+        },
+        {
+          "item_id": "c1_n1_ex4",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Une una objeción diplomática con una alternativa constructiva:",
+          "prompt_en": "Full localization by Monday isn't realistic; [ ___ ] shipping English and Spanish first would capture 85% of demand.",
+          "target_lexeme": "that said",
+          "grammar_tag": "c1_concise_pivot_that_said",
+          "explanation_es": "'That said,' (versión más ágil y ejecutiva de 'having said that') gira de inmediato hacia la solución.",
+          "tts_text": "Full localization by Monday isn't realistic; that said, shipping English and Spanish first would capture 85% of demand.",
+          "tts_sha256": "e8f0604370c0fd8c61d16568d60e9dc3f780a03b05f27e641293887de56fea3a",
+          "canonical_answer": "that said,",
+          "accepted_answers": [
+            "that said,"
+          ],
+          "options": [
+            "that said,",
+            "despite",
+            "whereas",
+            "insofar as"
+          ],
+          "correct_index": 0,
+          "clause_a": "Full localization by Monday isn't realistic;",
+          "clause_b": "shipping English and Spanish first would capture 85% of demand.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n1_ex5",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige la fórmula más persuasiva para presentar tu alternativa:",
+          "prompt_en": "Rather than freezing hiring across the board, ___ prioritizing revenue-generating roles.",
+          "target_lexeme": "a more viable path would be",
+          "grammar_tag": "c1_constructive_redirection",
+          "explanation_es": "'Rather than X, a more viable path would be Y' encuadra tu propuesta como pragmatismo superior.",
+          "tts_text": "Rather than freezing hiring across the board, a more viable path would be prioritizing revenue-generating roles.",
+          "tts_sha256": "6eed9f7c7afc875f0ae3445ea57e3125ccbb0cb8df6caad447240ac4f3518f81",
+          "canonical_answer": "a more viable path would be",
+          "accepted_answers": [
+            "a more viable path would be"
+          ],
+          "options": [
+            "a more viable path would be",
+            "is better that we",
+            "we must to",
+            "the unique way is"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n1_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa la frase 'While I see the ___ in...' ('Aunque veo el valor/mérito en...'):",
+          "prompt_en": "While I see the ___ in consolidating vendors, switching now would stall Q4 delivery.",
+          "target_lexeme": "see the merit in",
+          "grammar_tag": "c1_recall_see_the_merit",
+          "explanation_es": "'See the merit in' demuestra escucha ejecutiva activa antes de presentar un contraargumento.",
+          "tts_text": "While I see the merit in consolidating vendors, switching now would stall Q4 delivery.",
+          "tts_sha256": "ce48ec4990cc86885e6f23d147ffc66692f13396ea4980d3936cf1ccda2d8d99",
+          "canonical_answer": "merit",
+          "accepted_answers": [
+            "merit",
+            "value"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n1_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el adjetivo C1 para 'factible / viable' en 'a more ___ path':",
+          "prompt_en": "Given regulatory timelines, partnering with a local bank is a far more ___ path.",
+          "target_lexeme": "viable",
+          "grammar_tag": "c1_recall_viable_path",
+          "explanation_es": "'Viable' y 'feasible' son los dos adjetivos estándar para evaluar factibilidad real de negocio.",
+          "tts_text": "Given regulatory timelines, partnering with a local bank is a far more viable path.",
+          "tts_sha256": "1633e2fd993cfc93a4af298918840d7aba02e7cb51033c372d5db9c76503d591",
+          "canonical_answer": "viable",
+          "accepted_answers": [
+            "viable",
+            "feasible"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c1-grammar-emphatic-inversion-02",
+      "cefr_level": "C1",
+      "skill_focus": "grammar",
+      "order_index": 2,
+      "domain": "executive_rhetoric",
+      "title": "Inversión gramatical enfática: NOT ONLY, RARELY, UNDER NO CIRCUMSTANCES",
+      "summary_es": "Domina el recurso sintáctico que distingue inmediatamente un nivel C1 real:\ncuando un adverbio negativo o restrictivo abre la oración, invierte auxiliar + sujeto como en pregunta.",
+      "glossary": [
+        {
+          "lexeme": "Not only did ...",
+          "meaning_es": "No solo (+ inversión)...",
+          "example_en": "Not only did latency drop by half, but cloud spend fell 22%.",
+          "tts_sha256": "aa70796f29d9a33a7033415185ea162c9d546d4c0286ab43dd9d14c835db79ae"
+        },
+        {
+          "lexeme": "Rarely do we see",
+          "meaning_es": "Rara vez vemos",
+          "example_en": "Rarely do we see such rapid enterprise adoption in quarter one.",
+          "tts_sha256": "c3970050e89cc7addbae7e3cfd9e0a2463db3a708a6d0df86988352ab1d849f3"
+        },
+        {
+          "lexeme": "Under no circumstances should",
+          "meaning_es": "Bajo ninguna circunstancia debe",
+          "example_en": "Under no circumstances should raw API keys enter client code.",
+          "tts_sha256": "9d2dcb4acacf5915a88dda635a9bf0000ecfc0510ebf6e7f58b8043f24f08659"
+        },
+        {
+          "lexeme": "Only after ... did",
+          "meaning_es": "Solo después de ... (+ inversión)",
+          "example_en": "Only after stress-testing did the bottleneck become obvious.",
+          "tts_sha256": "956f8d2d8f228d92dde23eb17fbe1a572547002668bbd43466d91020a63bddc8"
+        }
+      ],
+      "grammar_notes_es": [
+        "Fórmula de inversión: Adverbio negativo inicial + Auxiliar ('did / do / have / should') + Sujeto + Verbo ('Not only DID WE hit target...').",
+        "Con 'Only after / Only when' la inversión NO ocurre en la primera cláusula, sino en la cláusula principal: 'Only when QA signed off DID WE deploy'."
+      ],
+      "missions_es": [
+        "Destacar un logro doble usando 'Not only did..., but ... also'",
+        "Fijar una política innegociable con 'Under no circumstances should...'",
+        "Enfatizar un hallazgo tardío con 'Only after ... did we...'"
+      ],
+      "writing_prompt_en": "Write a 95-word executive highlight of a successful security and performance initiative using one 'Not only did...' inversion and one 'Under no circumstances...' policy statement.",
+      "exercises": [
+        {
+          "item_id": "c1_n2_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Abres una presentación de resultados destacando un doble impacto:",
+          "prompt_en": "Not only ___ our Q4 target, but we also expanded gross margin by four points.",
+          "target_lexeme": "Not only did + subject + base verb",
+          "grammar_tag": "c1_inversion_not_only",
+          "explanation_es": "Al iniciar con 'Not only', el inglés exige orden de pregunta: 'did + sujeto + verbo base' ('did we exceed').",
+          "tts_text": "Not only did we exceed our Q4 target, but we also expanded gross margin by four points.",
+          "tts_sha256": "7663fca725ee3e0c79226b8bd576e967ad2522d1270f82a636a7f1be6a29d34c",
+          "canonical_answer": "did we exceed",
+          "accepted_answers": [
+            "did we exceed"
+          ],
+          "options": [
+            "did we exceed",
+            "we exceeded",
+            "did we exceeded",
+            "exceeded we"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n2_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Redactas una directiva estricta de seguridad corporativa:",
+          "prompt_en": "Under no circumstances ___ production databases directly from a laptop.",
+          "target_lexeme": "Under no circumstances should + subject",
+          "grammar_tag": "c1_inversion_under_no_circumstances",
+          "explanation_es": "Tras 'Under no circumstances', el modal 'should' se adelanta al sujeto: 'should contractors access'.",
+          "tts_text": "Under no circumstances should contractors access production databases directly from a laptop.",
+          "tts_sha256": "83bca510891381c2c171d7c00bbcf6c0bb53e3b1c307563a1eb7c58e7d2d04ca",
+          "canonical_answer": "should contractors access",
+          "accepted_answers": [
+            "should contractors access"
+          ],
+          "options": [
+            "should contractors access",
+            "contractors should access",
+            "should access contractors",
+            "must to access contractors"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n2_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha dónde cae la inversión tras una cláusula con 'Only after':",
+          "prompt_en": "Only after interviewing churned users ___ we uncover the pricing friction.",
+          "target_lexeme": "Only after ... did we",
+          "grammar_tag": "c1_inversion_only_after",
+          "explanation_es": "'Only after interviewing...' actúa como bloque inicial y dispara inversión ('did we uncover') en el verbo principal.",
+          "tts_text": "Only after interviewing churned users did we uncover the pricing friction.",
+          "tts_sha256": "6795c6a944db4d278a09ac5cecb0d4e1cf85528bf336ea583e42d50db931c625",
+          "canonical_answer": "did",
+          "accepted_answers": [
+            "did"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Only after interviewing churned users ___ we uncover the pricing friction.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n2_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Transforma esta oración neutra en énfasis retórico C1 comenzando con 'Rarely':",
+          "prompt_en": "We rarely witness a turnaround this decisive within a single fiscal year.",
+          "target_lexeme": "Rarely do we + verb",
+          "grammar_tag": "c1_rewrite_rarely_inversion",
+          "explanation_es": "Al mover 'Rarely' al frente en Present Simple, inserta 'do/does' antes del sujeto: 'Rarely do we witness...'.",
+          "tts_text": "Rarely do we witness a turnaround this decisive within a single fiscal year.",
+          "tts_sha256": "e9e2d8c3b44a0491cef90e33629dd796dca1b1c5ef34803c25ec6d9b67af6d32",
+          "canonical_answer": "Rarely do we witness a turnaround this decisive within a single fiscal year.",
+          "accepted_answers": [
+            "Rarely do we witness a turnaround this decisive within a single fiscal year."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "We rarely witness a turnaround this decisive within a single fiscal year."
+        },
+        {
+          "item_id": "c1_n2_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Completa el segundo brazo correlativo obligatorio de 'Not only...':",
+          "prompt_en": "Not only has automation shortened onboarding from days to minutes, [ ___ ] it has eliminated manual data-entry errors.",
+          "target_lexeme": "Not only ... but (also)",
+          "grammar_tag": "c1_correlative_not_only_but",
+          "explanation_es": "La pareja correlativa canónica es 'Not only ..., but (sujeto + aux) also ...'.",
+          "tts_text": "Not only has automation shortened onboarding from days to minutes, but it has eliminated manual data-entry errors.",
+          "tts_sha256": "4c3d8c7128021c1209737d5cebae3731bea12e965fdef107cb73e2f4f4a631b1",
+          "canonical_answer": "but",
+          "accepted_answers": [
+            "but"
+          ],
+          "options": [
+            "but",
+            "and also",
+            "whereas",
+            "despite"
+          ],
+          "correct_index": 0,
+          "clause_a": "Not only has automation shortened onboarding from days to minutes,",
+          "clause_b": "it has eliminated manual data-entry errors.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n2_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el auxiliar + sujeto invertido ('did the team') para completar la inversión:",
+          "prompt_en": "Not only ___ ___ ___ deliver on schedule, but they came in under budget.",
+          "target_lexeme": "Not only did the team",
+          "grammar_tag": "c1_recall_not_only_did_subject",
+          "explanation_es": "Recuerda dejar el verbo principal ('deliver') en forma base porque 'did' ya absorbe el pasado.",
+          "tts_text": "Not only did the team deliver on schedule, but they came in under budget.",
+          "tts_sha256": "60901ea2793c572016e0f5031764e191ec20892051f7f9ca13dccf4afe8ad573",
+          "canonical_answer": "did the team",
+          "accepted_answers": [
+            "did the team"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n2_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa la frase restrictiva inicial 'Under no ___' ('Bajo ninguna circunstancia'):",
+          "prompt_en": "Under no ___ will customer PII be used to train external models.",
+          "target_lexeme": "Under no circumstances",
+          "grammar_tag": "c1_recall_under_no_circumstances",
+          "explanation_es": "En inglés esta expresión fija va siempre en plural: 'Under no circumstances' (jamás en singular).",
+          "tts_text": "Under no circumstances will customer PII be used to train external models.",
+          "tts_sha256": "73846584fe8ca97c1b7221ffa37b89561cc826bef9b665ddc980d51cb555719d",
+          "canonical_answer": "circumstances",
+          "accepted_answers": [
+            "circumstances"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c1-lexical-executive-collocations-03",
+      "cefr_level": "C1",
+      "skill_focus": "lexical_range",
+      "order_index": 3,
+      "domain": "leadership_lexis",
+      "title": "Colocaciones ejecutivas de alta precisión (*Spearhead, Mitigate, Strike a Balance*)",
+      "summary_es": "Sustituye combinaciones genéricas ('lead a project', 'reduce risk', 'find equilibrium')\npor las colocaciones exactas del liderazgo internacional.",
+      "glossary": [
+        {
+          "lexeme": "spearhead an initiative",
+          "meaning_es": "encabezar / liderar en punta una iniciativa",
+          "example_en": "Clara will spearhead our expansion into the DACH market.",
+          "tts_sha256": "8eddf464cf31f131b07bf73ca045d911a721bb5d583109b221d42ef7e1872f55"
+        },
+        {
+          "lexeme": "strike a balance",
+          "meaning_es": "lograr un equilibrio preciso",
+          "example_en": "We must strike a balance between governance and velocity.",
+          "tts_sha256": "c58506f089e2d8da68bb26eee1e4d2110d07595811aec53c7da540c5721ceebb"
+        },
+        {
+          "lexeme": "mitigate exposure",
+          "meaning_es": "mitigar exposición al riesgo",
+          "example_en": "Currency hedging helped us mitigate FX exposure.",
+          "tts_sha256": "8bd00ca58aa272b9cb5ed2c86cae3f05c232957925ab84dbbb8c9fc144dcaf4e"
+        },
+        {
+          "lexeme": "gain traction",
+          "meaning_es": "cobrar impulso / adopción real",
+          "example_en": "The enterprise tier is gaining strong traction in healthcare.",
+          "tts_sha256": "6a2460a99eaf0b7f9e2b342871687b9bc2ade59946672cfc3ffee1234ce961dc"
+        }
+      ],
+      "grammar_notes_es": [
+        "En inglés C1 los verbos se eligen por su sustantivo pareja (*collocation*): se dice 'strike a balance' (no 'find an equilibrium') y 'gain traction'.",
+        "'Exposure' e 'information' son incontables; evita siempre 'exposures' o 'informations'."
+      ],
+      "missions_es": [
+        "Presentar quién encabezará un proyecto estratégico usando 'spearhead'",
+        "Explicar cómo equilibrar dos fuerzas opuestas con 'strike a balance between X and Y'",
+        "Destacar dónde está ganando adopción el producto usando 'gain traction'"
+      ],
+      "writing_prompt_en": "Write a 95-word leadership announcement introducing a director who will spearhead a new AI governance initiative designed to strike a balance between rapid innovation and risk mitigation.",
+      "exercises": [
+        {
+          "item_id": "c1_n3_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige el verbo C1 preciso que acompaña a 'a balance':",
+          "prompt_en": "Every scaling company has to ___ a careful balance between speed and reliability.",
+          "target_lexeme": "strike a balance",
+          "grammar_tag": "c1_collocation_strike_a_balance",
+          "explanation_es": "La colocación nativa fija es 'strike a balance between A and B'.",
+          "tts_text": "Every scaling company has to strike a balance between speed and reliability.",
+          "tts_sha256": "caaa9b1e95c70eb56f5a4aafe0a1cd7ee6837a348eed426553f3793db82a7cce",
+          "canonical_answer": "strike",
+          "accepted_answers": [
+            "strike"
+          ],
+          "options": [
+            "strike",
+            "make",
+            "do",
+            "touch"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n3_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el anuncio organizacional y completa el verbo 'encabezar / impulsar':",
+          "prompt_en": "Mateo has been tapped to ___ our cross-border payments initiative.",
+          "target_lexeme": "spearhead",
+          "grammar_tag": "c1_verb_spearhead_initiative",
+          "explanation_es": "'Spearhead' transmite liderazgo proactivo abriendo camino en proyectos estratégicos nuevos.",
+          "tts_text": "Mateo has been tapped to spearhead our cross-border payments initiative.",
+          "tts_sha256": "957bde677e4e1b51e975bfb9e9e5ae4aa5dbcb7333c4552ed3980f0295c7bfb4",
+          "canonical_answer": "spearhead",
+          "accepted_answers": [
+            "spearhead",
+            "lead"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Mateo has been tapped to ___ our cross-border payments initiative.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n3_ex3",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Describes que el nuevo producto empieza a despegar con fuerza en clientes reales:",
+          "prompt_en": "After a quiet first month, our self-hosted edition is really ___ with banks.",
+          "target_lexeme": "gain traction",
+          "grammar_tag": "c1_collocation_gain_traction",
+          "explanation_es": "'Gain traction' ('cobrar tracción / adopción comprobable') reemplaza calcos como 'take impulse'.",
+          "tts_text": "After a quiet first month, our self-hosted edition is really gaining traction with banks.",
+          "tts_sha256": "e33e956e6b3270ad09fda4214d0b020502bece0d8068648640168f0abc0f912a",
+          "canonical_answer": "gaining traction",
+          "accepted_answers": [
+            "gaining traction"
+          ],
+          "options": [
+            "gaining traction",
+            "taking impulse",
+            "winning force",
+            "making velocity"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n3_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Eleva esta oración B1 plana a precisión léxica C1:",
+          "prompt_en": "Diversifying suppliers helps us reduce the risk of delays.",
+          "target_lexeme": "mitigate exposure / risk",
+          "grammar_tag": "c1_upgrade_reduce_to_mitigate",
+          "explanation_es": "'Mitigate risk / exposure' es el registro exacto esperado en reportes financieros y de operaciones.",
+          "tts_text": "Diversifying suppliers helps us mitigate supply-chain exposure.",
+          "tts_sha256": "d94be926165acf0b8856438cba02953e7207cb3452cb050a8bf56d614b435baa",
+          "canonical_answer": "Diversifying suppliers helps us mitigate supply-chain exposure.",
+          "accepted_answers": [
+            "Diversifying suppliers helps us mitigate supply-chain exposure.",
+            "Diversifying suppliers allows us to mitigate delivery risk."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Diversifying suppliers helps us reduce the risk of delays."
+        },
+        {
+          "item_id": "c1_n3_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Conecta tracción inicial con asignación disciplinada de capital:",
+          "prompt_en": "The vertical SaaS offering is gaining unmistakable traction; [ ___ ] we plan to double its engineering allocation in Q2.",
+          "target_lexeme": "accordingly",
+          "grammar_tag": "c1_connector_accordingly",
+          "explanation_es": "'Accordingly,' ('en consonancia / por consiguiente') vincula evidencia de negocio con una acción proporcional.",
+          "tts_text": "The vertical SaaS offering is gaining unmistakable traction; accordingly, we plan to double its engineering allocation in Q2.",
+          "tts_sha256": "ce120468e221339e9f5dc1f840d8bea27e9839f5ff3d191c92106b6a0fd90eb6",
+          "canonical_answer": "accordingly,",
+          "accepted_answers": [
+            "accordingly,"
+          ],
+          "options": [
+            "accordingly,",
+            "despite",
+            "albeit",
+            "whereas"
+          ],
+          "correct_index": 0,
+          "clause_a": "The vertical SaaS offering is gaining unmistakable traction;",
+          "clause_b": "we plan to double its engineering allocation in Q2.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n3_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el sustantivo incontable que acompaña a 'gain' para decir 'adopción / impulso':",
+          "prompt_en": "Once two flagship hospitals signed on, the platform quickly gained ___.",
+          "target_lexeme": "gain traction",
+          "grammar_tag": "c1_recall_traction",
+          "explanation_es": "Tanto 'gain traction' como 'gain momentum' son pilares del inglés ejecutivo moderno.",
+          "tts_text": "Once two flagship hospitals signed on, the platform quickly gained traction.",
+          "tts_sha256": "ecc40dc303f2d26511807a838882eca303cbc59f553adea854e05ebe9e4bf3ca",
+          "canonical_answer": "traction",
+          "accepted_answers": [
+            "traction",
+            "momentum"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n3_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el verbo exacto antes de 'a balance between':",
+          "prompt_en": "Regulators are trying to ___ a balance between consumer privacy and open banking.",
+          "target_lexeme": "strike a balance",
+          "grammar_tag": "c1_recall_strike_balance",
+          "explanation_es": "Pasado: 'struck a balance'; presente/infinitivo: 'strike a balance'.",
+          "tts_text": "Regulators are trying to strike a balance between consumer privacy and open banking.",
+          "tts_sha256": "962e7f042217f845dc689341aa546a857be93d54574ed3cc31643292bec0f49b",
+          "canonical_answer": "strike",
+          "accepted_answers": [
+            "strike"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c1-listening-executive-subtext-04",
+      "cefr_level": "C1",
+      "skill_focus": "listening",
+      "order_index": 4,
+      "domain": "pragmatics_and_subtext",
+      "title": "Lectura entre líneas y subtexto pragmático en reuniones de alto nivel",
+      "summary_es": "En comités angloparlantes 'That's a bold timeline' rara vez es un cumplido: significa 'es irreal'.\nAprende a decodificar y producir matices implícitos con exactitud.",
+      "glossary": [
+        {
+          "lexeme": "ambitious timeline",
+          "meaning_es": "cronograma arriesgado (subtexto cortés)",
+          "example_en": "Shipping all three modules by June is certainly an ambitious timeline.",
+          "tts_sha256": "c2288bde98d4bb7aee21a1490ef2fac0551973c484a0fed4d4fcba8af971a352"
+        },
+        {
+          "lexeme": "table the discussion",
+          "meaning_es": "posponer el debate (US) / presentarlo (UK)",
+          "example_en": "Let's table the pricing discussion until we see cohort data.",
+          "tts_sha256": "aa41b12bbc10845afe6b07fe30d8ae88d73523785e5885586a6305f912b544a4"
+        },
+        {
+          "lexeme": "circle back",
+          "meaning_es": "retomar el tema más adelante",
+          "example_en": "Let's circle back to headcount once Q3 numbers close.",
+          "tts_sha256": "0ec3fcc74d39233451ae49e84236e52337d22b5d52f64a38a87957e3d7d80e64"
+        },
+        {
+          "lexeme": "on the same page",
+          "meaning_es": "completamente alineados",
+          "example_en": "Before we invite the vendor, let's make sure we're on the same page.",
+          "tts_sha256": "b565aeb59dc3f6d0c8be7a269b4f809bc79928a724d617ac359b0f5da4235307"
+        }
+      ],
+      "grammar_notes_es": [
+        "Ojo cultural crítico: en EE. UU. 'table a proposal' significa POSPONERLA/archivarla; en Reino Unido significa ponerla sobre la mesa para debatirla hoy.",
+        "Adjetivos como 'ambitious', 'brave' o 'interesting' con entonación descendente suelen señalar escepticismo cortés."
+      ],
+      "missions_es": [
+        "Detectar escepticismo diplomático detrás de frases como 'an ambitious timeline'",
+        "Alinear criterios internos antes de negociar usando 'make sure we're on the same page'",
+        "Posponer un punto secundario sin fricción usando 'circle back to...'"
+      ],
+      "writing_prompt_en": "Write an 85-word pre-meeting note to your co-presenter: make sure you are on the same page regarding pricing, suggest tabling/deferring custom SLA questions, and agree when to circle back.",
+      "exercises": [
+        {
+          "item_id": "c1_n4_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "En una junta en Nueva York la VP dice: 'Six weeks for a full core rewrite is quite ambitious.' ¿Qué quiso decir realmente?",
+          "prompt_en": "What is the VP pragmatically signaling?",
+          "target_lexeme": "quite ambitious (subtext)",
+          "grammar_tag": "c1_pragmatic_understatement_decoding",
+          "explanation_es": "En registro ejecutivo anglosajón, 'quite ambitious' es una alerta cortés para que ajustes alcance o demuestres mitigación.",
+          "tts_text": "Six weeks for a full core rewrite is quite ambitious.",
+          "tts_sha256": "95ee552a39119a69e81e4dd2a2c5253f4d85ce3125ce54e68a481585d289cbd3",
+          "canonical_answer": "She doubts six weeks is realistic and expects scope or timeline adjustments.",
+          "accepted_answers": [
+            "She doubts six weeks is realistic and expects scope or timeline adjustments."
+          ],
+          "options": [
+            "She doubts six weeks is realistic and expects scope or timeline adjustments.",
+            "She is thrilled and wants to shorten it to four weeks.",
+            "She has already approved the budget unconditionally.",
+            "She thinks the engineering team works too slowly."
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n4_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha cómo el moderador pospone un desvío para proteger la agenda:",
+          "prompt_en": "Great question — let's ___ back to international taxes once we lock the product tiers.",
+          "target_lexeme": "circle back to",
+          "grammar_tag": "c1_idiom_circle_back",
+          "explanation_es": "'Circle back to X' mantiene el foco de la reunión sin ignorar el punto planteado.",
+          "tts_text": "Great question — let's circle back to international taxes once we lock the product tiers.",
+          "tts_sha256": "2922ab89bda8735e775d4ba1f0ebc48c38f538b6dea28ac7cce31f6a83fde807",
+          "canonical_answer": "circle",
+          "accepted_answers": [
+            "circle"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Great question — let's ___ back to international taxes once we lock the product tiers.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n4_ex3",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Trabajas con socios en Londres y en Chicago. ¿Por qué debes tener cuidado con 'table this item'?",
+          "prompt_en": "Why can 'Let's table this proposal' cause confusion between US and UK executives?",
+          "target_lexeme": "table (US vs UK)",
+          "grammar_tag": "c1_transatlantic_pragmatics_table",
+          "explanation_es": "En equipos mixtos EE. UU./Reino Unido es más seguro decir 'shelve / defer it' (posponer) o 'bring it forward' (tratar ahora).",
+          "tts_text": "Let's defer this item until Friday so there's zero ambiguity.",
+          "tts_sha256": "de93d3cfcf3c38aad816149490502e9d0e40557358b7b1939591586b8b4b28bb",
+          "canonical_answer": "In the US it means postpone it, whereas in the UK it means discuss it now.",
+          "accepted_answers": [
+            "In the US it means postpone it, whereas in the UK it means discuss it now."
+          ],
+          "options": [
+            "In the US it means postpone it, whereas in the UK it means discuss it now.",
+            "It is considered rude slang in both countries.",
+            "It only applies to physical furniture budgets.",
+            "In the UK it means cancel the contract permanently."
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n4_ex4",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha y completa la expresión de alineación previa:",
+          "prompt_en": "Just to make sure we're all on the ___ ___, phase one excludes hardware.",
+          "target_lexeme": "on the same page",
+          "grammar_tag": "c1_idiom_on_the_same_page",
+          "explanation_es": "'On the same page' evita malentendidos costosos antes de salir a hablar con clientes o inversores.",
+          "tts_text": "Just to make sure we're all on the same page, phase one excludes hardware.",
+          "tts_sha256": "4e5780547e8bdd5979bb7799ade6a6138d958923aed368f952a206d25b4de9d3",
+          "canonical_answer": "same page",
+          "accepted_answers": [
+            "same page"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Just to make sure we're all on the ___ ___, phase one excludes hardware.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n4_ex5",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Suaviza esta crítica frontal con subtexto ejecutivo C1:",
+          "prompt_en": "That idea won't work with enterprise buyers.",
+          "target_lexeme": "a tough sell",
+          "grammar_tag": "c1_idiom_tough_sell",
+          "explanation_es": "'Might be a tough sell' ('sería difícil de vender/convencer') comunica el mismo 'no funcionará' con elegancia total.",
+          "tts_text": "That approach might be a tough sell with enterprise buyers.",
+          "tts_sha256": "db118ba21ad4c16181ad670ec187dcbc20b286b5080d91ea8cbd0b8619b2b43c",
+          "canonical_answer": "That approach might be a tough sell with enterprise buyers.",
+          "accepted_answers": [
+            "That approach might be a tough sell with enterprise buyers.",
+            "That might be a tough sell for enterprise buyers."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "That idea won't work with enterprise buyers."
+        },
+        {
+          "item_id": "c1_n4_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe la expresión de dos palabras para 'difícil de convencer / vender internamente' ('a ___ ___'):",
+          "prompt_en": "Raising prices without adding SSO will be a ___ ___ for existing accounts.",
+          "target_lexeme": "tough sell",
+          "grammar_tag": "c1_recall_tough_sell",
+          "explanation_es": "'A tough sell' es conciso, idiomático y muy frecuente en comités comerciales.",
+          "tts_text": "Raising prices without adding SSO will be a tough sell for existing accounts.",
+          "tts_sha256": "e157a265271c8322cebd9123cde3297a9e50beb00be7029ebacc9cd2daff3092",
+          "canonical_answer": "tough sell",
+          "accepted_answers": [
+            "tough sell",
+            "hard sell"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n4_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el verbo claro ('posponer / diferir') que evita la ambigüedad US/UK de 'table':",
+          "prompt_en": "Let's ___ the M&A discussion until Q4 audited figures arrive.",
+          "target_lexeme": "defer",
+          "grammar_tag": "c1_recall_defer",
+          "explanation_es": "'Defer X until Y' es inequívoco tanto en Nueva York como en Londres.",
+          "tts_text": "Let's defer the M&A discussion until Q4 audited figures arrive.",
+          "tts_sha256": "99057aa4ad6c404a70b54800ee1db0440dae4c321de64b553c6bdb4d5a96be41",
+          "canonical_answer": "defer",
+          "accepted_answers": [
+            "defer",
+            "postpone",
+            "shelve"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c1-grammar-cleft-participle-focus-05",
+      "cefr_level": "C1",
+      "skill_focus": "grammar",
+      "order_index": 5,
+      "domain": "rhetorical_focus",
+      "title": "Oraciones hendidas (*What-clefts*) y cláusulas participiales de síntesis",
+      "summary_es": "Dirige el reflector exactamente hacia el dato decisivo ('What truly differentiates us is...')\ny condensa causas largas con participios iniciales ('Faced with...', 'Driven by...').",
+      "glossary": [
+        {
+          "lexeme": "What sets us apart is",
+          "meaning_es": "Lo que nos diferencia es",
+          "example_en": "What sets us apart is sub-second voice latency.",
+          "tts_sha256": "64c2fb4c9d389fa8178aee71a07db9acdb7c01b3f6afb93cabfe08681bf5386e"
+        },
+        {
+          "lexeme": "The reason why ... is that",
+          "meaning_es": "La razón por la que ... es que",
+          "example_en": "The reason why churn fell is that onboarding now takes two minutes.",
+          "tts_sha256": "2e434e213485d46afbdad206f8afc2c474b32e085f5efb0b55bdc437652f0ad2"
+        },
+        {
+          "lexeme": "Faced with",
+          "meaning_es": "Ante / Enfrentados a",
+          "example_en": "Faced with rising inference costs, we implemented SHA-256 caching.",
+          "tts_sha256": "08806b7a99f227a97c0db705903f839ffbdfd3b48219073957e0408e8e55e42e"
+        },
+        {
+          "lexeme": "Driven by",
+          "meaning_es": "Impulsado por",
+          "example_en": "Driven by enterprise demand, ARR grew 62% year over year.",
+          "tts_sha256": "d6c47f3f7befa2f8f8ca2b19e41e81020b715e6e2318d8c50a6390b173ac2439"
+        }
+      ],
+      "grammar_notes_es": [
+        "Evita el calco 'The reason is because...' (redundante en registro C1): escribe 'The reason why X happened is THAT...'.",
+        "En cláusulas participiales ('Faced with X, we...'), el sujeto después de la coma DEBE ser quien experimenta el participio (evita *dangling participles*)."
+      ],
+      "missions_es": [
+        "Abrir un argumento clave con 'What truly sets us apart is...'",
+        "Sintetizar contexto e impacto usando 'Faced with X, we...' o 'Driven by X, ...'",
+        "Explicar una causa compleja usando 'The main reason ... is that' (nunca 'is because')"
+      ],
+      "writing_prompt_en": "Write a 95-word product positioning paragraph: open a sentence with 'Faced with...' or 'Driven by...', and highlight your core advantage using a 'What sets us apart is...' cleft structure.",
+      "exercises": [
+        {
+          "item_id": "c1_n5_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Evita la redundancia coloquial al explicar la razón estratégica:",
+          "prompt_en": "The primary reason margins expanded ___ we automated tier-one support.",
+          "target_lexeme": "The reason ... is that",
+          "grammar_tag": "c1_reason_is_that_not_because",
+          "explanation_es": "En redacción ejecutiva C1, 'The reason ... is that' es impecable; 'The reason is because' duplica innecesariamente la idea causal.",
+          "tts_text": "The primary reason margins expanded is that we automated tier-one support.",
+          "tts_sha256": "4f985e20c93df87cdc2413ff004cb5d06d7b79dc044953f4566e9472709e9e89",
+          "canonical_answer": "is that",
+          "accepted_answers": [
+            "is that"
+          ],
+          "options": [
+            "is that",
+            "is because",
+            "is due that",
+            "is for"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n5_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Cuidado con el *dangling participle* (el sujeto tras la coma debe coincidir con el participio):",
+          "prompt_en": "Faced with stricter EU data rules, ___ regional hosting in Frankfurt.",
+          "target_lexeme": "Participle clause subject agreement",
+          "grammar_tag": "c1_no_dangling_participle",
+          "explanation_es": "¿Quién estuvo 'enfrentado a las reglas'? 'Our engineering team', no 'regional hosting' ni 'it'.",
+          "tts_text": "Faced with stricter EU data rules, our engineering team deployed regional hosting in Frankfurt.",
+          "tts_sha256": "e9afc3f7367393bd9f5eb1afd85442210b0329e8097fcbf377743a889e06067e",
+          "canonical_answer": "our engineering team deployed",
+          "accepted_answers": [
+            "our engineering team deployed"
+          ],
+          "options": [
+            "our engineering team deployed",
+            "regional hosting was deployed by",
+            "there was a deployment of",
+            "it became necessary"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n5_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha esta estructura hendida (*What-cleft*) que captura toda la atención:",
+          "prompt_en": "___ really matters to CFOs right now is predictable payback under six months.",
+          "target_lexeme": "What really matters ... is",
+          "grammar_tag": "c1_what_cleft_focus",
+          "explanation_es": "Abrir con 'What [verbo] is...' crea expectativa retórica y clava el mensaje principal al final.",
+          "tts_text": "What really matters to CFOs right now is predictable payback under six months.",
+          "tts_sha256": "9653b785fb3e7a49ba7f4b71e09487047bf87453d1b781e35c108968839b8b82",
+          "canonical_answer": "What",
+          "accepted_answers": [
+            "What",
+            "what"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "___ really matters to CFOs right now is predictable payback under six months.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n5_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Condensa estas dos frases planas usando 'Driven by' al inicio:",
+          "prompt_en": "Enterprise renewals were very strong, and because of that Q4 cash flow hit a record.",
+          "target_lexeme": "Driven by + noun phrase",
+          "grammar_tag": "c1_participle_condensation",
+          "explanation_es": "'Driven by...' reduce 15 palabras flojas a un arranque digno de informe trimestral a accionistas.",
+          "tts_text": "Driven by strong enterprise renewals, Q4 cash flow hit a record.",
+          "tts_sha256": "5d53f3ab40976593a5dc669fdebb77e2b00d7be3c6f127b6e661eb096340dfcc",
+          "canonical_answer": "Driven by strong enterprise renewals, Q4 cash flow hit a record.",
+          "accepted_answers": [
+            "Driven by strong enterprise renewals, Q4 cash flow hit a record."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Enterprise renewals were very strong, and because of that Q4 cash flow hit a record."
+        },
+        {
+          "item_id": "c1_n5_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Enfoca exactamente qué diferencia tu propuesta frente a la competencia:",
+          "prompt_en": "Competitors sell raw dashboards; [ ___ ] sets LEFT Fluent apart is hidden mathematical precision.",
+          "target_lexeme": "what sets X apart",
+          "grammar_tag": "c1_what_vs_which_cleft",
+          "explanation_es": "'What' significa aquí 'aquello que' ('the thing that') y no necesita antecedente previo.",
+          "tts_text": "Competitors sell raw dashboards; what sets LEFT Fluent apart is hidden mathematical precision.",
+          "tts_sha256": "22d0a3ae593fb4ae8b9ceeb2e002c935608cd97f15e40002e9f27ff3d5142ff1",
+          "canonical_answer": "what",
+          "accepted_answers": [
+            "what"
+          ],
+          "options": [
+            "what",
+            "which",
+            "that",
+            "how"
+          ],
+          "correct_index": 0,
+          "clause_a": "Competitors sell raw dashboards;",
+          "clause_b": "sets LEFT Fluent apart is hidden mathematical precision.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n5_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa la colocación diferencial 'What sets us ___' ('Lo que nos distingue/separa del resto'):",
+          "prompt_en": "What sets us ___ is zero-latency curriculum delivery.",
+          "target_lexeme": "set apart",
+          "grammar_tag": "c1_recall_sets_us_apart",
+          "explanation_es": "'Set someone/something apart' es la forma más idiomática de expresar diferenciación competitiva.",
+          "tts_text": "What sets us apart is zero-latency curriculum delivery.",
+          "tts_sha256": "a498af7d739ef0a59ae5ae7de484aa2585737b0f71090096a025911f2dba8900",
+          "canonical_answer": "apart",
+          "accepted_answers": [
+            "apart"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n5_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el participio inicial ('Ante / Enfrentados a') seguido de 'with':",
+          "prompt_en": "___ with a two-week chip shortage, operations re-routed assembly to Monterrey.",
+          "target_lexeme": "Faced with",
+          "grammar_tag": "c1_recall_faced_with",
+          "explanation_es": "'Faced with + desafío, [sujeto] + acción' abre narrativas de liderazgo con enorme fuerza.",
+          "tts_text": "Faced with a two-week chip shortage, operations re-routed assembly to Monterrey.",
+          "tts_sha256": "eb48e266f021d23afac03cda66c54de6713dc8c790d6fbcd00071b32f9318ee9",
+          "canonical_answer": "Faced",
+          "accepted_answers": [
+            "Faced",
+            "Confronted"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c1-writing-executive-briefings-06",
+      "cefr_level": "C1",
+      "skill_focus": "writing",
+      "order_index": 6,
+      "domain": "executive_writing",
+      "title": "Redacción de *Executive Briefings*: ALBEIT, BY THE SAME TOKEN y concisión",
+      "summary_es": "Escribe notas ejecutivas donde cada oración aporte densidad sin grasa verbal.\nIncorpora 'albeit', 'by the same token' y 'stem from' con precisión natural.",
+      "glossary": [
+        {
+          "lexeme": "albeit",
+          "meaning_es": "aunque / si bien (con adjetivo o frase corta)",
+          "example_en": "Growth remained positive, albeit at a more moderate pace.",
+          "tts_sha256": "bca4a6557d8630c6261966f8042b4dfd2e959d46e5b32a932719e9ba277d0f1f"
+        },
+        {
+          "lexeme": "by the same token",
+          "meaning_es": "por esa misma lógica / igualmente",
+          "example_en": "AI speeds up drafting; by the same token, review standards must rise.",
+          "tts_sha256": "f5cc1a70d239248fafcabe0ff46a9323d684ac7af054c2aaefbc44a234aad2d5"
+        },
+        {
+          "lexeme": "stem from",
+          "meaning_es": "originarse en / derivar de",
+          "example_en": "Most support escalations stem from unclear permissions.",
+          "tts_sha256": "0a725ffeb29e624800305a5bffb518877aa37f1d4f51264860ef8e289429fb04"
+        },
+        {
+          "lexeme": "actionable",
+          "meaning_es": "accionable / ejecutable en la práctica",
+          "example_en": "Keep board recommendations concise and immediately actionable.",
+          "tts_sha256": "8f00511e81cb448cb4c8bdcf0015c8d2f44b4e545682f477ab4edd7ae75c82f6"
+        }
+      ],
+      "grammar_notes_es": [
+        "'Albeit' ('si bien / aunque') es ultra conciso porque introduce un adjetivo, adverbio o frase preposicional SIN necesitar verbo ('profitable, albeit small').",
+        "'By the same token' señala que la misma premisa que justifica A implica necesariamente la responsabilidad B."
+      ],
+      "missions_es": [
+        "Matizar un resultado positivo de forma compacta usando ', albeit ...'",
+        "Conectar dos implicaciones simétricas con 'by the same token'",
+        "Diagnosticar el origen de una tendencia usando 'stem from'"
+      ],
+      "writing_prompt_en": "Write a 105-word executive briefing on Q3 customer retention: diagnose where churn stems from, qualify a positive trend with 'albeit', and add a symmetric implication using 'by the same token'.",
+      "exercises": [
+        {
+          "item_id": "c1_n6_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Quieres añadir una salvedad breve sin abrir otra oración con verbo:",
+          "prompt_en": "The Frankfurt pilot delivered positive unit economics, ___ on a modest initial sample.",
+          "target_lexeme": "albeit + phrase",
+          "grammar_tag": "c1_concise_concession_albeit",
+          "explanation_es": "'Albeit' conecta directamente un matiz adjetival o preposicional ('albeit on a modest sample') con máxima economía verbal.",
+          "tts_text": "The Frankfurt pilot delivered positive unit economics, albeit on a modest initial sample.",
+          "tts_sha256": "fddf451291654b1fee4dad4cf400d2ee189f919b8bec7cc2b434d5d66949c05a",
+          "canonical_answer": "albeit",
+          "accepted_answers": [
+            "albeit"
+          ],
+          "options": [
+            "albeit",
+            "although was",
+            "despite of",
+            "however"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n6_ex2",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Une dos verdades que nacen exactamente del mismo principio estratégico:",
+          "prompt_en": "Decentralized teams ship features faster; [ ___ ] they require clearer architectural guardrails.",
+          "target_lexeme": "by the same token",
+          "grammar_tag": "c1_symmetric_logic_by_the_same_token",
+          "explanation_es": "'By the same token' eleva el razonamiento mostrando las dos caras lógicas de una misma decisión.",
+          "tts_text": "Decentralized teams ship features faster; by the same token, they require clearer architectural guardrails.",
+          "tts_sha256": "102de229da8595dd497fb1131f70d804ebf0348419aa0f0e3e141cbd71274bbf",
+          "canonical_answer": "by the same token,",
+          "accepted_answers": [
+            "by the same token,"
+          ],
+          "options": [
+            "by the same token,",
+            "despite",
+            "unless",
+            "whereas"
+          ],
+          "correct_index": 0,
+          "clause_a": "Decentralized teams ship features faster;",
+          "clause_b": "they require clearer architectural guardrails.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n6_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el diagnóstico sobre la raíz del problema y completa:",
+          "prompt_en": "Nearly 70% of billing disputes ___ from manual invoice edits.",
+          "target_lexeme": "stem from",
+          "grammar_tag": "c1_causal_verb_stem_from",
+          "explanation_es": "'Stem from' ('tener su raíz en') supera con creces al repetitivo 'come from' en análisis escritos.",
+          "tts_text": "Nearly 70% of billing disputes stem from manual invoice edits.",
+          "tts_sha256": "57b7984fe9840f585a90a1abfadec37ada8a4e1abd5b317d64bc92bffd954257",
+          "canonical_answer": "stem",
+          "accepted_answers": [
+            "stem",
+            "arise"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Nearly 70% of billing disputes ___ from manual invoice edits.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n6_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Comprime esta frase pesada usando ', albeit' (elimina el verbo redundante):",
+          "prompt_en": "The rollout was successful, although it was slightly behind the original schedule.",
+          "target_lexeme": ", albeit + modifier",
+          "grammar_tag": "c1_clause_compression_albeit",
+          "explanation_es": "Eliminar 'although it was' y usar ', albeit' limpia la prosa ejecutiva al instante.",
+          "tts_text": "The rollout was successful, albeit slightly behind the original schedule.",
+          "tts_sha256": "ca72ea188e9bb68c5fa561683789456030d43cce264e68f157cbceb26ecaad95",
+          "canonical_answer": "The rollout was successful, albeit slightly behind the original schedule.",
+          "accepted_answers": [
+            "The rollout was successful, albeit slightly behind the original schedule.",
+            "The rollout was successful, albeit slightly behind schedule."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "The rollout was successful, although it was slightly behind the original schedule."
+        },
+        {
+          "item_id": "c1_n6_ex5",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige el cierre digno de un *briefing* para dirección general:",
+          "prompt_en": "Below are three ___ recommendations to recover margin before year-end.",
+          "target_lexeme": "actionable recommendations",
+          "grammar_tag": "c1_collocation_actionable_recommendations",
+          "explanation_es": "'Actionable' (que puede traducirse hoy mismo en acciones concretas) evita falsos amigos como 'realizable'.",
+          "tts_text": "Below are three concrete, actionable recommendations to recover margin before year-end.",
+          "tts_sha256": "67a3f5913af537566ac3f850317fec84cf3cc08f6d168be255090dcadd3e1af7",
+          "canonical_answer": "concrete, actionable",
+          "accepted_answers": [
+            "concrete, actionable"
+          ],
+          "options": [
+            "concrete, actionable",
+            "realizable and practicables",
+            "doables and goods",
+            "possible to make"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n6_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe la conjunción C1 de una palabra ('si bien / aunque') que no requiere verbo detrás:",
+          "prompt_en": "Net retention improved in Q2, ___ at a slower clip than in North America.",
+          "target_lexeme": "albeit",
+          "grammar_tag": "c1_recall_albeit",
+          "explanation_es": "Pronunciación clave: /ˌɔːlˈbiːɪt/ ('all-BEE-it').",
+          "tts_text": "Net retention improved in Q2, albeit at a slower clip than in North America.",
+          "tts_sha256": "2d647484eebdae2b0974c0f0f382f024b50643d6a725182166b582bd9905d5c8",
+          "canonical_answer": "albeit",
+          "accepted_answers": [
+            "albeit"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c1_n6_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa 'by the same ___' ('por esa misma razón / lógica'):",
+          "prompt_en": "Transparency builds trust with investors; by the same ___, it sharpens internal discipline.",
+          "target_lexeme": "by the same token",
+          "grammar_tag": "c1_recall_by_the_same_token",
+          "explanation_es": "Expresión invariable de cohesión argumentativa C1: 'by the same token'.",
+          "tts_text": "Transparency builds trust with investors; by the same token, it sharpens internal discipline.",
+          "tts_sha256": "f615644bf0f200d5494f2968b1eb9fce8de4cea2cc22f00c2e4cb9c32c4424c9",
+          "canonical_answer": "token",
+          "accepted_answers": [
+            "token"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    }
+  ]
+}

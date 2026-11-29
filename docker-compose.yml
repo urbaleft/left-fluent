@@ -1,0 +1,63 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: left-fluent-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: left_fluent
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-left_fluent_dev_pwd}
+      POSTGRES_DB: left_fluent_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U left_fluent -d left_fluent_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: left-fluent-backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      DATABASE_URL: postgresql+asyncpg://left_fluent:${POSTGRES_PASSWORD:-left_fluent_dev_pwd}@db:5432/left_fluent_db
+      JWT_SECRET: ${JWT_SECRET:-dev_only_replace_in_cloud_run_with_32_bytes_secret}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?Set GEMINI_API_KEY in .env}
+      GEMINI_LIVE_MODEL: ${GEMINI_LIVE_MODEL:?Set GEMINI_LIVE_MODEL in .env}
+      GEMINI_FAST_MODEL: ${GEMINI_FAST_MODEL:?Set GEMINI_FAST_MODEL in .env}
+      GEMINI_PRO_MODEL: ${GEMINI_PRO_MODEL:?Set GEMINI_PRO_MODEL in .env}
+      GEMINI_TTS_MODEL: ${GEMINI_TTS_MODEL:?Set GEMINI_TTS_MODEL in .env}
+      GCS_TTS_BUCKET: ${GCS_TTS_BUCKET:-left-fluent-tts-cache}
+      PORT: 8000
+    ports:
+      - "8000:8000"
+    command: >
+      sh -c "alembic upgrade head &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000 --ws-ping-interval 20 --ws-ping-timeout 20"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    container_name: left-fluent-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+      PORT: 3000
+    ports:
+      - "3000:3000"
+
+volumes:
+  postgres_data:

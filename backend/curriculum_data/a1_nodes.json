@@ -1,0 +1,1281 @@
+{
+  "cefr_level": "A1",
+  "version": "2.0.0",
+  "nodes": [
+    {
+      "node_slug": "a1-travel-airport-boarding-01",
+      "cefr_level": "A1",
+      "skill_focus": "listening",
+      "order_index": 1,
+      "domain": "international_travel",
+      "title": "Aeropuerto, control migratorio y puerta de embarque",
+      "summary_es": "Domina las preguntas reales de migración y avisos de puerta sin traducir palabra por palabra.\nEnfócate en bloques cortos y funcionales.",
+      "glossary": [
+        {
+          "lexeme": "boarding pass",
+          "meaning_es": "tarjeta de embarque",
+          "example_en": "Could you show me your boarding pass and passport, please?",
+          "tts_sha256": "fb6b58e1f5c5e7b2ad5cbd9e7df6e61f26774c9b3df43ee1d3458eb4d863665f"
+        },
+        {
+          "lexeme": "carry-on bag",
+          "meaning_es": "equipaje de mano",
+          "example_en": "This carry-on bag fits in the overhead bin.",
+          "tts_sha256": "7449d336bda3b173816d26985ca4d0154d590a705074056ba5e529e53002f6a0"
+        },
+        {
+          "lexeme": "layover",
+          "meaning_es": "escala entre vuelos",
+          "example_en": "I have a two-hour layover in Miami.",
+          "tts_sha256": "250bf8f6050ab2ba0a19d29bb1790ea299885fb080c777f6428a49d33f47f277"
+        },
+        {
+          "lexeme": "gate change",
+          "meaning_es": "cambio de puerta",
+          "example_en": "There was a last-minute gate change to B14.",
+          "tts_sha256": "3807eb3925a0e513b317a2fef4f303ed944a94e893f6c3def72489097719f02e"
+        }
+      ],
+      "grammar_notes_es": [
+        "En inglés la edad y estados como hambre o prisa usan 'be', jamás 'have' ('I'm in a rush', no 'I have rush').",
+        "En migración responde directo: 'I'm here on business for four days' o 'I'm here on vacation'."
+      ],
+      "missions_es": [
+        "Explicar en migración si viajas por negocios o turismo y por cuántos días",
+        "Preguntar en qué puerta embarca tu vuelo de conexión",
+        "Confirmar si tu maleta de mano entra en cabina"
+      ],
+      "writing_prompt_en": "Write a 35-word WhatsApp message to a colleague waiting at arrivals: tell them you landed, you are at passport control, and you will meet them outside Terminal 2.",
+      "exercises": [
+        {
+          "item_id": "a1_n1_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "El agente migratorio pregunta el motivo de tu viaje profesional:",
+          "prompt_en": "Officer: 'What's the purpose of your trip?' — You: '___'",
+          "target_lexeme": "on business",
+          "grammar_tag": "a1_preposition_on_business",
+          "explanation_es": "En inglés se dice 'on business' o 'on vacation'.\nEvita el calco 'for business' o 'make business' al pasar migración.",
+          "tts_text": "I'm here on business for three days.",
+          "tts_sha256": "3aec82676295b835878e3991e95658e06b0278c71816eeb7a1b79d5de4c87c07",
+          "canonical_answer": "I'm here on business for three days.",
+          "accepted_answers": [
+            "I'm here on business for three days."
+          ],
+          "options": [
+            "I'm here on business for three days.",
+            "I am here for make business three days.",
+            "I have a travel of work.",
+            "For business in the hotel."
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n1_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el aviso en el mostrador y completa las dos palabras clave:",
+          "prompt_en": "Can I see your ___ and passport, please?",
+          "target_lexeme": "boarding pass",
+          "grammar_tag": "a1_travel_collocations",
+          "explanation_es": "'Boarding pass' es el término estándar en todo aeropuerto para tu pase de abordar.",
+          "tts_text": "Can I see your boarding pass and passport, please?",
+          "tts_sha256": "89ead0cbcca281ef789e4573bcc36eccbda61cb1a5c9f2286b6c3cf6537548fb",
+          "canonical_answer": "boarding pass",
+          "accepted_answers": [
+            "boarding pass"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Can I see your ___ and passport, please?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n1_ex3",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Tienes apenas 25 minutos para conectar vuelos. ¿Cómo lo expresas naturalmente?",
+          "prompt_en": "Excuse me, ___ — my connecting flight boards in twenty minutes.",
+          "target_lexeme": "in a rush",
+          "grammar_tag": "a1_be_vs_have_states",
+          "explanation_es": "El español usa 'tener prisa', pero el inglés exige el verbo 'be': 'I'm in a rush' o 'I'm in a hurry'.",
+          "tts_text": "Excuse me, I'm in a rush — my connecting flight boards in twenty minutes.",
+          "tts_sha256": "fbc64990d6f430114fb4d27717cc7b49762927e97e8db3fe63f1a5c07a437c88",
+          "canonical_answer": "I'm in a rush",
+          "accepted_answers": [
+            "I'm in a rush"
+          ],
+          "options": [
+            "I have mucha rush",
+            "I'm in a rush",
+            "I am with hurry",
+            "I make hurry now"
+          ],
+          "correct_index": 1,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n1_ex4",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Une ambas ideas con el conector básico correcto:",
+          "prompt_en": "Flight 402 is delayed [ ___ ] the weather in Chicago is rough.",
+          "target_lexeme": "because",
+          "grammar_tag": "a1_basic_cause_connector",
+          "explanation_es": "Usa 'because' seguido de sujeto + verbo ('the weather is...') para dar la causa directa.",
+          "tts_text": "Flight 402 is delayed because the weather in Chicago is rough.",
+          "tts_sha256": "130d72de0f94470aff3132e81151ce1ab10ad33695f18fa179094199d220c45c",
+          "canonical_answer": "because",
+          "accepted_answers": [
+            "because"
+          ],
+          "options": [
+            "because",
+            "but",
+            "or",
+            "until"
+          ],
+          "correct_index": 0,
+          "clause_a": "Flight 402 is delayed",
+          "clause_b": "the weather in Chicago is rough.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n1_ex5",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Corrige este 'spanglish' típico al preguntar por tu puerta de salida:",
+          "prompt_en": "Where is the gate for take the flight to London?",
+          "target_lexeme": "which gate",
+          "grammar_tag": "a1_wh_questions_travel",
+          "explanation_es": "Para elegir entre puertas numeradas usa 'Which gate / What gate'.\nNunca uses 'for take' (en inglés el propósito nunca es 'for + verbo base').",
+          "tts_text": "Which gate is the flight to London departing from?",
+          "tts_sha256": "c91d0522c87128089f3e60243d3aa7fa3181f68e9e3115182fec6e77e1fac4c0",
+          "canonical_answer": "Which gate is the flight to London departing from?",
+          "accepted_answers": [
+            "Which gate is the flight to London departing from?",
+            "What gate is the flight to London?",
+            "What gate does the flight to London leave from?"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Where is the gate for take the flight to London?"
+        },
+        {
+          "item_id": "a1_n1_ex6",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha al tripulante de cabina y completa la contracción real:",
+          "prompt_en": "___ need to place your laptop bag under the seat in front of you.",
+          "target_lexeme": "you'll",
+          "grammar_tag": "a1_contractions_listening",
+          "explanation_es": "'You'll' ('You will') se pronuncia muy corto en avisos de cabina para dar instrucciones amables.",
+          "tts_text": "You'll need to place your laptop bag under the seat in front of you.",
+          "tts_sha256": "fbd07000aa60ca0aa8c8ad689d4e50855e97b36d5f380aa63b923d2cd9b070fa",
+          "canonical_answer": "You'll",
+          "accepted_answers": [
+            "You'll",
+            "you'll",
+            "You will"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "___ need to place your laptop bag under the seat in front of you.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n1_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Escribe en inglés 'escala' (entre dos vuelos):",
+          "prompt_en": "We have a three-hour ___ in Madrid before flying to Bogota.",
+          "target_lexeme": "layover",
+          "grammar_tag": "a1_travel_lexis",
+          "explanation_es": "'Layover' es la palabra natural para una escala corta de conexión aérea.",
+          "tts_text": "We have a three-hour layover in Madrid before flying to Bogota.",
+          "tts_sha256": "5af232020225d7686184429742f1021cf33f7ef92a29aab55d777c105d6ed579",
+          "canonical_answer": "layover",
+          "accepted_answers": [
+            "layover",
+            "stopover"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "a1-travel-hotel-checkin-02",
+      "cefr_level": "A1",
+      "skill_focus": "speaking",
+      "order_index": 2,
+      "domain": "hospitality_checkin",
+      "title": "Check-in en hotel, solicitudes de habitación y horarios",
+      "summary_es": "Regístrate con solvencia usando 'under + apellido' y pide servicios con cortesía real.\nEvita sonar imperativo con el personal de recepción.",
+      "glossary": [
+        {
+          "lexeme": "reservation under",
+          "meaning_es": "reserva a nombre de",
+          "example_en": "Hi, I have a reservation under Rojas.",
+          "tts_sha256": "6084d79d94783803f882247e13b72033c0ec56b631930491b41bf0a00fbe56a0"
+        },
+        {
+          "lexeme": "front desk",
+          "meaning_es": "recepción del hotel",
+          "example_en": "Just dial zero to reach the front desk anytime.",
+          "tts_sha256": "441b6aac0bd5f25c4927be84bc5d85f2356f90644d50175aa11b927654896036"
+        },
+        {
+          "lexeme": "late check-out",
+          "meaning_es": "salida extendida",
+          "example_en": "Is a 1 p.m. late check-out available today?",
+          "tts_sha256": "8cf5c98467daa920da194a1ce9d02032e2b2c31c3aa454e581c3e202a99eab97"
+        },
+        {
+          "lexeme": "included",
+          "meaning_es": "incluido en la tarifa",
+          "example_en": "Is breakfast included in the room rate?",
+          "tts_sha256": "4a2346daea84d42c8bfc4f57f7181d3222c059c9ee549137684e266ddc3dae0f"
+        }
+      ],
+      "grammar_notes_es": [
+        "Para decir 'a nombre de' en reservas se usa siempre 'under' ('a reservation under Lopez'), nunca 'at the name of'.",
+        "En preguntas con 'be' invierte orden: 'Is breakfast included?' (no 'Breakfast is included?' en registro cuidado)."
+      ],
+      "missions_es": [
+        "Dar tu nombre de reserva usando 'under + apellido'",
+        "Preguntar a qué hora sirve el desayuno y si está incluido",
+        "Pedir conexión Wi-Fi o late check-out con cortesía"
+      ],
+      "writing_prompt_en": "Write a 35-word note in the hotel app chat asking for two extra towels in room 508 and confirming what time breakfast starts tomorrow.",
+      "exercises": [
+        {
+          "item_id": "a1_n2_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Llegas a recepción para registrarte. ¿Qué frase suena 100% nativa?",
+          "prompt_en": "Good evening, I have a reservation ___ Navarro for two nights.",
+          "target_lexeme": "reservation under",
+          "grammar_tag": "a1_hotel_preposition_under",
+          "explanation_es": "En hoteles y restaurantes angloparlantes siempre dices 'a reservation under + apellido'.\n'At the name of' es traducción literal del español.",
+          "tts_text": "Good evening, I have a reservation under Navarro for two nights.",
+          "tts_sha256": "e28d019210ab8122d2133bc5fc01060d6b427eac8b79251519da90ce7d9b5973",
+          "canonical_answer": "under",
+          "accepted_answers": [
+            "under"
+          ],
+          "options": [
+            "under",
+            "at the name of",
+            "in name of",
+            "for name"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n2_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha al recepcionista y completa la pregunta de pago:",
+          "prompt_en": "Which card would you like to put ___ file for incidentals?",
+          "target_lexeme": "on file",
+          "grammar_tag": "a1_preposition_on_file",
+          "explanation_es": "'Put a card on file' significa dejar una tarjeta registrada por cargos extras.",
+          "tts_text": "Which card would you like to put on file for incidentals?",
+          "tts_sha256": "993fbe15cfacd1f4fff7588fdd06a3a430222463ff167cfaaa4bc6016a5fafbe",
+          "canonical_answer": "on",
+          "accepted_answers": [
+            "on"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Which card would you like to put ___ file for incidentals?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n2_ex3",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Transforma esta orden brusca en una solicitud natural de hotel:",
+          "prompt_en": "Give me the Wi-Fi password and another key.",
+          "target_lexeme": "Could I get",
+          "grammar_tag": "a1_polite_requests_could_i_get",
+          "explanation_es": "'Could I get...?' transforma un imperativo seco ('Give me') en inglés amable e inmediato.",
+          "tts_text": "Could I get the Wi-Fi password and an extra room key, please?",
+          "tts_sha256": "b5140000b29a80405214e6ff665d65ee61958041cb2c06483f3265e0801597b0",
+          "canonical_answer": "Could I get the Wi-Fi password and an extra room key, please?",
+          "accepted_answers": [
+            "Could I get the Wi-Fi password and an extra room key, please?",
+            "Can I get the Wi-Fi password and another key, please?",
+            "Could you give me the Wi-Fi password and an extra key, please?"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Give me the Wi-Fi password and another key."
+        },
+        {
+          "item_id": "a1_n2_ex4",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Quieres saber si el desayuno viene con tu tarifa:",
+          "prompt_en": "Quick question — ___ in my rate?",
+          "target_lexeme": "is breakfast included",
+          "grammar_tag": "a1_be_question_inversion",
+          "explanation_es": "'Included' funciona con el verbo 'be'; al preguntar, invierte: 'Is breakfast included?'.\nNo mezcles 'does' con 'is'.",
+          "tts_text": "Quick question — is breakfast included in my rate?",
+          "tts_sha256": "a13651ad1de7f919cd77345a1e7e965e069cf0c85e27634f5a6f28dd0f6ce7eb",
+          "canonical_answer": "is breakfast included",
+          "accepted_answers": [
+            "is breakfast included"
+          ],
+          "options": [
+            "is breakfast included",
+            "breakfast is include",
+            "does breakfast is included",
+            "has breakfast included"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n2_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Conecta estas dos frases en recepción:",
+          "prompt_en": "Your room isn't ready quite yet, [ ___ ] we can store your luggage right here for free.",
+          "target_lexeme": "but",
+          "grammar_tag": "a1_contrast_but",
+          "explanation_es": "'But' contrapone el inconveniente inicial con la solución inmediata que te ofrece el hotel.",
+          "tts_text": "Your room isn't ready quite yet, but we can store your luggage right here for free.",
+          "tts_sha256": "522df58a2065fd108d3f04e650e0aa55eeef422ca6abf808c6ef127d2569d713",
+          "canonical_answer": "but",
+          "accepted_answers": [
+            "but"
+          ],
+          "options": [
+            "but",
+            "because",
+            "or",
+            "so that"
+          ],
+          "correct_index": 0,
+          "clause_a": "Your room isn't ready quite yet,",
+          "clause_b": "we can store your luggage right here for free.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n2_ex6",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el horario del gimnasio y completa:",
+          "prompt_en": "Breakfast runs from six-thirty ___ ten on weekdays.",
+          "target_lexeme": "from ... until",
+          "grammar_tag": "a1_time_range_prepositions",
+          "explanation_es": "'From X until/to Y' marca con claridad el inicio y cierre de cualquier servicio.",
+          "tts_text": "Breakfast runs from six-thirty until ten on weekdays.",
+          "tts_sha256": "4f8597f59675a2108325b3c04cbe5caf17f51743a9e5f0138dd35dfced4f73e5",
+          "canonical_answer": "until",
+          "accepted_answers": [
+            "until",
+            "till",
+            "to"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Breakfast runs from six-thirty ___ ten on weekdays.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n2_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Escribe cómo se llama la 'recepción' de un hotel en EE. UU./Canadá (dos palabras):",
+          "prompt_en": "Please leave your key card at the ___ when you check out.",
+          "target_lexeme": "front desk",
+          "grammar_tag": "a1_hotel_lexis",
+          "explanation_es": "'Front desk' es la expresión más usada en Norteamérica para la recepción del hotel.",
+          "tts_text": "Please leave your key card at the front desk when you check out.",
+          "tts_sha256": "7c9658d8cd8996d2b75cf9830aec365ae3a19bf3b1a1e47d303b48ba7090d352",
+          "canonical_answer": "front desk",
+          "accepted_answers": [
+            "front desk",
+            "reception"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "a1-daily-dining-orders-03",
+      "cefr_level": "A1",
+      "skill_focus": "speaking",
+      "order_index": 3,
+      "domain": "dining_and_cafes",
+      "title": "Cafeterías, restaurantes y cuenta sin errores",
+      "summary_es": "Pide comida y café con las estructuras reales ('I'll have...', 'on the side') en lugar de 'I want'.\nGestiona alergias y pago dividido con naturalidad.",
+      "glossary": [
+        {
+          "lexeme": "I'll have",
+          "meaning_es": "voy a pedir / tomaré",
+          "example_en": "I'll have the grilled salmon with roasted vegetables.",
+          "tts_sha256": "7e6c43a3bf659b2ffc900e32c252899dd59e1b3fdb827eaa6e3c6b106f555a5b"
+        },
+        {
+          "lexeme": "on the side",
+          "meaning_es": "aparte (salsa/aderezo)",
+          "example_en": "Could I get the dressing on the side, please?",
+          "tts_sha256": "63997fe03c522d6aa777aace8a780251860f485e6b0eddab33d6bd82f2dae7cf"
+        },
+        {
+          "lexeme": "to go",
+          "meaning_es": "para llevar",
+          "example_en": "Just a flat white to go, please.",
+          "tts_sha256": "b910b39a42f2bd31da2fbb682bb9ca79209b6c69406d1dc932ae56154986ca75"
+        },
+        {
+          "lexeme": "split the bill",
+          "meaning_es": "dividir la cuenta",
+          "example_en": "Can we split the bill two ways?",
+          "tts_sha256": "1f8abe601d6017d1d203a93423a1d4b4fd1ca82f1b5383d0f6e3c2e7b561affe"
+        }
+      ],
+      "grammar_notes_es": [
+        "Al pedir en mesa usa 'I'll have...' o 'Could I get...'. Decir 'I want the chicken' suena infantil o cortante.",
+        "Para pedir la cuenta di 'Could we get the check, please?' (US) o 'the bill' (UK)."
+      ],
+      "missions_es": [
+        "Pedir un plato principal usando 'I'll have...' y el aderezo 'on the side'",
+        "Consultar si un plato contiene frutos secos o lácteos",
+        "Pedir la cuenta y preguntar si pueden dividirla"
+      ],
+      "writing_prompt_en": "Write a 35-word reservation note on OpenTable for four people at 8:00 p.m., requesting a quiet table and mentioning one guest is gluten-free.",
+      "exercises": [
+        {
+          "item_id": "a1_n3_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "El mesero pregunta qué vas a ordenar. Elige la respuesta natural:",
+          "prompt_en": "Server: 'Are you ready to order?' — You: 'Yes, ___ the roast chicken salad, please.'",
+          "target_lexeme": "I'll have",
+          "grammar_tag": "a1_ordering_ill_have",
+          "explanation_es": "En español decimos 'Tomo la ensalada', pero 'I take' es incorrecto al ordenar.\nLa fórmula nativa universal es 'I'll have...' o 'Could I get...'.",
+          "tts_text": "Yes, I'll have the roast chicken salad, please.",
+          "tts_sha256": "a4ef13b12a641ad5478d727ea0aa1f027fc5cb1a451e340335538c4a0d5038d0",
+          "canonical_answer": "I'll have",
+          "accepted_answers": [
+            "I'll have"
+          ],
+          "options": [
+            "I'll have",
+            "I take",
+            "I want eat",
+            "Give to me"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n3_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha al cliente pedir la salsa aparte y completa:",
+          "prompt_en": "Could I get the spicy sauce ___ the side?",
+          "target_lexeme": "on the side",
+          "grammar_tag": "a1_dining_preposition_on_the_side",
+          "explanation_es": "'On the side' sirve para pedir cualquier salsa, leche o acompañamiento por separado.",
+          "tts_text": "Could I get the spicy sauce on the side?",
+          "tts_sha256": "777622f90d0c3aa019ce64aad45169f682fde78f4bcde70e96d20a7f7c3fefe3",
+          "canonical_answer": "on",
+          "accepted_answers": [
+            "on"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Could I get the spicy sauce ___ the side?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n3_ex3",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Quieres saber si la sopa lleva lácteos:",
+          "prompt_en": "Excuse me, ___ any dairy in the mushroom soup?",
+          "target_lexeme": "is there",
+          "grammar_tag": "a1_there_is_questions",
+          "explanation_es": "Para preguntar '¿hay...?' con sustantivos incontables ('dairy', 'garlic') usa 'Is there any...?'.\nNunca uses 'Have' sin sujeto como traducción de 'hay'.",
+          "tts_text": "Excuse me, is there any dairy in the mushroom soup?",
+          "tts_sha256": "f6283f3dd76458958c4a3ddafcc5737d8acfa6cbdd349f593b24156fdd697a48",
+          "canonical_answer": "is there",
+          "accepted_answers": [
+            "is there"
+          ],
+          "options": [
+            "is there",
+            "have it",
+            "there are",
+            "has"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n3_ex4",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Une tu pedido en una cafetería:",
+          "prompt_en": "I'd love an iced americano, [ ___ ] no sugar, please.",
+          "target_lexeme": "with no",
+          "grammar_tag": "a1_with_no_modifier",
+          "explanation_es": "'With no sugar' o 'without sugar' son naturales; evita el doble negativo 'without no sugar'.",
+          "tts_text": "I'd love an iced americano, with no sugar, please.",
+          "tts_sha256": "ffbd4b01b45cb8c4ceed3d09076c4f2112bba37f248fe3e88ebfb516d75e59cd",
+          "canonical_answer": "with",
+          "accepted_answers": [
+            "with"
+          ],
+          "options": [
+            "with",
+            "without no",
+            "by",
+            "from"
+          ],
+          "correct_index": 0,
+          "clause_a": "I'd love an iced americano,",
+          "clause_b": "no sugar, please.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n3_ex5",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Reescribe este pedido literal en inglés auténtico de restaurante:",
+          "prompt_en": "Bring us the account for pay separate.",
+          "target_lexeme": "split the check",
+          "grammar_tag": "a1_check_vs_account_false_friend",
+          "explanation_es": "'Account' es cuenta bancaria o de usuario, jamás la cuenta del restaurante ('check' / 'bill').\nPara pagar separado usa 'split the check/bill'.",
+          "tts_text": "Could we get the check and split it, please?",
+          "tts_sha256": "a3be3bf04c7d081ec45bcc0216670f8ad655060b7088cd5e65d2f4c565dce914",
+          "canonical_answer": "Could we get the check and split it, please?",
+          "accepted_answers": [
+            "Could we get the check and split it, please?",
+            "Can we get the bill and split it, please?",
+            "Could we get Separate checks, please?",
+            "Could we get the check, please? Can we split it?"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Bring us the account for pay separate."
+        },
+        {
+          "item_id": "a1_n3_ex6",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha la pregunta típica en cafetería y completa:",
+          "prompt_en": "For here or ___?",
+          "target_lexeme": "to go",
+          "grammar_tag": "a1_for_here_or_to_go",
+          "explanation_es": "'For here or to go?' ('¿Para comer aquí o para llevar?') es la frase más repetida en cafeterías.",
+          "tts_text": "For here or to go?",
+          "tts_sha256": "80c6cffdbd6448c82bc52ff38bc40c35652c593a48bef5a36d1283ce8d5245a9",
+          "canonical_answer": "to go",
+          "accepted_answers": [
+            "to go"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "For here or ___?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n3_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Escribe el verbo para 'dividir' la cuenta entre amigos:",
+          "prompt_en": "Let's ___ the bill evenly three ways.",
+          "target_lexeme": "split",
+          "grammar_tag": "a1_dining_lexis_split",
+          "explanation_es": "'Split the bill' suena mucho más idiomático y ágil que 'divide the bill'.",
+          "tts_text": "Let's split the bill evenly three ways.",
+          "tts_sha256": "f7bfaccb3525a92a698ff188e786098632f568cb7f5c02eb76b4ec0da481a3ef",
+          "canonical_answer": "split",
+          "accepted_answers": [
+            "split",
+            "divide"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "a1-grammar-time-prepositions-04",
+      "cefr_level": "A1",
+      "skill_focus": "grammar",
+      "order_index": 4,
+      "domain": "scheduling_and_time",
+      "title": "Coordinación de agenda y dominio exacto de IN / ON / AT",
+      "summary_es": "Elimina para siempre la duda entre 'in', 'on' y 'at' al fijar reuniones, vuelos y fechas.\nEn español todo es 'en' o 'el'; en inglés depende de la escala temporal.",
+      "glossary": [
+        {
+          "lexeme": "on Tuesday",
+          "meaning_es": "el martes",
+          "example_en": "Are you free on Tuesday morning?",
+          "tts_sha256": "e1288d6812cf05ceb9045cbd149fea9ebbd8c3848e9362af706aa7be1d8cb0be"
+        },
+        {
+          "lexeme": "at 3:30 p.m.",
+          "meaning_es": "a las 3:30 p.m.",
+          "example_en": "Let's jump on a quick call at 3:30 p.m.",
+          "tts_sha256": "d4bfc0c520326f4519502bd40a663055ad2104be76c64ba44fe50f3e28d3875a"
+        },
+        {
+          "lexeme": "in November",
+          "meaning_es": "en noviembre",
+          "example_en": "Our annual summit takes place in November.",
+          "tts_sha256": "ee3d3688506447fd4389690af1aa3ff1d81c6bf635a29b302e8a81876ade6e7f"
+        },
+        {
+          "lexeme": "reschedule",
+          "meaning_es": "reprogramar",
+          "example_en": "Can we reschedule our sync for Thursday?",
+          "tts_sha256": "54b8b9cb3942fbbb2838efe6424f03d8a28ebdc7619ebbb50bb15ad2ac2f254a"
+        }
+      ],
+      "grammar_notes_es": [
+        "Regla piramidal: AT = hora exacta ('at 9 a.m.'), ON = día/fecha concreta ('on Monday', 'on May 5th'), IN = mes/año/parte del día ('in July').",
+        "Jamás pongas el artículo 'the' antes de los días: di 'on Friday', nunca 'the Friday'."
+      ],
+      "missions_es": [
+        "Proponer una llamada indicando día con 'on' y hora exacta con 'at'",
+        "Avisar en qué mes ocurre un lanzamiento usando 'in'",
+        "Reprogramar una cita corta de hoy para mañana por la mañana"
+      ],
+      "writing_prompt_en": "Write a 40-word email proposing a 15-minute call on Wednesday at 10:00 a.m. or Thursday in the afternoon to confirm project dates in December.",
+      "exercises": [
+        {
+          "item_id": "a1_n4_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Fijas día y hora exacta con un cliente:",
+          "prompt_en": "Does a quick call ___ Thursday ___ 11:00 a.m. work for you?",
+          "target_lexeme": "on + day / at + hour",
+          "grammar_tag": "a1_prepositions_in_on_at",
+          "explanation_es": "Días de la semana llevan siempre 'on' ('on Thursday') y horas exactas llevan 'at' ('at 11:00 a.m.').\nNunca digas 'the Thursday' calcando 'el jueves'.",
+          "tts_text": "Does a quick call on Thursday at 11:00 a.m. work for you?",
+          "tts_sha256": "ae7a59d86da321fee212bd316a108c5d5cc95654493c79c4d9ee9877295f98e6",
+          "canonical_answer": "on / at",
+          "accepted_answers": [
+            "on / at"
+          ],
+          "options": [
+            "on / at",
+            "the / at",
+            "in / on",
+            "at / on"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n4_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Hablas de una fecha completa con día del mes:",
+          "prompt_en": "The new pricing goes live ___ October 15th.",
+          "target_lexeme": "on + date",
+          "grammar_tag": "a1_prepositions_on_dates",
+          "explanation_es": "Aunque aparezca el mes, si incluye el día específico ('October 15th') manda el día y exige 'on'.",
+          "tts_text": "The new pricing goes live on October 15th.",
+          "tts_sha256": "a97746c78c725fb84ed8c1bcb98d99c51b4556e1db8bc684dd84f5bd5ad7ee34",
+          "canonical_answer": "on",
+          "accepted_answers": [
+            "on"
+          ],
+          "options": [
+            "in",
+            "on",
+            "at",
+            "from"
+          ],
+          "correct_index": 1,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n4_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el mensaje de voz y escribe la preposición correcta:",
+          "prompt_en": "I usually check emails ___ the morning before stand-up.",
+          "target_lexeme": "in the morning",
+          "grammar_tag": "a1_parts_of_day_prepositions",
+          "explanation_es": "Decimos 'in the morning / in the afternoon / in the evening', pero 'at night'.",
+          "tts_text": "I usually check emails in the morning before stand-up.",
+          "tts_sha256": "22f4240fa7a9ef0381bd9e56e28bf9949d5d5c11a92a752282aaa714aaa5a416",
+          "canonical_answer": "in",
+          "accepted_answers": [
+            "in"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "I usually check emails ___ the morning before stand-up.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n4_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Corrige los dos errores clásicos de preposición/artículo:",
+          "prompt_en": "See you the Monday in the night.",
+          "target_lexeme": "on Monday night",
+          "grammar_tag": "a1_no_article_days_of_week",
+          "explanation_es": "Elimina 'the' antes de 'Monday' -> 'on Monday', y usa 'at night' (o directo 'on Monday night').",
+          "tts_text": "See you on Monday at night.",
+          "tts_sha256": "b5c02508b1f80f54d4f343235c9b2f21256db5d8001b433e6ff170ae40d64f68",
+          "canonical_answer": "See you on Monday at night.",
+          "accepted_answers": [
+            "See you on Monday at night.",
+            "See you on Monday night.",
+            "I'll see you on Monday night."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "See you the Monday in the night."
+        },
+        {
+          "item_id": "a1_n4_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Conecta disponibilidad en tu calendario:",
+          "prompt_en": "I'm booked until noon, [ ___ ] I'm wide open after 2 p.m.",
+          "target_lexeme": "wide open",
+          "grammar_tag": "a1_calendar_availability",
+          "explanation_es": "'Booked' indica agenda ocupada y 'wide open' indica disponibilidad total después de esa hora.",
+          "tts_text": "I'm booked until noon, but I'm wide open after 2 p.m.",
+          "tts_sha256": "d8bf28392562d9b60fa47208977af6cf279fdeab12ba652f0a32c79225608300",
+          "canonical_answer": "but",
+          "accepted_answers": [
+            "but"
+          ],
+          "options": [
+            "but",
+            "because",
+            "or",
+            "so"
+          ],
+          "correct_index": 0,
+          "clause_a": "I'm booked until noon,",
+          "clause_b": "I'm wide open after 2 p.m.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n4_ex6",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha y completa el verbo clave de agenda:",
+          "prompt_en": "Something urgent came up — could we ___ to tomorrow morning?",
+          "target_lexeme": "reschedule",
+          "grammar_tag": "a1_schedule_verbs",
+          "explanation_es": "'Reschedule' es el verbo profesional exacto para cambiar la hora o día de una reunión.",
+          "tts_text": "Something urgent came up — could we reschedule to tomorrow morning?",
+          "tts_sha256": "6f8427692569902a80c07b4e22dd0c84afe569fe0e1c632230a418de6fca48f3",
+          "canonical_answer": "reschedule",
+          "accepted_answers": [
+            "reschedule",
+            "move it"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Something urgent came up — could we ___ to tomorrow morning?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n4_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Completa la preposición exacta antes de un mes sin día:",
+          "prompt_en": "We close our fiscal year ___ December.",
+          "target_lexeme": "in + month",
+          "grammar_tag": "a1_preposition_in_months",
+          "explanation_es": "Meses, estaciones y años sueltos siempre usan 'in' ('in December', 'in 2027').",
+          "tts_text": "We close our fiscal year in December.",
+          "tts_sha256": "d0fa9af1afbc38d23965d88593f2ba4fd6f23d30b8600caa83fd9ab1b423920e",
+          "canonical_answer": "in",
+          "accepted_answers": [
+            "in"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "a1-speaking-fluid-questions-05",
+      "cefr_level": "A1",
+      "skill_focus": "grammar",
+      "order_index": 5,
+      "domain": "everyday_conversations",
+      "title": "Preguntas fluidas en presente sin olvidar auxiliares",
+      "summary_es": "Automatiza el orden 'Wh- + do/does + sujeto + verbo base' para preguntar sin trabarte.\nDistingue cuándo pregunta 'be' y cuándo pregunta 'do/does'.",
+      "glossary": [
+        {
+          "lexeme": "How long does it take",
+          "meaning_es": "cuánto tiempo toma",
+          "example_en": "How long does it take to get downtown by train?",
+          "tts_sha256": "d9780bd46a4890e20a63a47bd6b8019f36d55133f76da516eb6c9381f16d562b"
+        },
+        {
+          "lexeme": "Where are you based",
+          "meaning_es": "dónde resides / trabajas",
+          "example_en": "Where are you based right now?",
+          "tts_sha256": "8cee4236d3332bc6526a384d356fe09085789f5d666e11dfe1654ef1778fb28a"
+        },
+        {
+          "lexeme": "What do you do",
+          "meaning_es": "a qué te dedicas",
+          "example_en": "What do you do at LEFT Corp?",
+          "tts_sha256": "8dab9af401b92fcfd15e26c81296694ec63c32415e4a808db4187f4726c54de0"
+        },
+        {
+          "lexeme": "work remotely",
+          "meaning_es": "trabajar en remoto",
+          "example_en": "Does your team work remotely on Fridays?",
+          "tts_sha256": "39890a4ee749ff8b93ba995a2d7c4c7f8757a108ec47101e398a0477e77b0d2d"
+        }
+      ],
+      "grammar_notes_es": [
+        "Con cualquier verbo de acción en presente necesitas 'do/does' y el verbo vuelve a su forma base ('Does it include...?', nunca 'Includes?').",
+        "Con adjetivos, ubicaciones o participios como 'based', usa 'are/is' sin 'do': 'Where are you based?'."
+      ],
+      "missions_es": [
+        "Preguntar a un nuevo contacto dónde está ubicado ('Where are you based?')",
+        "Preguntar cuánto tarda el trayecto al centro o a la oficina",
+        "Consultar qué rol cumple una persona en su empresa"
+      ],
+      "writing_prompt_en": "Write 4 natural questions (35-45 words total) to ask a new international teammate in Slack: where they are based, what role they have, and what time they start work.",
+      "exercises": [
+        {
+          "item_id": "a1_n5_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Conoces a alguien en un evento profesional y quieres saber dónde vive/opera:",
+          "prompt_en": "Nice to meet you, Sofia! Where ___?",
+          "target_lexeme": "Where are you based",
+          "grammar_tag": "a1_be_vs_do_questions",
+          "explanation_es": "'Where are you based?' es el saludo profesional estándar hoy.\nComo usa 'are', jamás agregues 'do'.",
+          "tts_text": "Nice to meet you, Sofia! Where are you based?",
+          "tts_sha256": "a27e4c7922629f331bd0dafcbb10da865aac232f6165dc617b0febdf33755bea",
+          "canonical_answer": "are you based",
+          "accepted_answers": [
+            "are you based"
+          ],
+          "options": [
+            "are you based",
+            "do you are based",
+            "you live now",
+            "is you based"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n5_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Preguntas cuánto demora el tren al aeropuerto:",
+          "prompt_en": "___ to get to the airport from here?",
+          "target_lexeme": "How long does it take",
+          "grammar_tag": "a1_does_auxiliary_base_verb",
+          "explanation_es": "'How long does it take...?' requiere 'does' + sujeto 'it' + verbo sin '-s' ('take').",
+          "tts_text": "How long does it take to get to the airport from here?",
+          "tts_sha256": "5fcdda2de00b33e9779b069c910769271931355caaa8247d52c8cdee1528f861",
+          "canonical_answer": "How long does it take",
+          "accepted_answers": [
+            "How long does it take"
+          ],
+          "options": [
+            "How long takes",
+            "How long does it take",
+            "How much time it takes",
+            "How long does it takes"
+          ],
+          "correct_index": 1,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n5_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha la pregunta sobre el puesto de trabajo y completa:",
+          "prompt_en": "So, what ___ you do on the product team?",
+          "target_lexeme": "What do you do",
+          "grammar_tag": "a1_what_do_you_do",
+          "explanation_es": "El primer 'do' es el auxiliar de pregunta y el segundo 'do' es el verbo principal ('hacer/dedicarse').",
+          "tts_text": "So, what do you do on the product team?",
+          "tts_sha256": "64d1f61e2f1702518dff12ab7592b6adb7b5ade87404660f1281a131a9689327",
+          "canonical_answer": "do",
+          "accepted_answers": [
+            "do"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "So, what ___ you do on the product team?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n5_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Corrige esta pregunta directa traducida del español:",
+          "prompt_en": "Your company has offices in Madrid?",
+          "target_lexeme": "Does ... have",
+          "grammar_tag": "a1_third_person_does_have",
+          "explanation_es": "En tercera persona singular ('your company') abre con 'Does' y cambia 'has' a forma base 'have'.",
+          "tts_text": "Does your company have offices in Madrid?",
+          "tts_sha256": "5a8f82c417086b6122ddcb6d79ce4bbe2603c570c20b22c37b85d1b4e7c5d030",
+          "canonical_answer": "Does your company have offices in Madrid?",
+          "accepted_answers": [
+            "Does your company have offices in Madrid?",
+            "Do you have offices in Madrid?"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Your company has offices in Madrid?"
+        },
+        {
+          "item_id": "a1_n5_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Enlaza las dos partes de tu respuesta:",
+          "prompt_en": "I live in Monterrey, [ ___ ] most of my clients are in Austin and Toronto.",
+          "target_lexeme": "and",
+          "grammar_tag": "a1_compound_sentence_and",
+          "explanation_es": "Conecta dos hechos complementarios sobre tu perfil profesional con fluidez limpia.",
+          "tts_text": "I live in Monterrey, and most of my clients are in Austin and Toronto.",
+          "tts_sha256": "aac47710fd4676b4dcbbb10736578dbca1776a02841148082e9f64153bc166e8",
+          "canonical_answer": "and",
+          "accepted_answers": [
+            "and"
+          ],
+          "options": [
+            "and",
+            "because of",
+            "until",
+            "during"
+          ],
+          "correct_index": 0,
+          "clause_a": "I live in Monterrey,",
+          "clause_b": "most of my clients are in Austin and Toronto.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n5_ex6",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha y escribe el auxiliar correcto para tercera persona:",
+          "prompt_en": "What time ___ the shuttle leave from the hotel?",
+          "target_lexeme": "What time does",
+          "grammar_tag": "a1_question_word_order",
+          "explanation_es": "'The shuttle' equivale a 'it', por lo que exige 'does' + 'leave' en forma base.",
+          "tts_text": "What time does the shuttle leave from the hotel?",
+          "tts_sha256": "6633f8bc271333bb7ff658c9b48f77414fa787edd401334f38ae07138eaad2c1",
+          "canonical_answer": "does",
+          "accepted_answers": [
+            "does"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "What time ___ the shuttle leave from the hotel?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n5_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Escribe el adverbio en inglés para 'en remoto / a distancia':",
+          "prompt_en": "Our engineering team works ___ three days a week.",
+          "target_lexeme": "remotely",
+          "grammar_tag": "a1_workplace_adverbs",
+          "explanation_es": "'Work remotely' es la colocación natural en entornos modernos (evita 'work remote' en textos formales).",
+          "tts_text": "Our engineering team works remotely three days a week.",
+          "tts_sha256": "2046763030ca5093d3439679e624523d0ec69f9ff5ffa595f5fb45b4346263a3",
+          "canonical_answer": "remotely",
+          "accepted_answers": [
+            "remotely",
+            "from home"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "a1-work-first-contact-06",
+      "cefr_level": "A1",
+      "skill_focus": "lexical_range",
+      "order_index": 6,
+      "domain": "workplace_foundations",
+      "title": "Primer contacto laboral y contraste esencial MAKE vs DO",
+      "summary_es": "Separa desde el día uno qué sustantivos exigen 'make' y cuáles exigen 'do' en el trabajo.\nEn español ambos son 'hacer', por eso es una fuente constante de errores.",
+      "glossary": [
+        {
+          "lexeme": "make a decision",
+          "meaning_es": "tomar una decisión",
+          "example_en": "We need to make a decision before noon.",
+          "tts_sha256": "3256773f20d010cefa7d2ef2b8241f37d7fd790465de8560d00a6a7bd518f6c6"
+        },
+        {
+          "lexeme": "make a call",
+          "meaning_es": "hacer una llamada",
+          "example_en": "Give me two minutes — I need to make a quick call.",
+          "tts_sha256": "6700d368b7a7e34501f6f4ce12b27d1c043c384d44d182c935a83d5a2f7df399"
+        },
+        {
+          "lexeme": "do business",
+          "meaning_es": "hacer negocios",
+          "example_en": "We do business across Latin America and Europe.",
+          "tts_sha256": "94a493b8928ac96639eb7d493fc042fb54e03d29cd8d9a0cdc0af0a9d3573b27"
+        },
+        {
+          "lexeme": "sounds good",
+          "meaning_es": "me parece bien",
+          "example_en": "Thursday at ten sounds good to me!",
+          "tts_sha256": "40c05ed98d99456a50690327c82a5fc7ec34f4a8e1aab58b3b690f06cceb2954"
+        }
+      ],
+      "grammar_notes_es": [
+        "Usa DO para tareas, trabajo general y actividades ('do work', 'do business', 'do a favor').",
+        "Usa MAKE para crear, producir o elegir resultados ('make a decision', 'make a call', 'make a mistake', 'make progress')."
+      ],
+      "missions_es": [
+        "Usar 'make a decision' en lugar de 'take a decision'",
+        "Confirmar un acuerdo rápido usando 'Sounds good to me'",
+        "Pedir dos minutos para hacer una llamada ('make a quick call')"
+      ],
+      "writing_prompt_en": "Write a 40-word Slack message to a teammate saying their plan sounds good, you need to make one quick call first, and you will send the file right after.",
+      "exercises": [
+        {
+          "item_id": "a1_n6_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "En español decimos 'tomar una decisión'. ¿Cómo se dice en inglés natural?",
+          "prompt_en": "Let's review the numbers and ___ today.",
+          "target_lexeme": "make a decision",
+          "grammar_tag": "a1_make_vs_do_decisions",
+          "explanation_es": "En inglés las decisiones se 'crean': 'make a decision' (evita el calco hispano 'take a decision').",
+          "tts_text": "Let's review the numbers and make a decision today.",
+          "tts_sha256": "db0d335e1b1f5d831611dbc3dccf4f71f062b5bb9aacd9a5c44069dff698108b",
+          "canonical_answer": "make a decision",
+          "accepted_answers": [
+            "make a decision"
+          ],
+          "options": [
+            "make a decision",
+            "take a decision",
+            "do a decision",
+            "have a decision"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n6_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige el verbo exacto para hablar de operaciones comerciales:",
+          "prompt_en": "It's always a pleasure to ___ business with your team.",
+          "target_lexeme": "do business",
+          "grammar_tag": "a1_make_vs_do_business",
+          "explanation_es": "Siempre es 'do business', jamás 'make business'.\nEn cambio, sí decimos 'make money' o 'make a profit'.",
+          "tts_text": "It's always a pleasure to do business with your team.",
+          "tts_sha256": "66cd999702fe99fe244c87fe01375a00fc1f8ed078cfee7282941a39540a7cb1",
+          "canonical_answer": "do",
+          "accepted_answers": [
+            "do"
+          ],
+          "options": [
+            "do",
+            "make",
+            "take",
+            "realize"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n6_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha esta respuesta ágil de confirmación y completa:",
+          "prompt_en": "Ten o'clock ___ good to me — talk to you then!",
+          "target_lexeme": "sounds good to me",
+          "grammar_tag": "a1_conversational_confirmations",
+          "explanation_es": "'Sounds good (to me)' lleva '-s' porque equivale a '(That) sounds good'.",
+          "tts_text": "Ten o'clock sounds good to me — talk to you then!",
+          "tts_sha256": "fd125bb54ae920113c670f2427e0f232ac40a88c8bd75207e41be0fc88166a38",
+          "canonical_answer": "sounds",
+          "accepted_answers": [
+            "sounds"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Ten o'clock ___ good to me — talk to you then!",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n6_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Corrige los dos verbos mal calcados de 'hacer':",
+          "prompt_en": "Sorry, I did a mistake when I did the phone call.",
+          "target_lexeme": "make a mistake / make a call",
+          "grammar_tag": "a1_make_collocations",
+          "explanation_es": "Tanto 'mistake' como 'phone call' van siempre con 'make' ('made' en pasado), nunca con 'do'.",
+          "tts_text": "Sorry, I made a mistake when I made the phone call.",
+          "tts_sha256": "c34ccc7ca32082ba37f66b8197156c3e385a894f3c5f239177c6d0bd55077ca5",
+          "canonical_answer": "Sorry, I made a mistake when I made the phone call.",
+          "accepted_answers": [
+            "Sorry, I made a mistake when I made the phone call.",
+            "Sorry, I made a mistake when I made the call."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Sorry, I did a mistake when I did the phone call."
+        },
+        {
+          "item_id": "a1_n6_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Une estas dos acciones breves de oficina:",
+          "prompt_en": "I'll finish this report [ ___ ] send it over before five.",
+          "target_lexeme": "send it over",
+          "grammar_tag": "a1_phrasal_send_over",
+          "explanation_es": "'Send it over' suena mucho más natural que solo 'send it' al enviar un archivo a un colega.",
+          "tts_text": "I'll finish this report and send it over before five.",
+          "tts_sha256": "ae2edc13242603101e49186343d5fa8a8c300ce8e6f51a814a6145e1a0a0bb15",
+          "canonical_answer": "and",
+          "accepted_answers": [
+            "and"
+          ],
+          "options": [
+            "and",
+            "but",
+            "because",
+            "or"
+          ],
+          "correct_index": 0,
+          "clause_a": "I'll finish this report",
+          "clause_b": "send it over before five.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n6_ex6",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha y escribe el verbo correcto:",
+          "prompt_en": "Could you ___ me a quick favor and check the link?",
+          "target_lexeme": "do a favor",
+          "grammar_tag": "a1_make_vs_do_favor",
+          "explanation_es": "'Hacer un favor' en inglés es siempre 'do someone a favor', nunca 'make a favor'.",
+          "tts_text": "Could you do me a quick favor and check the link?",
+          "tts_sha256": "c6354e81d82c4084441a1a707b6568cc687e52a723b8eb30ed09e059472c5249",
+          "canonical_answer": "do",
+          "accepted_answers": [
+            "do"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Could you ___ me a quick favor and check the link?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "a1_n6_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Completa con 'make' o 'do' según corresponda a 'progress':",
+          "prompt_en": "We're glad to see the team ___ real progress every week.",
+          "target_lexeme": "make progress",
+          "grammar_tag": "a1_make_progress",
+          "explanation_es": "'Progress' es incontable (nunca 'a progress') y siempre se combina con 'make'.",
+          "tts_text": "We're glad to see the team make real progress every week.",
+          "tts_sha256": "869ed33e77c454fe4db412dab05bf53053dc01eec85a59c743138c52a89eccdc",
+          "canonical_answer": "make",
+          "accepted_answers": [
+            "make",
+            "making"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1276 @@
+{
+  "cefr_level": "B1",
+  "version": "2.0.0",
+  "nodes": [
+    {
+      "node_slug": "b1-lexical-work-phrasal-verbs-01",
+      "cefr_level": "B1",
+      "skill_focus": "lexical_range",
+      "order_index": 1,
+      "domain": "team_operations",
+      "title": "Phrasal verbs esenciales de oficina: seguimiento, cambios e investigación",
+      "summary_es": "Sustituye verbos rígidos de origen latino ('investigate', 'cancel', 'postpone') por los phrasal verbs\nque realmente usan a diario los equipos internacionales.",
+      "glossary": [
+        {
+          "lexeme": "follow up on",
+          "meaning_es": "hacer seguimiento a",
+          "example_en": "I'll follow up on the client's questions this afternoon.",
+          "tts_sha256": "a0d01604a1809a8df4b3c4e8140869fdca3db2442cd0411eb8455de4917b3c23"
+        },
+        {
+          "lexeme": "push back",
+          "meaning_es": "posponer / mover hacia adelante",
+          "example_en": "Can we push the meeting back by thirty minutes?",
+          "tts_sha256": "675f711a55d0d2574ae622aae90f8b0d3efe81edf2709200b8e53c4cf9f3374e"
+        },
+        {
+          "lexeme": "call off",
+          "meaning_es": "cancelar por completo",
+          "example_en": "They decided to call off Friday's offsite due to the storm.",
+          "tts_sha256": "428e8e72b6e3bb0bb272341426fb45feed5cb9ec0f3c3473e34a44da5674b539"
+        },
+        {
+          "lexeme": "look into",
+          "meaning_es": "investigar / revisar a fondo",
+          "example_en": "Engineering is looking into the login delay right now.",
+          "tts_sha256": "bfc1cfd38e8dd923efa34c133f3ca3bf58d6f6d5f86525c8fc9339b7df6f60be"
+        }
+      ],
+      "grammar_notes_es": [
+        "'Push back' = posponer a más tarde; 'call off' = cancelar definitivamente. Confundirlos cambia todo el acuerdo.",
+        "'Follow up' sin objeto va solo ('Let's follow up tomorrow'), pero al nombrar el asunto exige 'on' ('follow up on the quote')."
+      ],
+      "missions_es": [
+        "Proponer retrasar media hora una reunión usando 'push back'",
+        "Comprometerte a revisar un fallo usando 'look into'",
+        "Dar seguimiento a una propuesta pendiente usando 'follow up on'"
+      ],
+      "writing_prompt_en": "Write a 65-word Slack update: explain that you had to push back the vendor call to Thursday, engineering is looking into the API timeout, and you will follow up on pricing tomorrow.",
+      "exercises": [
+        {
+          "item_id": "b1_n1_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Quieres posponer 30 minutos una llamada, NO cancelarla:",
+          "prompt_en": "My previous call is running over — could we ___ our 1-on-1 by half an hour?",
+          "target_lexeme": "push back",
+          "grammar_tag": "b1_phrasal_push_back_vs_call_off",
+          "explanation_es": "'Push back' retrasa la hora manteniéndola viva; 'call off' cancela el evento y 'turn down' rechaza una oferta.",
+          "tts_text": "My previous call is running over — could we push back our 1-on-1 by half an hour?",
+          "tts_sha256": "082c421a642e4c893d0f4e8ab2a869f1f4b017f80019181610274ad21361f3fd",
+          "canonical_answer": "push back",
+          "accepted_answers": [
+            "push back"
+          ],
+          "options": [
+            "push back",
+            "call off",
+            "give up",
+            "turn down"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n1_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha y completa la preposición obligatoria tras 'follow up':",
+          "prompt_en": "Just wanted to follow up ___ the proposal we sent over on Tuesday.",
+          "target_lexeme": "follow up on",
+          "grammar_tag": "b1_follow_up_on_preposition",
+          "explanation_es": "Cuando especificas el tema o entregable detrás de 'follow up', usa siempre 'on' (nunca 'about' ni 'with' para cosas).",
+          "tts_text": "Just wanted to follow up on the proposal we sent over on Tuesday.",
+          "tts_sha256": "04d031cc129144e36cb83ebeb0a1404280ee6ea0f0f2772de629d3e0229464b0",
+          "canonical_answer": "on",
+          "accepted_answers": [
+            "on"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Just wanted to follow up ___ the proposal we sent over on Tuesday.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n1_ex3",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Naturaliza esta frase excesivamente formal usando 'look into' y 'call off':",
+          "prompt_en": "We will investigate the bug before we cancel the demo.",
+          "target_lexeme": "look into / call off",
+          "grammar_tag": "b1_latin_to_phrasal_register",
+          "explanation_es": "En reuniones reales 'look into' y 'call off' suenan mucho más fluidos y cercanos que 'investigate' y 'cancel'.",
+          "tts_text": "We'll look into the bug before we call off the demo.",
+          "tts_sha256": "a4e80b18b57a19591c2fff03d5b82ac6d8ab68f6ca0cb9f3f11b9089a1c0b660",
+          "canonical_answer": "We'll look into the bug before we call off the demo.",
+          "accepted_answers": [
+            "We'll look into the bug before we call off the demo.",
+            "We will look into the bug before calling off the demo."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "We will investigate the bug before we cancel the demo."
+        },
+        {
+          "item_id": "b1_n1_ex4",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Une el hallazgo con el siguiente paso del equipo:",
+          "prompt_en": "Support flagged three billing tickets, [ ___ ] we're looking into the webhook logs right away.",
+          "target_lexeme": "flag + look into",
+          "grammar_tag": "b1_operational_cause_effect",
+          "explanation_es": "'Flag' ('alertar/marcar') seguido de 'so we're looking into...' es la secuencia estándar en operaciones.",
+          "tts_text": "Support flagged three billing tickets, so we're looking into the webhook logs right away.",
+          "tts_sha256": "0b7d899d54377ba68f14c51bd516ba62d971955453a2b347a36ff062a832ba93",
+          "canonical_answer": "so",
+          "accepted_answers": [
+            "so"
+          ],
+          "options": [
+            "so",
+            "despite",
+            "unless",
+            "whereas"
+          ],
+          "correct_index": 0,
+          "clause_a": "Support flagged three billing tickets,",
+          "clause_b": "we're looking into the webhook logs right away.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n1_ex5",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Quieres sacar un tema importante durante la reunión semanal:",
+          "prompt_en": "That's a great point to ___ during tomorrow's leadership sync.",
+          "target_lexeme": "bring up",
+          "grammar_tag": "b1_phrasal_bring_up_topic",
+          "explanation_es": "'Bring up' significa mencionar o poner un tema sobre la mesa ('grow up' es crecer de edad).",
+          "tts_text": "That's a great point to bring up during tomorrow's leadership sync.",
+          "tts_sha256": "cbb518cc8bf7049848a2d6f46be7b4915e0c4cf4dc0a10d0ff40b64bf0a50fe0",
+          "canonical_answer": "bring up",
+          "accepted_answers": [
+            "bring up"
+          ],
+          "options": [
+            "bring up",
+            "bring out",
+            "grow up",
+            "take off"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n1_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el phrasal verb de dos palabras para 'cancelar por completo' un evento:",
+          "prompt_en": "Since half the stakeholders are traveling, let's ___ the workshop and regroup next week.",
+          "target_lexeme": "call off",
+          "grammar_tag": "b1_recall_call_off",
+          "explanation_es": "'Call off' es el phrasal verb exacto cuando suspendes definitivamente una reunión, huelga o lanzamiento.",
+          "tts_text": "Since half the stakeholders are traveling, let's call off the workshop and regroup next week.",
+          "tts_sha256": "4125c6c2197abf80e200bba4b64b583bfd22e124d2ec87a30682d4af2a7bd389",
+          "canonical_answer": "call off",
+          "accepted_answers": [
+            "call off"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n1_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el phrasal verb de dos palabras para 'investigar / indagar un problema':",
+          "prompt_en": "I don't have the exact figure handy, but I'll ___ it and message you before noon.",
+          "target_lexeme": "look into",
+          "grammar_tag": "b1_recall_look_into",
+          "explanation_es": "'Look into it' transmite compromiso ágil de averiguar un dato o incidente sin sonar burocrático.",
+          "tts_text": "I don't have the exact figure handy, but I'll look into it and message you before noon.",
+          "tts_sha256": "d51f1a9f5fd95885a519aba18da8e05021f552f7c954b5e5f00d3bac0e3521a0",
+          "canonical_answer": "look into",
+          "accepted_answers": [
+            "look into",
+            "check on"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "b1-speaking-agile-standups-02",
+      "cefr_level": "B1",
+      "skill_focus": "speaking",
+      "order_index": 2,
+      "domain": "agile_collaboration",
+      "title": "Stand-ups y reuniones de avance: bloqueos, prioridades y entregas",
+      "summary_es": "Comunica qué cerraste, en qué estás enfocado y qué te bloquea en menos de 45 segundos.\nDomina colocaciones como 'wrap up', 'blocked on' y 'on track'.",
+      "glossary": [
+        {
+          "lexeme": "wrap up",
+          "meaning_es": "terminar / cerrar una tarea",
+          "example_en": "I'm hoping to wrap up the QA checklist before lunch.",
+          "tts_sha256": "635d525a44a453c92431df3a6e03d50501e0f9f51b62042afdcba4faaae660a4"
+        },
+        {
+          "lexeme": "blocked on",
+          "meaning_es": "bloqueado esperando algo",
+          "example_en": "We're currently blocked on final legal approval.",
+          "tts_sha256": "bc8efc6523c7eaad6496824a72c906cf0a3f27f8002f9ffa8b4b9be62328e98e"
+        },
+        {
+          "lexeme": "on track",
+          "meaning_es": "en tiempo / según lo previsto",
+          "example_en": "We're still on track for Friday's release.",
+          "tts_sha256": "27c97258a26ad3934e1332f8fe7b4bfccf925818a500aec1c45e467c35612c10"
+        },
+        {
+          "lexeme": "walk through",
+          "meaning_es": "explicar paso a paso",
+          "example_en": "Can you walk us through the new onboarding flow?",
+          "tts_sha256": "a27acc4e3234a62592e342a7739c92887e9c2223d2f3b6a1b9460bfbdd5d4dc3"
+        }
+      ],
+      "grammar_notes_es": [
+        "Decimos 'depend ON' y 'blocked ON' (jamás 'depend of' ni 'blocked with' cuando esperas un entregable).",
+        "Para cerrar una reunión usa 'Let's wrap up' en vez del literal 'Let's finish now', que puede sonar cortante."
+      ],
+      "missions_es": [
+        "Informar qué tarea vas a cerrar hoy usando 'wrap up'",
+        "Explicar con claridad un bloqueo externo usando 'blocked on'",
+        "Confirmar si el equipo sigue en fecha usando 'on track for...'"
+      ],
+      "writing_prompt_en": "Write a crisp 65-word async daily stand-up post: 1) what you wrapped up yesterday, 2) what remains on track today, and 3) one item you are currently blocked on.",
+      "exercises": [
+        {
+          "item_id": "b1_n2_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Cuidado con la preposición clásica tras 'depend':",
+          "prompt_en": "Whether we launch on Monday ___ how fast QA clears the payment flow.",
+          "target_lexeme": "depends on",
+          "grammar_tag": "b1_depend_on_preposition",
+          "explanation_es": "En inglés SIEMPRE es 'depend on' (jamás 'depend of').\nComo el sujeto es toda la cláusula 'Whether we launch...', va en singular: 'depends on'.",
+          "tts_text": "Whether we launch on Monday depends on how fast QA clears the payment flow.",
+          "tts_sha256": "2d724defd87b201c23aef43c70974793ad211272f40005d56cd20cc34c9d8556",
+          "canonical_answer": "depends on",
+          "accepted_answers": [
+            "depends on"
+          ],
+          "options": [
+            "depends on",
+            "depends of",
+            "is depending from",
+            "depend in"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n2_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el cierre de reunión y escribe el phrasal verb:",
+          "prompt_en": "We have three minutes left, so let's ___ ___ with clear next steps.",
+          "target_lexeme": "wrap up",
+          "grammar_tag": "b1_phrasal_wrap_up",
+          "explanation_es": "'Wrap up' es la forma universal y elegante de dar cierre a una reunión o entregable.",
+          "tts_text": "We have three minutes left, so let's wrap up with clear next steps.",
+          "tts_sha256": "8dda0c24e6396a64de641c568fedc44e7eb2b3804dbdb5c8a017a943d22ef179",
+          "canonical_answer": "wrap up",
+          "accepted_answers": [
+            "wrap up"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "We have three minutes left, so let's ___ ___ with clear next steps.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n2_ex3",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Reescribe este reporte rígido en inglés natural de stand-up:",
+          "prompt_en": "I cannot advance because I wait the credentials of AWS.",
+          "target_lexeme": "blocked on",
+          "grammar_tag": "b1_standup_blocker_phrasing",
+          "explanation_es": "'I'm blocked on X' comunica en 5 palabras exactas qué dependencia externa detiene tu avance.",
+          "tts_text": "I'm currently blocked on the AWS credentials.",
+          "tts_sha256": "94cf2ea3a366ea453a69edb430758b44e14dee75a833a14c1cc29c9224d35b8f",
+          "canonical_answer": "I'm currently blocked on the AWS credentials.",
+          "accepted_answers": [
+            "I'm currently blocked on the AWS credentials.",
+            "I'm blocked waiting on the AWS credentials."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "I cannot advance because I wait the credentials of AWS."
+        },
+        {
+          "item_id": "b1_n2_ex4",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Conecta un imprevisto menor con tranquilidad sobre la fecha meta:",
+          "prompt_en": "Staging was down for an hour this morning, [ ___ ] we're still on track for Thursday's demo.",
+          "target_lexeme": "on track for",
+          "grammar_tag": "b1_reassurance_on_track",
+          "explanation_es": "Admitir el bache y rematar con 'but we're still on track for...' proyecta control ejecutivo.",
+          "tts_text": "Staging was down for an hour this morning, but we're still on track for Thursday's demo.",
+          "tts_sha256": "5023979f133c86aa89db77cec90c49f379d6a3c558cc3aba02a57e2f092f0840",
+          "canonical_answer": "but",
+          "accepted_answers": [
+            "but"
+          ],
+          "options": [
+            "but",
+            "because",
+            "therefore",
+            "unless"
+          ],
+          "correct_index": 0,
+          "clause_a": "Staging was down for an hour this morning,",
+          "clause_b": "we're still on track for Thursday's demo.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n2_ex5",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Pides a una compañera que guíe al grupo paso a paso por su diseño:",
+          "prompt_en": "Elena, could you ___ the updated checkout screens?",
+          "target_lexeme": "walk us through",
+          "grammar_tag": "b1_walk_someone_through",
+          "explanation_es": "'Walk us through' es idiomaticísimo; además recuerda que 'explain' y 'show' no llevan 'to us' en esa posición ('explain X to us').",
+          "tts_text": "Elena, could you walk us through the updated checkout screens?",
+          "tts_sha256": "b10da5793c741e3a95eb55876495bd5a48a9bee6fad8a703719e369a6016a2bd",
+          "canonical_answer": "walk us through",
+          "accepted_answers": [
+            "walk us through"
+          ],
+          "options": [
+            "walk us through",
+            "walk us for",
+            "explain to us",
+            "show to us"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n2_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe la expresión de dos palabras para decir 'en fecha / según lo planeado':",
+          "prompt_en": "Good news — every workstream is ___ ___ for the Q2 launch.",
+          "target_lexeme": "on track",
+          "grammar_tag": "b1_recall_on_track",
+          "explanation_es": "'On track' es el termómetro estándar de proyectos para indicar que no hay retrasos.",
+          "tts_text": "Good news — every workstream is on track for the Q2 launch.",
+          "tts_sha256": "028f2a9ad894c39749239846f0a8056dff58fb2c0c31463735a52ae53c6ce046",
+          "canonical_answer": "on track",
+          "accepted_answers": [
+            "on track",
+            "on schedule"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n2_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el phrasal verb de dos palabras para 'dar cierre / concluir' una tarea:",
+          "prompt_en": "Give me ten minutes to ___ ___ these release notes and I'll join you.",
+          "target_lexeme": "wrap up",
+          "grammar_tag": "b1_recall_wrap_up",
+          "explanation_es": "'Wrap up' expresa cerrar los últimos detalles de una tarea con agilidad.",
+          "tts_text": "Give me ten minutes to wrap up these release notes and I'll join you.",
+          "tts_sha256": "c243607300e0d675f04f909cb57c87dc1a0dd63bc142fbac57993a4f3610e761",
+          "canonical_answer": "wrap up",
+          "accepted_answers": [
+            "wrap up",
+            "finish up"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "b1-grammar-conditionals-decisions-03",
+      "cefr_level": "B1",
+      "skill_focus": "grammar",
+      "order_index": 3,
+      "domain": "business_scenarios",
+      "title": "Condicionales naturales en decisiones reales (UNLESS / IF I WERE)",
+      "summary_es": "Plantea escenarios reales (1er condicional) e hipotéticos de negocio (2do condicional) sin mezclar tiempos.\nDomina 'unless' ('a menos que') para fijar condiciones claras.",
+      "glossary": [
+        {
+          "lexeme": "unless",
+          "meaning_es": "a menos que / salvo que",
+          "example_en": "We won't deploy on Friday unless it's a critical security patch.",
+          "tts_sha256": "541a0ac6a27398fd063f135c24e6bf51470d3def52145e32807a294c6223fad1"
+        },
+        {
+          "lexeme": "If I were in your shoes",
+          "meaning_es": "si yo estuviera en tu lugar",
+          "example_en": "If I were in your shoes, I'd lock in the annual rate.",
+          "tts_sha256": "04dba39b58d83f4444713a6746ce71b64a066f75c98e0b2b07458a68874b8dbb"
+        },
+        {
+          "lexeme": "provided that",
+          "meaning_es": "siempre que / con la condición de que",
+          "example_en": "We can hit the date provided that scope stays frozen.",
+          "tts_sha256": "2ff0e0cb4a7a916653cc4084113b481f44e7eb6c99a57e4df6b9a99514223420"
+        },
+        {
+          "lexeme": "what if",
+          "meaning_es": "¿qué pasa si / qué tal si...?",
+          "example_en": "What if we run a two-week pilot with five users first?",
+          "tts_sha256": "810840760e8e55f930c07fb234a2bcd80ddcc75ee28b3c7ab2ef63a369f30dba"
+        }
+      ],
+      "grammar_notes_es": [
+        "'Unless' ya incluye negación ('if ... not'): jamás pongas otro negativo justo detrás ('unless they approve', NO 'unless they don't approve').",
+        "En el 2do condicional hipotético usa pasado en la condición y 'would' en el resultado: 'If we had more data, we'd automate this'."
+      ],
+      "missions_es": [
+        "Establecer una regla operativa clara usando 'unless'",
+        "Dar un consejo táctico usando 'If I were in your shoes, I'd...'",
+        "Proponer una alternativa ágil abriendo con 'What if we...?'"
+      ],
+      "writing_prompt_en": "Write a 70-word email advising a colleague on a vendor choice: use one real condition with 'unless' and one hypothetical recommendation starting with 'If I were in your shoes...'.",
+      "exercises": [
+        {
+          "item_id": "b1_n3_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Fijas una regla de ingeniería usando 'unless' sin doble negación:",
+          "prompt_en": "We never push code on Friday afternoon ___ there's an urgent hotfix.",
+          "target_lexeme": "unless + affirmative",
+          "grammar_tag": "b1_unless_no_double_negative",
+          "explanation_es": "'Unless' equivale a 'if there isn't', por lo que el verbo que sigue va en afirmativo ('unless there's').",
+          "tts_text": "We never push code on Friday afternoon unless there's an urgent hotfix.",
+          "tts_sha256": "550e19bb9b58008ae5ea64c67f0f6ea71551423fd91798a845d636f2db0aafa9",
+          "canonical_answer": "unless",
+          "accepted_answers": [
+            "unless"
+          ],
+          "options": [
+            "unless",
+            "unless not",
+            "if not is",
+            "except that not"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n3_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Planteas un escenario hipotético sobre tener el doble de presupuesto hoy:",
+          "prompt_en": "If we ___ twice the budget right now, we'd expand into Brazil first.",
+          "target_lexeme": "If + Past Simple, would",
+          "grammar_tag": "b1_second_conditional_tense",
+          "explanation_es": "Jamás pongas 'would' dentro de la cláusula con 'if': usa Past Simple ('If we had..., we'd expand').",
+          "tts_text": "If we had twice the budget right now, we'd expand into Brazil first.",
+          "tts_sha256": "c7d0ad624ac8790cd4add45c10081717ffa9a73c3ba8633a5ed237e9933206ee",
+          "canonical_answer": "had",
+          "accepted_answers": [
+            "had"
+          ],
+          "options": [
+            "had",
+            "would have",
+            "have",
+            "will have"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n3_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el consejo empático y completa la palabra exacta:",
+          "prompt_en": "Honestly, if I ___ in your shoes, I'd ask for the terms in writing.",
+          "target_lexeme": "If I were in your shoes",
+          "grammar_tag": "b1_subjunctive_if_i_were",
+          "explanation_es": "'If I were in your shoes' es la expresión idiomática estándar en negocios para aconsejar sin imponer.",
+          "tts_text": "Honestly, if I were in your shoes, I'd ask for the terms in writing.",
+          "tts_sha256": "9712457c9a4fac3ef93e66e373e81f3df51df9539705fc724414d96ff373757d",
+          "canonical_answer": "were",
+          "accepted_answers": [
+            "were",
+            "was"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Honestly, if I ___ in your shoes, I'd ask for the terms in writing.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n3_ex4",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Condiciona la aceptación de un plazo ajustado:",
+          "prompt_en": "We can deliver phase one by May 10th [ ___ ] the design specs are signed off today.",
+          "target_lexeme": "provided that",
+          "grammar_tag": "b1_conditional_provided_that",
+          "explanation_es": "'Provided that' ('siempre que') suena firme y profesional al negociar dependencias de un proyecto.",
+          "tts_text": "We can deliver phase one by May 10th provided that the design specs are signed off today.",
+          "tts_sha256": "d0a4cadc59ccd399b50a104e60a4068e608b24cd060739cda6f9cf6c777c59c3",
+          "canonical_answer": "provided that",
+          "accepted_answers": [
+            "provided that"
+          ],
+          "options": [
+            "provided that",
+            "despite",
+            "whereas",
+            "even though"
+          ],
+          "correct_index": 0,
+          "clause_a": "We can deliver phase one by May 10th",
+          "clause_b": "the design specs are signed off today.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n3_ex5",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Corrige el error hispano de poner 'would' dos veces en condicional:",
+          "prompt_en": "If the client would pay annually, we would give a 15% discount.",
+          "target_lexeme": "If + past, would + base",
+          "grammar_tag": "b1_no_would_after_if",
+          "explanation_es": "En español decimos 'Si pagara / pagaría', pero en inglés 'if' rechaza 'would': usa pasado simple ('paid').",
+          "tts_text": "If the client paid annually, we'd give a 15% discount.",
+          "tts_sha256": "4cf5553847aadf7a8a88d9a4983c1d270d6e8625e8d3f8723a8add89977c287d",
+          "canonical_answer": "If the client paid annually, we'd give a 15% discount.",
+          "accepted_answers": [
+            "If the client paid annually, we'd give a 15% discount.",
+            "If the client paid annually, we would give a 15% discount."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "If the client would pay annually, we would give a 15% discount."
+        },
+        {
+          "item_id": "b1_n3_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el conector de una palabra para 'a menos que / salvo que':",
+          "prompt_en": "I'll keep the 4 p.m. slot on the calendar ___ I hear otherwise from you.",
+          "target_lexeme": "unless",
+          "grammar_tag": "b1_recall_unless",
+          "explanation_es": "'Unless I hear otherwise' ('salvo que me digas lo contrario') ahorra correos de confirmación innecesarios.",
+          "tts_text": "I'll keep the 4 p.m. slot on the calendar unless I hear otherwise from you.",
+          "tts_sha256": "fbfdc7504902da297dd68a5e7cd6e0953920a0c4ba513ef5ff99f7d08ede1fa3",
+          "canonical_answer": "unless",
+          "accepted_answers": [
+            "unless"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n3_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa la pregunta de propuesta colaborativa ('¿Qué tal si probamos...?'):",
+          "prompt_en": "___ ___ we test the new pricing on 10% of traffic first?",
+          "target_lexeme": "What if",
+          "grammar_tag": "b1_recall_what_if",
+          "explanation_es": "'What if we...?' invita al equipo a explorar soluciones sin sonar confrontativo.",
+          "tts_text": "What if we test the new pricing on 10% of traffic first?",
+          "tts_sha256": "24131849dc4313a65f2820a4bfc69ee42c8908838443837d49b2d9c891f6f55d",
+          "canonical_answer": "What if",
+          "accepted_answers": [
+            "What if",
+            "what if"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "b1-writing-clear-business-emails-04",
+      "cefr_level": "B1",
+      "skill_focus": "writing",
+      "order_index": 4,
+      "domain": "executive_correspondence",
+      "title": "Correos claros y erradicación de falsos amigos críticos",
+      "summary_es": "Evita malentendidos serios con 'actually', 'currently', 'assist', 'attend' y 'sensible'.\nEscribe correos limpios, breves y orientados a acción.",
+      "glossary": [
+        {
+          "lexeme": "currently",
+          "meaning_es": "actualmente / hoy en día",
+          "example_en": "We're currently migrating three regional servers.",
+          "tts_sha256": "f5ca23ea88be67871aed6eb21544c75c1680ff994dfb388c7c9a2e018350dd2c"
+        },
+        {
+          "lexeme": "actually",
+          "meaning_es": "en realidad / de hecho",
+          "example_en": "Actually, the report came out yesterday, not today.",
+          "tts_sha256": "d268d455b4896eca1eb02deaf33bbfe1d7c0a56edf2e03a41600d99c1b2eefdc"
+        },
+        {
+          "lexeme": "attend a meeting",
+          "meaning_es": "asistir a una reunión",
+          "example_en": "Over forty partners attended the product keynote.",
+          "tts_sha256": "8cd34a80b696f61be77601783fbac923b9925ce47faae46630eb022068181a40"
+        },
+        {
+          "lexeme": "a sensible approach",
+          "meaning_es": "un enfoque sensato / razonable",
+          "example_en": "Starting with a small pilot is a very sensible approach.",
+          "tts_sha256": "318b1b5b87db914bc810c157973764247e7668d3610848cf9a2018e9ea1f2003"
+        }
+      ],
+      "grammar_notes_es": [
+        "'Actually' = en realidad (corrige un dato); 'currently' = actualmente. 'Assist' = ayudar; 'attend' = asistir a un evento.",
+        "'Sensible' = sensato/prudente; 'sensitive' = sensible o confidencial ('sensitive data')."
+      ],
+      "missions_es": [
+        "Explicar en qué trabajas 'actualmente' usando 'currently' (no 'actually')",
+        "Confirmar quién 'asistirá' a la sesión usando 'attend' (no 'assist')",
+        "Calificar datos confidenciales como 'sensitive' y una decisión prudente como 'sensible'"
+      ],
+      "writing_prompt_en": "Write a 70-word email to a partner: state what your team is currently building, confirm you will attend Tuesday's webinar, and note that pricing data is sensitive.",
+      "exercises": [
+        {
+          "item_id": "b1_n4_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Quieres decir 'Actualmente estamos contratando dos ingenieros':",
+          "prompt_en": "We are ___ hiring two senior backend engineers in Mexico City.",
+          "target_lexeme": "currently vs actually",
+          "grammar_tag": "b1_false_friend_currently_actually",
+          "explanation_es": "'Currently' = actualmente.\n'Actually' significa 'en realidad / de hecho' y suena como si estuvieras corrigiendo al interlocutor.",
+          "tts_text": "We are currently hiring two senior backend engineers in Mexico City.",
+          "tts_sha256": "ce2dc7c6370ff7604d994e8b41cedf113f9ccc1cdde24fb96b91506b9871aa11",
+          "canonical_answer": "currently",
+          "accepted_answers": [
+            "currently"
+          ],
+          "options": [
+            "currently",
+            "actually",
+            "presently at",
+            "in actual"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n4_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Confirmas que no podrás 'asistir' al taller del viernes:",
+          "prompt_en": "Unfortunately, I won't be able to ___ Friday's strategy workshop.",
+          "target_lexeme": "attend vs assist",
+          "grammar_tag": "b1_false_friend_attend_assist",
+          "explanation_es": "'Attend' (sin preposición 'to') = asistir a una reunión/evento.\n'Assist' significa 'ayudar / auxiliar'.",
+          "tts_text": "Unfortunately, I won't be able to attend Friday's strategy workshop.",
+          "tts_sha256": "00e0c7f3b29b5ace28eeb7f864d0574f4b7672a44698d9eb65491fdb636aedb4",
+          "canonical_answer": "attend",
+          "accepted_answers": [
+            "attend"
+          ],
+          "options": [
+            "attend",
+            "assist to",
+            "assist",
+            "be assist"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n4_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha y completa el adjetivo exacto para 'datos confidenciales / delicados':",
+          "prompt_en": "Please don't paste ___ customer data into public channels.",
+          "target_lexeme": "sensitive vs sensible",
+          "grammar_tag": "b1_false_friend_sensitive_sensible",
+          "explanation_es": "'Sensitive' = delicado/confidencial/emotivo; 'sensible' = sensato y lógico.",
+          "tts_text": "Please don't paste sensitive customer data into public channels.",
+          "tts_sha256": "1c6cd8a002a5b0cf1195a729a151f1cf8d131e60b0090928f9d76a6e1ea86dd2",
+          "canonical_answer": "sensitive",
+          "accepted_answers": [
+            "sensitive",
+            "confidential"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Please don't paste ___ customer data into public channels.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n4_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Corrige los dos falsos amigos clásicos de este correo:",
+          "prompt_en": "Actually we live in Lima, and I assisted to your conference last month.",
+          "target_lexeme": "currently / attended",
+          "grammar_tag": "b1_false_friends_email_cleanup",
+          "explanation_es": "Cambia 'Actually' -> 'currently' y 'assisted to' -> 'attended' (sin 'to').",
+          "tts_text": "We currently live in Lima, and I attended your conference last month.",
+          "tts_sha256": "be9202a14d90bc3becb146163ac920e146b0dc4a5263502933fb8b5cde668a7a",
+          "canonical_answer": "We currently live in Lima, and I attended your conference last month.",
+          "accepted_answers": [
+            "We currently live in Lima, and I attended your conference last month.",
+            "Currently, we live in Lima, and I attended your conference last month."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Actually we live in Lima, and I assisted to your conference last month."
+        },
+        {
+          "item_id": "b1_n4_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Abre el motivo de un correo profesional con concisión:",
+          "prompt_en": "I'm reaching out [ ___ ] confirm the agenda for Thursday's steering committee.",
+          "target_lexeme": "reaching out to + verb",
+          "grammar_tag": "b1_infinitive_of_purpose",
+          "explanation_es": "El propósito ('para confirmar') SIEMPRE se expresa con 'to + verbo base' ('to confirm'), jamás 'for confirm'.",
+          "tts_text": "I'm reaching out to confirm the agenda for Thursday's steering committee.",
+          "tts_sha256": "c783ada7dd6a02f2df58630e740370827a89f2aad93f7833508bcf7d72fa7824",
+          "canonical_answer": "to",
+          "accepted_answers": [
+            "to"
+          ],
+          "options": [
+            "to",
+            "for",
+            "for to",
+            "so"
+          ],
+          "correct_index": 0,
+          "clause_a": "I'm reaching out",
+          "clause_b": "confirm the agenda for Thursday's steering committee.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n4_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el adjetivo inglés para 'sensato / razonable':",
+          "prompt_en": "Keeping a 10% contingency buffer in the budget seems very ___.",
+          "target_lexeme": "sensible",
+          "grammar_tag": "b1_recall_sensible",
+          "explanation_es": "'A sensible decision' elogia el buen juicio práctico de una propuesta.",
+          "tts_text": "Keeping a 10% contingency buffer in the budget seems very sensible.",
+          "tts_sha256": "dffede56a85025add2048e1f4cc8ea481c0d213a8d9fdd8c242d6ca1f6b0d2d0",
+          "canonical_answer": "sensible",
+          "accepted_answers": [
+            "sensible",
+            "reasonable"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n4_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el verbo inglés (sin preposición) para 'asistir a' una cumbre o reunión:",
+          "prompt_en": "How many executives from your region plan to ___ the summit?",
+          "target_lexeme": "attend",
+          "grammar_tag": "b1_recall_attend",
+          "explanation_es": "'Attend' es transitivo directo: 'attend the summit' (nunca 'attend to the summit').",
+          "tts_text": "How many executives from your region plan to attend the summit?",
+          "tts_sha256": "84e01b428f3720610726c98f7e72780414a1e4ec5c2f7bf9499f1f32a517aa8b",
+          "canonical_answer": "attend",
+          "accepted_answers": [
+            "attend",
+            "join"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "b1-listening-connected-speech-05",
+      "cefr_level": "B1",
+      "skill_focus": "listening",
+      "order_index": 5,
+      "domain": "real_spoken_english",
+      "title": "Inglés hablado real: reducciones, enlaces y ritmo natural",
+      "summary_es": "Entiende por qué los nativos parecen hablar el doble de rápido: enlazan consonantes con vocales\ny reducen 'want to', 'got to', 'kind of' y 'let me' en llamadas cotidianas.",
+      "glossary": [
+        {
+          "lexeme": "wanna",
+          "meaning_es": "want to (registro oral ágil)",
+          "example_en": "Do you wanna hop on a quick huddle?",
+          "tts_sha256": "5325aa1db3b3ba376ddcafd0c665070a06210e79e23fcb647d96c5790806149c"
+        },
+        {
+          "lexeme": "kinda",
+          "meaning_es": "kind of (un poco / más o menos)",
+          "example_en": "The timeline is kinda tight, to be honest.",
+          "tts_sha256": "3c481a27e621ce561eb116d56da10ca7ef98f305a2757ce96921cb35345ee605"
+        },
+        {
+          "lexeme": "lemme",
+          "meaning_es": "let me (déjame...)",
+          "example_en": "Lemme pull up the dashboard real quick.",
+          "tts_sha256": "96cd59cf494c7707fed56fd59476addbf8ff7046b7b2e63b1e12f954753efd4d"
+        },
+        {
+          "lexeme": "end up",
+          "meaning_es": "terminar haciendo algo (sin planearlo)",
+          "example_en": "We ended up rewriting the whole onboarding module.",
+          "tts_sha256": "8e32107283c42e4e673134c9b44d84d72b96ab84f14955d5d0f42dd12b2e8328"
+        }
+      ],
+      "grammar_notes_es": [
+        "Reconoce 'gonna / wanna / kinda / lemme' al escuchar para no perder el hilo, pero en escritura profesional usa las formas completas.",
+        "Después de 'end up' ('terminar haciendo algo') el verbo va siempre en '-ing': 'We ended up staying late'."
+      ],
+      "missions_es": [
+        "Captar reducciones orales ('wanna', 'kinda', 'lemme') sin pedir que repitan",
+        "Contar cómo se resolvió algo inesperado usando 'ended up + -ing'",
+        "Invitar a un colega a una llamada breve con 'hop on a quick call'"
+      ],
+      "writing_prompt_en": "Write a 65-word recap of a chaotic project day: explain what you originally planned to do and what your team ended up doing instead (use 'ended up + -ing').",
+      "exercises": [
+        {
+          "item_id": "b1_n5_ex1",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha la llamada rápida y escribe la reducción oral exacta o su forma completa:",
+          "prompt_en": "Do you ___ jump on a five-minute call to align on this?",
+          "target_lexeme": "wanna / want to",
+          "grammar_tag": "b1_connected_speech_wanna",
+          "explanation_es": "En llamadas cotidianas 'Do you want to' se reduce casi siempre a /djə ˈwɑːnə/ ('Do you wanna').",
+          "tts_text": "Do you wanna jump on a five-minute call to align on this?",
+          "tts_sha256": "bf9a56a88f544e225b9312270e0ba8114febf74468e4f0da560237e282b5bbb2",
+          "canonical_answer": "wanna",
+          "accepted_answers": [
+            "wanna",
+            "want to"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Do you ___ jump on a five-minute call to align on this?",
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n5_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha cómo suavizan una crítica usando 'kinda' ('kind of'):",
+          "prompt_en": "The new navigation feels ___ confusing on smaller screens.",
+          "target_lexeme": "kinda / kind of",
+          "grammar_tag": "b1_hedging_kind_of",
+          "explanation_es": "'Kind of' (/ˈkaɪndə/) mitiga opiniones directas para no sonar brusco con el equipo.",
+          "tts_text": "The new navigation feels kinda confusing on smaller screens.",
+          "tts_sha256": "8edf96250157834ffc711ec8d814b7e3d7801defed2862d2df1edc326dd0cd39",
+          "canonical_answer": "kinda",
+          "accepted_answers": [
+            "kinda",
+            "kind of"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "The new navigation feels ___ confusing on smaller screens.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n5_ex3",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Cuentas que después de debatir una hora terminaron eligiendo la opción más simple:",
+          "prompt_en": "After an hour of debate, we ___ going with the simplest architecture.",
+          "target_lexeme": "ended up + -ing",
+          "grammar_tag": "b1_end_up_gerund",
+          "explanation_es": "'End up + -ing' traduce 'terminar haciendo algo' tras cambios o imprevistos (jamás 'finish + -ing' en ese sentido).",
+          "tts_text": "After an hour of debate, we ended up going with the simplest architecture.",
+          "tts_sha256": "497a15a25dd8d6b92d600fd2cdea22396838bfb06e42114df65c00acba81705e",
+          "canonical_answer": "ended up",
+          "accepted_answers": [
+            "ended up"
+          ],
+          "options": [
+            "ended up",
+            "finished to",
+            "ended to",
+            "terminated"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n5_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Pasa esta transcripción informal de voz a registro escrito profesional limpio:",
+          "prompt_en": "I'm gonna check the logs cuz the server is kinda slow.",
+          "target_lexeme": "going to / because",
+          "grammar_tag": "b1_spoken_to_written_register_shift",
+          "explanation_es": "Domina ambos mundos: comprende 'gonna/cuz/kinda' al oído, pero redacta 'going to / because / somewhat' en correos.",
+          "tts_text": "I'm going to check the logs because the server is somewhat slow.",
+          "tts_sha256": "cc35a1c25f7c3efca86cde63306db2157f0e6f3cc80c9140c79465cf373e9142",
+          "canonical_answer": "I'm going to check the logs because the server is somewhat slow.",
+          "accepted_answers": [
+            "I'm going to check the logs because the server is somewhat slow.",
+            "I am going to check the logs because the server is a bit slow.",
+            "I'm going to check the logs because the server is kind of slow."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "I'm gonna check the logs cuz the server is kinda slow."
+        },
+        {
+          "item_id": "b1_n5_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Une el plan inicial con el desenlace real:",
+          "prompt_en": "We only planned a fifteen-minute check-in, [ ___ ] we ended up redesigning the whole Q4 roadmap.",
+          "target_lexeme": "planned ... but ended up",
+          "grammar_tag": "b1_narrative_contrast_ended_up",
+          "explanation_es": "La estructura 'We planned X, but we ended up doing Y' es oro puro para narrar proyectos reales.",
+          "tts_text": "We only planned a fifteen-minute check-in, but we ended up redesigning the whole Q4 roadmap.",
+          "tts_sha256": "e8e54f968e1b574e4e128c9b7f4dc1212731ba0c32759fc8fb2d692b8ec9abb1",
+          "canonical_answer": "but",
+          "accepted_answers": [
+            "but"
+          ],
+          "options": [
+            "but",
+            "because",
+            "unless",
+            "therefore"
+          ],
+          "correct_index": 0,
+          "clause_a": "We only planned a fifteen-minute check-in,",
+          "clause_b": "we ended up redesigning the whole Q4 roadmap.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n5_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el phrasal verb en pasado ('terminamos contratando') antes de 'hiring':",
+          "prompt_en": "We interviewed twelve agencies and ___ ___ hiring an in-house lead instead.",
+          "target_lexeme": "ended up",
+          "grammar_tag": "b1_recall_ended_up",
+          "explanation_es": "Recuerda: 'ended up' exige gerundio inmediatamente detrás ('ended up hiring').",
+          "tts_text": "We interviewed twelve agencies and ended up hiring an in-house lead instead.",
+          "tts_sha256": "b8c9fd35354cce9feb3be5ac1c20e1f42b882e169049351cb67e4a4db6b203a1",
+          "canonical_answer": "ended up",
+          "accepted_answers": [
+            "ended up"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n5_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa el verbo ágil para 'conectarse rápido a una llamada' ('___ on a quick call'):",
+          "prompt_en": "Can you ___ on a quick call before 3 p.m.?",
+          "target_lexeme": "hop on a call",
+          "grammar_tag": "b1_recall_hop_on_call",
+          "explanation_es": "'Hop on a call' o 'jump on a call' es la invitación diaria más común en Slack y Teams.",
+          "tts_text": "Can you hop on a quick call before 3 p.m.?",
+          "tts_sha256": "db41efeb3794c6552536652a16058b80580c95076b945512dc224ace76c5fe90",
+          "canonical_answer": "hop",
+          "accepted_answers": [
+            "hop",
+            "jump"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "b1-grammar-cause-contrast-bridges-06",
+      "cefr_level": "B1",
+      "skill_focus": "grammar",
+      "order_index": 6,
+      "domain": "structured_reasoning",
+      "title": "Conectores de contraste y causa: ALTHOUGH vs DESPITE vs WHEREAS",
+      "summary_es": "Deja de repetir 'but' y 'because' en cada oración.\nAprende la regla sintáctica exacta que separa 'although' (sujeto+verbo) de 'despite' (sustantivo/-ing) sin poner 'of'.",
+      "glossary": [
+        {
+          "lexeme": "despite",
+          "meaning_es": "a pesar de (+ sustantivo / -ing)",
+          "example_en": "Despite the tight deadline, the team delivered zero bugs.",
+          "tts_sha256": "25b00cd9709f32c88f8e1d826d891096cca2f4eb0ef7f83efeb39fd04311cfbb"
+        },
+        {
+          "lexeme": "although",
+          "meaning_es": "aunque (+ sujeto + verbo)",
+          "example_en": "Although traffic dipped on Sunday, conversions rose.",
+          "tts_sha256": "ede75686854a0b9d258934378855c75356b2fb21ae586c367461225a5fc93f18"
+        },
+        {
+          "lexeme": "whereas",
+          "meaning_es": "mientras que (contraste directo)",
+          "example_en": "Enterprise deals take months, whereas SMB sign-ups happen daily.",
+          "tts_sha256": "4925756ea18a4fe805a0e9ee9eb85338deb7e79314114d6b27847a6bf56f8b29"
+        },
+        {
+          "lexeme": "due to",
+          "meaning_es": "debido a (+ sustantivo)",
+          "example_en": "Flights were grounded due to heavy fog.",
+          "tts_sha256": "e86cdd6b9267967fee6c6c5eafeca4a2e343453a6394e113242f90fd283eb931"
+        }
+      ],
+      "grammar_notes_es": [
+        "REGLA DE ORO: 'Despite' JAMÁS lleva 'of' ('despite the rain', nunca 'despite of'); en cambio 'in spite of' sí lleva 'of'.",
+        "'Although' pide oración completa ('Although it rained...'); 'despite' pide sustantivo o '-ing' ('Despite raining / the rain...')."
+      ],
+      "missions_es": [
+        "Usar 'despite' sin cometer el error de agregar 'of'",
+        "Contrastar dos segmentos o mercados usando 'whereas'",
+        "Explicar una causa formal usando 'due to + sustantivo'"
+      ],
+      "writing_prompt_en": "Write a 70-word performance summary using 'despite' (without 'of'), 'although', and 'whereas' to compare two product channels or regions.",
+      "exercises": [
+        {
+          "item_id": "b1_n6_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige el conector correcto delante de un grupo nominal ('the headwinds'):",
+          "prompt_en": "___ the macroeconomic headwinds, Q3 revenue beat expectations by 8%.",
+          "target_lexeme": "Despite + noun phrase",
+          "grammar_tag": "b1_despite_no_of",
+          "explanation_es": "'Despite' va directo ante el sustantivo SIN 'of'.\n'Although' fallaría aquí porque no hay verbo dentro de esa frase inicial.",
+          "tts_text": "Despite the macroeconomic headwinds, Q3 revenue beat expectations by 8%.",
+          "tts_sha256": "59f0a7931e5884249b190c90b8e3af29c6fa77b5def17ab077169952c7e2b510",
+          "canonical_answer": "Despite",
+          "accepted_answers": [
+            "Despite"
+          ],
+          "options": [
+            "Despite",
+            "Despite of",
+            "Although",
+            "However"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n6_ex2",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Contrasta el comportamiento de dos mercados distintos:",
+          "prompt_en": "B2C users usually decide in minutes, [ ___ ] enterprise buyers require security and legal reviews.",
+          "target_lexeme": "whereas",
+          "grammar_tag": "b1_contrast_whereas",
+          "explanation_es": "'Whereas' ('mientras que') es el conector más limpio para comparar dos perfiles opuestos en una misma frase.",
+          "tts_text": "B2C users usually decide in minutes, whereas enterprise buyers require security and legal reviews.",
+          "tts_sha256": "f8c8410cb96de1183d0bd218e4e4043a76eecde3522188b56596e4a44d4e720c",
+          "canonical_answer": "whereas",
+          "accepted_answers": [
+            "whereas"
+          ],
+          "options": [
+            "whereas",
+            "despite",
+            "because of",
+            "therefore"
+          ],
+          "correct_index": 0,
+          "clause_a": "B2C users usually decide in minutes,",
+          "clause_b": "enterprise buyers require security and legal reviews.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n6_ex3",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Ahora tienes sujeto + verbo ('we had limited time'):",
+          "prompt_en": "___ we had limited time, the pitch deck came together really well.",
+          "target_lexeme": "Although + clause",
+          "grammar_tag": "b1_although_vs_despite_syntax",
+          "explanation_es": "Como sigue sujeto + verbo ('we had'), necesitas una conjunción como 'Although' o 'Even though', no 'Despite'.",
+          "tts_text": "Although we had limited time, the pitch deck came together really well.",
+          "tts_sha256": "df5e84ba1f097a689d7e06cc84aebbcc54d582f6686358ead71550c583fda954",
+          "canonical_answer": "Although",
+          "accepted_answers": [
+            "Although"
+          ],
+          "options": [
+            "Although",
+            "Despite",
+            "In spite of",
+            "Due to"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n6_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Reescribe reemplazando 'Although we faced delays' por una estructura con 'Despite':",
+          "prompt_en": "Although we faced supply delays, we opened the store on time.",
+          "target_lexeme": "Despite + -ing / noun",
+          "grammar_tag": "b1_transform_although_to_despite",
+          "explanation_es": "Al pasar de 'Although' a 'Despite', transforma el verbo en '-ing' ('facing') o en sustantivo ('the supply delays').",
+          "tts_text": "Despite facing supply delays, we opened the store on time.",
+          "tts_sha256": "9d080966f1b0a5261912d9fd2e676a93c4ef070593c39e354affb6faec497f41",
+          "canonical_answer": "Despite facing supply delays, we opened the store on time.",
+          "accepted_answers": [
+            "Despite facing supply delays, we opened the store on time.",
+            "Despite the supply delays, we opened the store on time."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Although we faced supply delays, we opened the store on time."
+        },
+        {
+          "item_id": "b1_n6_ex5",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el motivo formal del cambio de agenda y completa (dos palabras):",
+          "prompt_en": "Tomorrow's town hall was moved online ___ ___ travel disruptions.",
+          "target_lexeme": "due to",
+          "grammar_tag": "b1_cause_due_to",
+          "explanation_es": "'Due to' + sustantivo explica causas operativas con tono profesional y objetivo.",
+          "tts_text": "Tomorrow's town hall was moved online due to travel disruptions.",
+          "tts_sha256": "5285c48da62b959231f4bb854f522cf144a4c5dfa25d46bd2d367a195a1fd183",
+          "canonical_answer": "due to",
+          "accepted_answers": [
+            "due to",
+            "because of"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Tomorrow's town hall was moved online ___ ___ travel disruptions.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n6_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el conector de una palabra ('a pesar de', sin 'of') antes de 'having':",
+          "prompt_en": "___ having fewer engineers, the team shipped two weeks early.",
+          "target_lexeme": "despite",
+          "grammar_tag": "b1_recall_despite",
+          "explanation_es": "'Despite having...' es conciso, elegante y cero propenso al calco 'despite of'.",
+          "tts_text": "Despite having fewer engineers, the team shipped two weeks early.",
+          "tts_sha256": "3c0a128db6d8eec1d851710c673e6c8dea83f3526a58147db8ebd14e9cc7ffec",
+          "canonical_answer": "Despite",
+          "accepted_answers": [
+            "Despite",
+            "despite"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "b1_n6_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el conector de contraste simétrico ('mientras que'):",
+          "prompt_en": "Plan A prioritizes speed, ___ Plan B optimizes long-term margin.",
+          "target_lexeme": "whereas",
+          "grammar_tag": "b1_recall_whereas",
+          "explanation_es": "'Whereas' marca contraste analítico nítido entre dos alternativas estratégicas.",
+          "tts_text": "Plan A prioritizes speed, whereas Plan B optimizes long-term margin.",
+          "tts_sha256": "0e94d20072415b6c7c6f9b858ced57aceb2836e8475e4f1aa5ad342cd04b284f",
+          "canonical_answer": "whereas",
+          "accepted_answers": [
+            "whereas",
+            "while"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    }
+  ]
+}

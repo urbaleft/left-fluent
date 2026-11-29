@@ -1,0 +1,1266 @@
+{
+  "cefr_level": "C2",
+  "version": "2.0.0",
+  "nodes": [
+    {
+      "node_slug": "c2-speaking-boardroom-understatement-01",
+      "cefr_level": "C2",
+      "skill_focus": "speaking",
+      "order_index": 1,
+      "domain": "boardroom_leadership",
+      "title": "Registro de directorio (*Boardroom*): *understatement* estratégico y autoridad",
+      "summary_es": "En la cima ejecutiva C2 jamás se exagera con 'huge disaster' o 'totally impossible'.\nLa verdadera autoridad usa precisión serena: 'non-trivial exposure', 'less than ideal', 'warrants scrutiny'.",
+      "glossary": [
+        {
+          "lexeme": "non-trivial exposure",
+          "meaning_es": "riesgo / exposición considerable",
+          "example_en": "Unhedged yen contracts create non-trivial balance-sheet exposure.",
+          "tts_sha256": "0dfd9bc05d1593da8a169a6799b3eb10da66ae8e032c796b71d7c4bbe729e839"
+        },
+        {
+          "lexeme": "warrant close scrutiny",
+          "meaning_es": "ameritar un examen riguroso",
+          "example_en": "The target's customer concentration warrants close scrutiny.",
+          "tts_sha256": "570ae4790082a55dcc6b84e707209137822c38648abcb07e72ebfd8b62831f0e"
+        },
+        {
+          "lexeme": "less than optimal",
+          "meaning_es": "claramente deficiente (litote ejecutiva)",
+          "example_en": "Running dual billing engines indefinitely is less than optimal.",
+          "tts_sha256": "16c65a1d8b49d79e4f0785ab27f55beef1341389dfc1db0368e6ab0999ff06ef"
+        },
+        {
+          "lexeme": "premature at this stage",
+          "meaning_es": "prematuro en esta etapa",
+          "example_en": "Committing to exclusivity would be premature at this stage.",
+          "tts_sha256": "b4e31b20ce15ed4d086820b5eb5b52da6971e9ad5a073caac0f950c6c4f0d45b"
+        }
+      ],
+      "grammar_notes_es": [
+        "La litote (*understatement*: 'not insignificant', 'non-trivial', 'less than ideal') proyecta autocontrol bajo máxima presión.",
+        "'Warrant' como verbo formal significa 'justificar / merecer objetivamente' ('The data warrants caution', sin preposición)."
+      ],
+      "missions_es": [
+        "Advertir de un riesgo grave con serenidad usando 'non-trivial exposure'",
+        "Pedir auditoría más profunda diciendo 'warrants closer scrutiny'",
+        "Frenar una decisión precipitada calificándola como 'premature at this stage'"
+      ],
+      "writing_prompt_en": "Write a 110-word board audit comment questioning an aggressive acquisition multiple: avoid emotional adjectives and deploy 'warrant scrutiny', 'non-trivial', and 'premature at this stage'.",
+      "exercises": [
+        {
+          "item_id": "c2_n1_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "En sesión de directorio debes señalar que un proveedor concentra demasiado riesgo:",
+          "prompt_en": "Relying on a single cloud region for clearing entails ___ operational exposure.",
+          "target_lexeme": "entails non-trivial exposure",
+          "grammar_tag": "c2_boardroom_litotes_non_trivial",
+          "explanation_es": "'Entails non-trivial exposure' transmite gravedad técnica y financiera sin perder compostura de directorio.",
+          "tts_text": "Relying on a single cloud region for clearing entails non-trivial operational exposure.",
+          "tts_sha256": "14637e9b7db512af370641a9dd7c43c221c1ad8f7f984a6cb37a4d8cb29fd70e",
+          "canonical_answer": "non-trivial",
+          "accepted_answers": [
+            "non-trivial"
+          ],
+          "options": [
+            "non-trivial",
+            "super gigantic",
+            "catastrophic total",
+            "very much"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n1_ex2",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha al presidente del comité de auditoría y completa el verbo exacto:",
+          "prompt_en": "Any sudden spike in deferred revenue ___ closer scrutiny before we sign off.",
+          "target_lexeme": "warrants closer scrutiny",
+          "grammar_tag": "c2_verb_warrant_scrutiny",
+          "explanation_es": "'Warrant / merit scrutiny' significa que los hechos justifican por sí mismos una revisión exhaustiva.",
+          "tts_text": "Any sudden spike in deferred revenue warrants closer scrutiny before we sign off.",
+          "tts_sha256": "9cc5ec798e7a2d0836e3925833ec89c4cc65004214580939a00f69925f1ba774",
+          "canonical_answer": "warrants",
+          "accepted_answers": [
+            "warrants",
+            "merits"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Any sudden spike in deferred revenue ___ closer scrutiny before we sign off.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n1_ex3",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Reescribe esta reacción emocional en registro de directorio C2:",
+          "prompt_en": "Signing that deal right now is crazy and way too early!",
+          "target_lexeme": "premature at this stage",
+          "grammar_tag": "c2_emotional_to_boardroom_register",
+          "explanation_es": "'Would be premature at this stage' cierra la puerta hoy dejando intacta la elegancia institucional.",
+          "tts_text": "Entering into that agreement would be premature at this stage.",
+          "tts_sha256": "f6786aa02f3b8ac11ed1fedd3c3d6b107a67aab802f58312718f4f966733ead5",
+          "canonical_answer": "Entering into that agreement would be premature at this stage.",
+          "accepted_answers": [
+            "Entering into that agreement would be premature at this stage.",
+            "Signing that agreement would be premature at this stage."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Signing that deal right now is crazy and way too early!"
+        },
+        {
+          "item_id": "c2_n1_ex4",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Articula una reserva medida sobre márgenes:",
+          "prompt_en": "Top-line bookings exceeded guidance, [ ___ ] cash conversion remained less than optimal in EMEA.",
+          "target_lexeme": "even as",
+          "grammar_tag": "c2_simultaneous_contrast_even_as",
+          "explanation_es": "'Even as' ('incluso mientras / al mismo tiempo que') contrapone dos tendencias simultáneas con finura.",
+          "tts_text": "Top-line bookings exceeded guidance, even as cash conversion remained less than optimal in EMEA.",
+          "tts_sha256": "2e8016ebaae18b1fdc1efa29c730cc9238ccd3c28936948ff342d9ffe2cd1a28",
+          "canonical_answer": "even as",
+          "accepted_answers": [
+            "even as"
+          ],
+          "options": [
+            "even as",
+            "despite of",
+            "therefore",
+            "unless"
+          ],
+          "correct_index": 0,
+          "clause_a": "Top-line bookings exceeded guidance,",
+          "clause_b": "cash conversion remained less than optimal in EMEA.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n1_ex5",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige el equivalente C2 de 'eso no es nada pequeño' (doble negación intencional / litote):",
+          "prompt_en": "Migrating forty million records live carries a ___ operational cost.",
+          "target_lexeme": "not insignificant",
+          "grammar_tag": "c2_rhetorical_litotes",
+          "explanation_es": "'A not insignificant cost' subraya deliberadamente la magnitud real mediante atenuación culta.",
+          "tts_text": "Migrating forty million records live carries a not insignificant operational cost.",
+          "tts_sha256": "b2bed8d156cb9184623a6b0356eb89dd614f3c4402cb5707b888ddfbd4246e03",
+          "canonical_answer": "not insignificant",
+          "accepted_answers": [
+            "not insignificant"
+          ],
+          "options": [
+            "not insignificant",
+            "not small nothing",
+            "no little bit",
+            "without tiny"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n1_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el sustantivo C2 para 'examen minucioso / escrutinio' tras 'close':",
+          "prompt_en": "Cross-border tax assumptions will come under close ___ from regulators.",
+          "target_lexeme": "come under close scrutiny",
+          "grammar_tag": "c2_recall_scrutiny",
+          "explanation_es": "'Come under scrutiny' y 'warrant scrutiny' son esenciales en gobierno corporativo.",
+          "tts_text": "Cross-border tax assumptions will come under close scrutiny from regulators.",
+          "tts_sha256": "af3954e5449c8dff52ce17fc4ed3019d70b60f0bb395e1d079722670205a19b4",
+          "canonical_answer": "scrutiny",
+          "accepted_answers": [
+            "scrutiny"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n1_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el verbo formal ('conllevar / implicar necesariamente') antes de 'non-trivial risk':",
+          "prompt_en": "Carving out the division mid-year ___ non-trivial execution risk.",
+          "target_lexeme": "entails",
+          "grammar_tag": "c2_recall_entails",
+          "explanation_es": "'Entail' expresa implicación estructural inevitable (más preciso que 'include').",
+          "tts_text": "Carving out the division mid-year entails non-trivial execution risk.",
+          "tts_sha256": "437c7c7a85b6e5fecb35833b72d98ff6a49c960ab753bccba44ccaa3d8c46fe6",
+          "canonical_answer": "entails",
+          "accepted_answers": [
+            "entails",
+            "carries",
+            "involves"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c2-grammar-inverted-conditionals-subjunctive-02",
+      "cefr_level": "C2",
+      "skill_focus": "grammar",
+      "order_index": 2,
+      "domain": "formal_syntax",
+      "title": "Condicionales invertidos sin IF y subjuntivo mandativo formal",
+      "summary_es": "Domina las tres inversiones condicionales ('Should you...', 'Were we to...', 'Had they...')\ny el subjuntivo invariable en cláusulas de gobernanza ('insist that he recuse himself').",
+      "glossary": [
+        {
+          "lexeme": "Had we anticipated",
+          "meaning_es": "Si hubiéramos anticipado (3er cond. invertido)",
+          "example_en": "Had we anticipated the tariff shift, we would've diversified sooner.",
+          "tts_sha256": "51875b4f4434df30ec25847d2cc10d468e2e3a3ec4f9847505753f2db1cd1bf7"
+        },
+        {
+          "lexeme": "Were the regulator to",
+          "meaning_es": "Si el regulador llegara a (2do cond. remoto)",
+          "example_en": "Were the regulator to block the merger, a breakup fee applies.",
+          "tts_sha256": "6e137b521e6f0bea73389b7d7067b7ebed6070d51d629f45a76f8bb2f58d869e"
+        },
+        {
+          "lexeme": "Should you require",
+          "meaning_es": "En caso de que requiera (1er cond. cortés)",
+          "example_en": "Should you require granular cohort data, our team stands ready.",
+          "tts_sha256": "9af0ec1c05851743f6a266560409f673eb0f0465c7197477eb5e005551286596"
+        },
+        {
+          "lexeme": "mandate that ... be",
+          "meaning_es": "exigir que ... sea (subjuntivo)",
+          "example_en": "Board bylaws mandate that every conflict be disclosed promptly.",
+          "tts_sha256": "915c307f1ca13be79508ac1c1abf707808a39fa292404078ed910031206b7bfd"
+        }
+      ],
+      "grammar_notes_es": [
+        "Elimina 'if' invirtiendo al inicio: 'Should + sujeto + base' (1º), 'Were + sujeto + to + base' (2º), 'Had + sujeto + participio' (3º). En negativo 'not' va DESPUÉS del sujeto ('Had we not hedged...').",
+        "Subjuntivo mandativo tras 'recommend / insist / require / essential that': el verbo va SIEMPRE en forma base pura, incluso con 'he/she/it' y con 'be' ('essential that it BE audited')."
+      ],
+      "missions_es": [
+        "Plantear un escenario regulatorio remoto abriendo con 'Were [sujeto] to...'",
+        "Evaluar una contingencia pasada con 'Had we not...'",
+        "Redactar un requisito de gobernanza usando subjuntivo puro ('essential that X be...')"
+      ],
+      "writing_prompt_en": "Write a 110-word governance risk note containing one inverted conditional ('Were...' or 'Had...') and one mandative subjunctive clause ('It is imperative that... be...').",
+      "exercises": [
+        {
+          "item_id": "c2_n2_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Sustituye 'If the central bank raised rates again' por inversión condicional C2:",
+          "prompt_en": "___ rates another fifty basis points, refinancing costs would surge.",
+          "target_lexeme": "Were + subject + to + base verb",
+          "grammar_tag": "c2_inverted_second_conditional",
+          "explanation_es": "'Were [sujeto] to [verbo base]' plantea escenarios estratégicos hipotéticos con elegancia jurídica y financiera.",
+          "tts_text": "Were the central bank to raise rates another fifty basis points, refinancing costs would surge.",
+          "tts_sha256": "86e00548c724db4fd1d6c21eae4a73799e6f5fe95c63e85b129eeb989a2a7b9b",
+          "canonical_answer": "Were the central bank to raise",
+          "accepted_answers": [
+            "Were the central bank to raise"
+          ],
+          "options": [
+            "Were the central bank to raise",
+            "Was the central bank raise",
+            "Would the central bank to raise",
+            "Were to raise the central bank"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n2_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Aplica el subjuntivo mandativo tras 'It is imperative that':",
+          "prompt_en": "It is imperative that the independent counsel ___ full access to all board minutes.",
+          "target_lexeme": "mandative subjunctive (be + participle)",
+          "grammar_tag": "c2_mandative_subjunctive_be",
+          "explanation_es": "Tras 'imperative / essential / insist / demand that', el inglés culto usa forma base invariable: 'be granted' (no 'is granted').",
+          "tts_text": "It is imperative that the independent counsel be granted full access to all board minutes.",
+          "tts_sha256": "1b234654657df1c9b885afb721b64d59c1f059e1e0a736bc794816526e490e4f",
+          "canonical_answer": "be granted",
+          "accepted_answers": [
+            "be granted"
+          ],
+          "options": [
+            "be granted",
+            "is granted",
+            "was granted",
+            "has grant"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n2_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el 3er condicional invertido negativo y verifica la posición de 'not':",
+          "prompt_en": "___ we not automated failover in June, yesterday's fiber cut would've caused downtime.",
+          "target_lexeme": "Had we not + participle",
+          "grammar_tag": "c2_inverted_third_conditional_negative",
+          "explanation_es": "En condicionales invertidos nunca uses contracción 'Hadn't we': escribe siempre 'Had + sujeto + not + participio'.",
+          "tts_text": "Had we not automated failover in June, yesterday's fiber cut would've caused downtime.",
+          "tts_sha256": "4722004a34b56dd6723b646d8231d331b2dbad552f4f278736ec1990db3306e2",
+          "canonical_answer": "Had",
+          "accepted_answers": [
+            "Had",
+            "had"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "___ we not automated failover in June, yesterday's fiber cut would've caused downtime.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n2_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Eleva este cierre de correo formal invirtiendo con 'Should':",
+          "prompt_en": "If you need any further clarification, please contact my office.",
+          "target_lexeme": "Should you need / require",
+          "grammar_tag": "c2_inverted_first_conditional_should",
+          "explanation_es": "'Should you require...' es el estándar dorado de cortesía ejecutiva y diplomática escrita.",
+          "tts_text": "Should you need any further clarification, please contact my office.",
+          "tts_sha256": "5306c5600cf67f235f83811b644cfc92a23486612069cac13c6895ff85f7f3bf",
+          "canonical_answer": "Should you need any further clarification, please contact my office.",
+          "accepted_answers": [
+            "Should you need any further clarification, please contact my office.",
+            "Should you require any further clarification, please contact my office."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "If you need any further clarification, please contact my office."
+        },
+        {
+          "item_id": "c2_n2_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Conecta una exigencia estatutaria usando subjuntivo:",
+          "prompt_en": "Audit committee rules stipulate [ ___ ] any related-party transaction be reviewed quarterly.",
+          "target_lexeme": "stipulate that ... be",
+          "grammar_tag": "c2_stipulate_that_subjunctive",
+          "explanation_es": "'Stipulate that [sujeto] [base verb]' fija obligaciones contractuales sin ambigüedad modal.",
+          "tts_text": "Audit committee rules stipulate that any related-party transaction be reviewed quarterly.",
+          "tts_sha256": "a02c5e2d1638ab4ca60d33805dc1e1a3c371aa1b93cbb99a080278ae403e1c8b",
+          "canonical_answer": "that",
+          "accepted_answers": [
+            "that"
+          ],
+          "options": [
+            "that",
+            "for",
+            "to",
+            "whether"
+          ],
+          "correct_index": 0,
+          "clause_a": "Audit committee rules stipulate",
+          "clause_b": "any related-party transaction be reviewed quarterly.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n2_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el verbo en subjuntivo puro (3ra persona singular sin '-s' de 'recuse'):",
+          "prompt_en": "Ethics counsel recommended that the director ___ himself from the vote.",
+          "target_lexeme": "recommend that X recuse",
+          "grammar_tag": "c2_recall_subjunctive_base_verb",
+          "explanation_es": "Aunque el sujeto sea 'the director' (he), el subjuntivo exige 'recuse' sin '-s'.",
+          "tts_text": "Ethics counsel recommended that the director recuse himself from the vote.",
+          "tts_sha256": "29e3486b12f39493f54c69098296c44c26713931e66fcb0da174a3e9e4549951",
+          "canonical_answer": "recuse",
+          "accepted_answers": [
+            "recuse"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n2_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe las tres primeras palabras de la inversión para 'If we were to delay' -> '___ ___ ___ delay':",
+          "prompt_en": "___ ___ ___ delay the filing, we would forfeit our priority window.",
+          "target_lexeme": "Were we to + verb",
+          "grammar_tag": "c2_recall_were_we_to",
+          "explanation_es": "'Were we to delay' proyecta dominio absoluto de la sintaxis hipotética C2.",
+          "tts_text": "Were we to delay the filing, we would forfeit our priority window.",
+          "tts_sha256": "c61b2d7f26663ab2d645818feff8d174126f58084b53158ba5baebb08018ad38",
+          "canonical_answer": "Were we to",
+          "accepted_answers": [
+            "Were we to"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c2-lexical-surgical-precision-03",
+      "cefr_level": "C2",
+      "skill_focus": "lexical_range",
+      "order_index": 3,
+      "domain": "strategic_precision",
+      "title": "Precisión léxica quirúrgica: TANTAMOUNT TO, PREDICATED ON, OSTENSIBLY",
+      "summary_es": "Expresa matices de escepticismo, equivalencia práctica y supuestos estructurales\ncon vocabulario C2 que reemplaza explicaciones enteras de diez palabras.",
+      "glossary": [
+        {
+          "lexeme": "tantamount to",
+          "meaning_es": "equivalente en la práctica a",
+          "example_en": "Delaying security patches for months is tantamount to negligence.",
+          "tts_sha256": "089eca8283979a1e49cdaf432a43b201fdebc74bbdddc961821f4b82822ce2d3"
+        },
+        {
+          "lexeme": "predicated on",
+          "meaning_es": "basado / sustentado en la premisa de",
+          "example_en": "Our valuation model is predicated on 92% net retention.",
+          "tts_sha256": "ccbe5829888e7795aae8c78de032914dac1984bb76c6ba7e18c328cd81ec286f"
+        },
+        {
+          "lexeme": "ostensibly",
+          "meaning_es": "aparentemente / según se alega (con matiz escéptico)",
+          "example_en": "The fee was ostensibly introduced to cover compliance costs.",
+          "tts_sha256": "cf4799dce57a6cffd28e2d553db9f355dff53e0f7a352b84f4d7beda4311aa5b"
+        },
+        {
+          "lexeme": "commensurate with",
+          "meaning_es": "proporcional / acorde a",
+          "example_en": "Compensation will be commensurate with global P&L scope.",
+          "tts_sha256": "0c5ad1a75914e03c68113d903c8d0e904338b5864c045a25568996fc1145dd6d"
+        }
+      ],
+      "grammar_notes_es": [
+        "Atención a las preposiciones fijas: 'tantamount TO + sustantivo/-ing', 'predicated ON', 'commensurate WITH'.",
+        "'Ostensibly' no significa 'ostensiblemente/visiblemente' como en español común: en inglés indica la razón declarada cuando sospechas que hay otra razón real detrás."
+      ],
+      "missions_es": [
+        "Explicar sobre qué premisa descansa un plan usando 'is predicated on'",
+        "Advertir que una concesión equivale en la práctica a perder control ('tantamount to')",
+        "Matizar con escepticismo elegante el motivo declarado de un competidor usando 'ostensibly'"
+      ],
+      "writing_prompt_en": "Write a 110-word competitive & contractual analysis using 'ostensibly', 'predicated on', and 'tantamount to' with their exact prepositions.",
+      "exercises": [
+        {
+          "item_id": "c2_n3_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Cuidado con el matiz real de 'ostensibly' frente al español:",
+          "prompt_en": "The rival firm paused hiring, ___ to streamline workflows, though insiders cite cash burn.",
+          "target_lexeme": "ostensibly",
+          "grammar_tag": "c2_nuance_ostensibly",
+          "explanation_es": "'Ostensibly' señala 'según la versión oficial (aunque dudamos que sea toda la verdad)'.\nAdemás recuerda que 'notoriously' es solo para fama negativa!",
+          "tts_text": "The rival firm paused hiring, ostensibly to streamline workflows, though insiders cite cash burn.",
+          "tts_sha256": "9c8836b162d712d19e31e9106c43971c41a2b4f7ee82e682e05b6f2ada1707ee",
+          "canonical_answer": "ostensibly",
+          "accepted_answers": [
+            "ostensibly"
+          ],
+          "options": [
+            "ostensibly",
+            "visibly",
+            "notoriously",
+            "evidently"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n3_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Señalas que aceptar esa cláusula equivale en los hechos a ceder la propiedad intelectual:",
+          "prompt_en": "Granting an irrevocable sub-license without royalties is ___ giving away our core IP.",
+          "target_lexeme": "tantamount to + -ing",
+          "grammar_tag": "c2_collocation_tantamount_to",
+          "explanation_es": "'Tantamount to' va seguido de sustantivo o gerundio ('giving away'), jamás de infinitivo porque 'to' aquí es preposición.",
+          "tts_text": "Granting an irrevocable sub-license without royalties is tantamount to giving away our core IP.",
+          "tts_sha256": "3c50b5256ccf7a45ba0afff7bd057715eaeb973d02e50aad3c99d635974bf144",
+          "canonical_answer": "tantamount to",
+          "accepted_answers": [
+            "tantamount to"
+          ],
+          "options": [
+            "tantamount to",
+            "tantamount with",
+            "equivalent for",
+            "equal at"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n3_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha sobre qué supuesto fundamental descansa todo el plan y completa la preposición:",
+          "prompt_en": "The entire expansion thesis is predicated ___ securing local banking licenses by Q3.",
+          "target_lexeme": "predicated on",
+          "grammar_tag": "c2_preposition_predicated_on",
+          "explanation_es": "'Be predicated on / upon' expresa que si esa premisa base cae, toda la estrategia cambia.",
+          "tts_text": "The entire expansion thesis is predicated on securing local banking licenses by Q3.",
+          "tts_sha256": "654b96ca678a93ba9bd48142b9cbe80e026bdf1dff2fcdd01bd43f28500f0083",
+          "canonical_answer": "on",
+          "accepted_answers": [
+            "on",
+            "upon"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "The entire expansion thesis is predicated ___ securing local banking licenses by Q3.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n3_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Comprime esta frase en registro contractual C2 usando 'commensurate with':",
+          "prompt_en": "The penalty cap should match the size of the annual contract.",
+          "target_lexeme": "commensurate with",
+          "grammar_tag": "c2_formal_commensurate_with",
+          "explanation_es": "'Commensurate with' ('proporcional / acorde a') es lenguaje estándar en contratos ejecutivos y finanzas.",
+          "tts_text": "The penalty cap should be commensurate with the annual contract value.",
+          "tts_sha256": "387df0d5e426d1c70258836b244d99d986549cec0dfbdba75e52e226a50db0ea",
+          "canonical_answer": "The penalty cap should be commensurate with the annual contract value.",
+          "accepted_answers": [
+            "The penalty cap should be commensurate with the annual contract value."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "The penalty cap should match the size of the annual contract."
+        },
+        {
+          "item_id": "c2_n3_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Articula dependencia estructural entre dos variables:",
+          "prompt_en": "Projected margin expansion is predicated on cloud unit-cost reductions; [ ___ ] engineering efficiency directly governs our EBITDA target.",
+          "target_lexeme": "hence",
+          "grammar_tag": "c2_concise_deduction_hence",
+          "explanation_es": "'Hence,' introduce una deducción lógica directa con la máxima economía posible.",
+          "tts_text": "Projected margin expansion is predicated on cloud unit-cost reductions; hence, engineering efficiency directly governs our EBITDA target.",
+          "tts_sha256": "69b4af1f73d325399183c4b8cf61a0f8dc40db6636a146fc31cc1c738063b65f",
+          "canonical_answer": "hence,",
+          "accepted_answers": [
+            "hence,"
+          ],
+          "options": [
+            "hence,",
+            "albeit",
+            "notwithstanding",
+            "whereas"
+          ],
+          "correct_index": 0,
+          "clause_a": "Projected margin expansion is predicated on cloud unit-cost reductions;",
+          "clause_b": "engineering efficiency directly governs our EBITDA target.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n3_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el adjetivo C2 antes de 'to' para decir 'prácticamente equivalente a (algo grave)':",
+          "prompt_en": "Ignoring customer latency complaints is ___ to inviting churn.",
+          "target_lexeme": "tantamount to",
+          "grammar_tag": "c2_recall_tantamount",
+          "explanation_es": "Fíjate en el gerundio detrás de la preposición: 'tantamount to inviting'.",
+          "tts_text": "Ignoring customer latency complaints is tantamount to inviting churn.",
+          "tts_sha256": "1a11d6e8c4efab3fcc8e3d67f22db3b50b153744f6f85e619aca35055d08d966",
+          "canonical_answer": "tantamount",
+          "accepted_answers": [
+            "tantamount"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n3_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el participio C2 antes de 'on' para decir 'sustentado en la premisa de':",
+          "prompt_en": "Success in enterprise SaaS is ___ on relentless post-sale reliability.",
+          "target_lexeme": "predicated on",
+          "grammar_tag": "c2_recall_predicated",
+          "explanation_es": "'Predicated on' reemplaza con precisión quirúrgica a 'based on the assumption of'.",
+          "tts_text": "Success in enterprise SaaS is predicated on relentless post-sale reliability.",
+          "tts_sha256": "b65ee1b33f81e408dcdc8551cfee06d48ccffacae594c597b0256da35997da3c",
+          "canonical_answer": "predicated",
+          "accepted_answers": [
+            "predicated"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c2-writing-strategic-governance-memos-04",
+      "cefr_level": "C2",
+      "skill_focus": "writing",
+      "order_index": 4,
+      "domain": "legal_and_strategic_drafting",
+      "title": "Cohesión estratégica y jurídica densa: INSOFAR AS, NOTWITHSTANDING, THEREBY",
+      "summary_es": "Delimita alcance contractual y consecuencias estratégicas sin dejar resquicios de ambigüedad\nmediante 'insofar as', 'notwithstanding' y participios de resultado con 'thereby'.",
+      "glossary": [
+        {
+          "lexeme": "insofar as",
+          "meaning_es": "en la medida en que / siempre que",
+          "example_en": "The partnership makes sense insofar as data ownership stays with us.",
+          "tts_sha256": "856b50d1185616b7d09eea159dd0cd71f0760a1e162788722bc0f292062bc0ed"
+        },
+        {
+          "lexeme": "notwithstanding",
+          "meaning_es": "no obstante / a pesar de (preposición o posposición)",
+          "example_en": "Short-term volatility notwithstanding, long-term fundamentals remain intact.",
+          "tts_sha256": "bac51dad3544159cbc16ec25e42737b64cca722d8ba0b4d1bebf968499822f1e"
+        },
+        {
+          "lexeme": "thereby",
+          "meaning_es": "con ello / logrando así (+ -ing)",
+          "example_en": "We cached TTS via SHA-256, thereby eliminating redundant synthesis.",
+          "tts_sha256": "2f8520cc17547ee368fffd9cdf4a7e34c8605530ce19de7a3d78cbb7de209a2a"
+        },
+        {
+          "lexeme": "vis-à-vis",
+          "meaning_es": "frente a / en comparación con",
+          "example_en": "Our CAC payback improved markedly vis-à-vis legacy competitors.",
+          "tts_sha256": "ee5165c20eee2f96240332c14d041f223c3ca97c27221b38bc69d13b71f240c6"
+        }
+      ],
+      "grammar_notes_es": [
+        "'Notwithstanding' puede ir antes ('Notwithstanding the delay, ...') o pospuesto con enorme elegancia ('Short-term headwinds notwithstanding, ...').",
+        "'Thereby' va casi siempre tras coma seguido de gerundio ('..., thereby reducing risk by 40%')."
+      ],
+      "missions_es": [
+        "Acotar exactamente hasta dónde aplica un acuerdo usando 'insofar as'",
+        "Sintetizar el efecto directo de una decisión técnica/financiera con ', thereby + -ing'",
+        "Emplear 'notwithstanding' (antepuesto o pospuesto) para blindar una conclusión"
+      ],
+      "writing_prompt_en": "Write a 115-word board resolution or strategic policy summary utilizing 'insofar as', ', thereby + -ing', and 'notwithstanding'.",
+      "exercises": [
+        {
+          "item_id": "c2_n4_ex1",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Delimita con exactitud el grado o condición en que respaldas una cláusula:",
+          "prompt_en": "We support delegating regional pricing, [ ___ ] minimum gross-margin thresholds remain centrally enforced.",
+          "target_lexeme": "insofar as",
+          "grammar_tag": "c2_scope_delimiter_insofar_as",
+          "explanation_es": "'Insofar as' ('en la exacta medida en que') traza fronteras precisas de delegación y responsabilidad.",
+          "tts_text": "We support delegating regional pricing, insofar as minimum gross-margin thresholds remain centrally enforced.",
+          "tts_sha256": "37ff222233987abd19339fd024f99df1a8ca01a1d786461753c15be940b0049d",
+          "canonical_answer": "insofar as",
+          "accepted_answers": [
+            "insofar as"
+          ],
+          "options": [
+            "insofar as",
+            "thereby",
+            "whereas",
+            "albeit"
+          ],
+          "correct_index": 0,
+          "clause_a": "We support delegating regional pricing,",
+          "clause_b": "minimum gross-margin thresholds remain centrally enforced.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n4_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige la continuación sintáctica correcta tras ', thereby':",
+          "prompt_en": "We consolidated four regional ledgers into PostgreSQL, thereby ___ reconciliation time by 80%.",
+          "target_lexeme": ", thereby + -ing",
+          "grammar_tag": "c2_result_participle_thereby",
+          "explanation_es": "Tras coma, 'thereby' funciona como adverbio dentro de una cláusula participial de resultado: exige verbo en '-ing' ('slashing').",
+          "tts_text": "We consolidated four regional ledgers into PostgreSQL, thereby slashing reconciliation time by 80%.",
+          "tts_sha256": "4a79698167df916e473bea9feca026dd31271c201160362f12c30219660dc957",
+          "canonical_answer": "slashing",
+          "accepted_answers": [
+            "slashing"
+          ],
+          "options": [
+            "slashing",
+            "we slashed",
+            "slashed",
+            "to slash"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n4_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha el uso pospuesto de alto nivel de 'notwithstanding' y complétalo:",
+          "prompt_en": "Macroeconomic headwinds ___, enterprise net retention reached an all-time high.",
+          "target_lexeme": "X notwithstanding,",
+          "grammar_tag": "c2_postposed_notwithstanding",
+          "explanation_es": "Colocar 'notwithstanding' justo detrás del sustantivo ('Macroeconomic headwinds notwithstanding,') es un sello clásico de prosa C2.",
+          "tts_text": "Macroeconomic headwinds notwithstanding, enterprise net retention reached an all-time high.",
+          "tts_sha256": "61b899795af09fa908410b1e3b2e608cdf1399721508354094c65584f2e6fbfc",
+          "canonical_answer": "notwithstanding",
+          "accepted_answers": [
+            "notwithstanding",
+            "aside"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Macroeconomic headwinds ___, enterprise net retention reached an all-time high.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n4_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Condensa la segunda oración usando ', thereby + -ing':",
+          "prompt_en": "The company prepaid its floating-rate debt, and by doing that it insulated cash flow from rate hikes.",
+          "target_lexeme": "thereby insulating",
+          "grammar_tag": "c2_condense_with_thereby",
+          "explanation_es": "Cambiar 'and by doing that it insulated' por ', thereby insulating' aporta fluidez ejecutiva instantánea.",
+          "tts_text": "The company prepaid its floating-rate debt, thereby insulating cash flow from rate hikes.",
+          "tts_sha256": "5436ea4a0342028d1c4988f0e487b5cf4eac225ebb2a0228d652a8925b57b22d",
+          "canonical_answer": "The company prepaid its floating-rate debt, thereby insulating cash flow from rate hikes.",
+          "accepted_answers": [
+            "The company prepaid its floating-rate debt, thereby insulating cash flow from rate hikes."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "The company prepaid its floating-rate debt, and by doing that it insulated cash flow from rate hikes."
+        },
+        {
+          "item_id": "c2_n4_ex5",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Comparas posicionamiento competitivo frente a actores tradicionales:",
+          "prompt_en": "Our margin profile remains resilient ___ capital-intensive incumbents.",
+          "target_lexeme": "vis-à-vis",
+          "grammar_tag": "c2_comparative_preposition_vis_a_vis",
+          "explanation_es": "'Vis-à-vis' (pronunciado /ˌviːzəˈviː/) reemplaza calcos imposibles como 'front to' al comparar posiciones.",
+          "tts_text": "Our margin profile remains resilient vis-à-vis capital-intensive incumbents.",
+          "tts_sha256": "c9044bcc218d469410ce452e3ad24e8a6feb67cc5def7ee260e2aa847a28e06f",
+          "canonical_answer": "vis-à-vis",
+          "accepted_answers": [
+            "vis-à-vis"
+          ],
+          "options": [
+            "vis-à-vis",
+            "front to",
+            "against of",
+            "face to"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n4_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el conector de dos palabras ('en la medida en que') antes de 'liability':",
+          "prompt_en": "The indemnity is acceptable ___ ___ liability stays capped at twelve months of fees.",
+          "target_lexeme": "insofar as",
+          "grammar_tag": "c2_recall_insofar_as",
+          "explanation_es": "En inglés moderno se escribe preferentemente unido: 'insofar as'.",
+          "tts_text": "The indemnity is acceptable insofar as liability stays capped at twelve months of fees.",
+          "tts_sha256": "dab47f2b4e5134d6d84e8dbc30234b25207c1f29eae9a496f755fd839d86793d",
+          "canonical_answer": "insofar as",
+          "accepted_answers": [
+            "insofar as"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n4_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el adverbio de resultado ('con ello / logrando así') antes de 'eliminating':",
+          "prompt_en": "Tokens stay strictly server-side, ___ eliminating browser credential leakage.",
+          "target_lexeme": "thereby",
+          "grammar_tag": "c2_recall_thereby",
+          "explanation_es": "'Thereby + -ing' o 'thus + -ing' cierran explicaciones de arquitectura y finanzas con nitidez total.",
+          "tts_text": "Tokens stay strictly server-side, thereby eliminating browser credential leakage.",
+          "tts_sha256": "9a96ac96cad932903e914d516becaffa567f299d6453686af3ca39cb58eec636",
+          "canonical_answer": "thereby",
+          "accepted_answers": [
+            "thereby",
+            "thus"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c2-listening-rapid-idiomatic-nuance-05",
+      "cefr_level": "C2",
+      "skill_focus": "listening",
+      "order_index": 5,
+      "domain": "idiomatic_mastery",
+      "title": "Comprensión nativa veloz: modismos cultos de negociación y estrategia",
+      "summary_es": "En debates espontáneos los ejecutivos nativos usan metáforas densas ('move the goalposts',\n'kick the can down the road', 'by no stretch'). Entiéndelas al vuelo y úsalas sin dudar.",
+      "glossary": [
+        {
+          "lexeme": "move the goalposts",
+          "meaning_es": "cambiar las reglas/criterios a mitad del juego",
+          "example_en": "Every time we hit their KPI, procurement moves the goalposts.",
+          "tts_sha256": "6fca5b0b547ae7262b293ba3d6c0197e4a59350a6aded183e828829db0f77fee"
+        },
+        {
+          "lexeme": "kick the can down the road",
+          "meaning_es": "patear el problema hacia adelante sin resolverlo",
+          "example_en": "Patching legacy servers again is just kicking the can down the road.",
+          "tts_sha256": "257d82b3033cd92543e23a4e02ab880d1278689513018bf3dfe50726738ed8e3"
+        },
+        {
+          "lexeme": "by no stretch",
+          "meaning_es": "de ninguna manera / ni por asomo",
+          "example_en": "This quarter was solid, though by no stretch effortless.",
+          "tts_sha256": "2bc3486dfbd5f7f0513e80d0fe228062b4c3a3b0aa9bb4c3fa8d74e1b9d72e56"
+        },
+        {
+          "lexeme": "a foregone conclusion",
+          "meaning_es": "un resultado cantado / inevitable de antemano",
+          "example_en": "Regulatory approval is far from a foregone conclusion.",
+          "tts_sha256": "7ec83af64b02ed9e702cbcb6c3a37ba8de8bac8f6736f27c7087831cbaee96ba"
+        }
+      ],
+      "grammar_notes_es": [
+        "Evita traducir modismos del español al vuelo; usa equivalentes anglosajones exactos como 'kick the can down the road'.",
+        "'Far from a foregone conclusion' advierte con elegancia que nada debe darse por ganado antes de tiempo."
+      ],
+      "missions_es": [
+        "Señalar que posponer una deuda técnica o financiera es 'kicking the can down the road'",
+        "Advertir que un cierre o aprobación 'is far from a foregone conclusion'",
+        "Reclamar con firmeza diplomática si la contraparte 'moves the goalposts'"
+      ],
+      "writing_prompt_en": "Write a 105-word candid note to a fellow executive warning that renewal with a key account is not a foregone conclusion and explaining why delaying product fixes is kicking the can down the road.",
+      "exercises": [
+        {
+          "item_id": "c2_n5_ex1",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha la advertencia contra postergar decisiones estructurales y completa:",
+          "prompt_en": "Extending the temporary waiver again is merely kicking the ___ down the road.",
+          "target_lexeme": "kick the can down the road",
+          "grammar_tag": "c2_idiom_kick_the_can",
+          "explanation_es": "'Kick the can down the road' describe exactamente postergar un problema difícil para que estalle más adelante.",
+          "tts_text": "Extending the temporary waiver again is merely kicking the can down the road.",
+          "tts_sha256": "c47cd0d84a0f44a661e392a1e0e3481af27c8eda93033ab5704dd7acf920f13d",
+          "canonical_answer": "can",
+          "accepted_answers": [
+            "can"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Extending the temporary waiver again is merely kicking the ___ down the road.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n5_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "El comprador cambia las condiciones de éxito después de que ya cumpliste todo:",
+          "prompt_en": "We met every security benchmark they set in May, and now they're ___.",
+          "target_lexeme": "move the goalposts",
+          "grammar_tag": "c2_idiom_move_the_goalposts",
+          "explanation_es": "'Move the goalposts' expresa con precisión cuando alguien altera unilateralmente los criterios ya pactados.",
+          "tts_text": "We met every security benchmark they set in May, and now they're moving the goalposts.",
+          "tts_sha256": "4f7eab055815c05429db1f35a705ca6a2eb6b9b929f283677797b42ea0fbb982",
+          "canonical_answer": "moving the goalposts",
+          "accepted_answers": [
+            "moving the goalposts"
+          ],
+          "options": [
+            "moving the goalposts",
+            "changing the balls",
+            "turning the tables of game",
+            "running the line"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n5_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha la advertencia contra el exceso de confianza y completa:",
+          "prompt_en": "Winning the renewal is far from a ___ conclusion.",
+          "target_lexeme": "a foregone conclusion",
+          "grammar_tag": "c2_collocation_foregone_conclusion",
+          "explanation_es": "'A foregone conclusion' es un desenlace que se da por descontado; 'far from a foregone conclusion' pide cautela máxima.",
+          "tts_text": "Winning the renewal is far from a foregone conclusion.",
+          "tts_sha256": "be2a6baafd8ebe21e4b0fcf5e524f7169ccb20b14036d7e29bc9f4da273d550a",
+          "canonical_answer": "foregone",
+          "accepted_answers": [
+            "foregone"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "Winning the renewal is far from a ___ conclusion.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n5_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Eleva esta frase llana usando 'by no stretch of the imagination' o 'by no stretch':",
+          "prompt_en": "Achieving profitability in twelve months is definitely not easy.",
+          "target_lexeme": "by no stretch",
+          "grammar_tag": "c2_emphasis_by_no_stretch",
+          "explanation_es": "'By no stretch (of the imagination)' niega con enorme fuerza estilística sin recurrir a adverbios infantiles.",
+          "tts_text": "Achieving profitability in twelve months is by no stretch easy.",
+          "tts_sha256": "229141b935af47bcec53ca14b1dc377dc3ea43749f40ab96e67ff87adbe815ac",
+          "canonical_answer": "Achieving profitability in twelve months is by no stretch easy.",
+          "accepted_answers": [
+            "Achieving profitability in twelve months is by no stretch easy.",
+            "Achieving profitability in twelve months is by no stretch an easy feat."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "Achieving profitability in twelve months is definitely not easy."
+        },
+        {
+          "item_id": "c2_n5_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Conecta reconocimiento de avance con advertencia realista:",
+          "prompt_en": "Our pilot metrics put us in pole position, [ ___ ] signing the global rollout is by no means a foregone conclusion.",
+          "target_lexeme": "yet + by no means",
+          "grammar_tag": "c2_adversative_yet",
+          "explanation_es": "'Yet' tras coma es más incisivo y literario que 'but' en registros C1/C2.",
+          "tts_text": "Our pilot metrics put us in pole position, yet signing the global rollout is by no means a foregone conclusion.",
+          "tts_sha256": "5e7c8ae70ba2857cf1ee9efe55c33f2e05b6c7ed4692108f574100202253b580",
+          "canonical_answer": "yet",
+          "accepted_answers": [
+            "yet"
+          ],
+          "options": [
+            "yet",
+            "because",
+            "thereby",
+            "insofar as"
+          ],
+          "correct_index": 0,
+          "clause_a": "Our pilot metrics put us in pole position,",
+          "clause_b": "signing the global rollout is by no means a foregone conclusion.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n5_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa el modismo 'move the ___' ('cambiar las reglas a mitad de camino', una palabra plural):",
+          "prompt_en": "Clear acceptance criteria prevent stakeholders from moving the ___ mid-sprint.",
+          "target_lexeme": "move the goalposts",
+          "grammar_tag": "c2_recall_goalposts",
+          "explanation_es": "Se escribe junto y en plural: 'goalposts'.",
+          "tts_text": "Clear acceptance criteria prevent stakeholders from moving the goalposts mid-sprint.",
+          "tts_sha256": "2df5bb11db7f1b881d293ee4880829fcd575e92dcb91493c9f587033018ee31d",
+          "canonical_answer": "goalposts",
+          "accepted_answers": [
+            "goalposts"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n5_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el adjetivo en 'a ___ conclusion' ('un resultado cantado / asegurado de antemano'):",
+          "prompt_en": "Antitrust clearance in Brussels is never a ___ conclusion.",
+          "target_lexeme": "foregone conclusion",
+          "grammar_tag": "c2_recall_foregone",
+          "explanation_es": "Ortografía exacta con 'e' intermedia: 'foregone'.",
+          "tts_text": "Antitrust clearance in Brussels is never a foregone conclusion.",
+          "tts_sha256": "29eb7b0453be816274641a0555d5013e6de6d81d9af11a280eb881ad8bf5ffe4",
+          "canonical_answer": "foregone",
+          "accepted_answers": [
+            "foregone"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    },
+    {
+      "node_slug": "c2-writing-diplomatic-crisis-comms-06",
+      "cefr_level": "C2",
+      "skill_focus": "writing",
+      "order_index": 6,
+      "domain": "crisis_and_executive_comms",
+      "title": "Comunicación ejecutiva de alta sensibilidad: vetos, crisis y confianza",
+      "summary_es": "Comunica decisiones difíciles (rechazar una fusión, informar un incidente o reestructurar)\nsin sonar evasivo ni alarmista: combina responsabilidad clara con dirección firme.",
+      "glossary": [
+        {
+          "lexeme": "out of an abundance of caution",
+          "meaning_es": "por extrema precaución",
+          "example_en": "Out of an abundance of caution, we rotated all signing keys.",
+          "tts_sha256": "fa95ecbde87af22265dc88456e21295564e059e33bc10b92ae56e9af221b562b"
+        },
+        {
+          "lexeme": "regretfully decline",
+          "meaning_es": "declinar respetuosamente",
+          "example_en": "After thorough deliberation, we must regretfully decline the exclusivity terms.",
+          "tts_sha256": "82a9ae66ba104d55b5ed30e5e4cf0929a52568a346da7d060f6b597d64db0e33"
+        },
+        {
+          "lexeme": "stand behind",
+          "meaning_es": "respaldar íntegramente",
+          "example_en": "We stand behind our SLA commitments and have issued full credits.",
+          "tts_sha256": "349076934beb09e9c33e7888eedcaba9dd0ab06a11fab39659fb438e2fb41af0"
+        },
+        {
+          "lexeme": "untenable",
+          "meaning_es": "insostenible en la práctica",
+          "example_en": "Subsidizing negative-margin custom builds has become untenable.",
+          "tts_sha256": "7e3be866f004ed8743ac89733afcff952a7b473052fea1f1536eeeb997c88f1e"
+        }
+      ],
+      "grammar_notes_es": [
+        "'Untenable' ('insostenible' para un argumento, posición o modelo económico) se distingue de 'unsustainable' (ambiental o de ritmo).",
+        "'Out of an abundance of caution' transmite que actuaste preventivamente antes de que existiera daño mayor."
+      ],
+      "missions_es": [
+        "Explicar una medida preventiva usando 'Out of an abundance of caution'",
+        "Calificar un modelo o condición inaceptable como 'untenable'",
+        "Reafirmar respaldo institucional diciendo 'We stand squarely behind...'"
+      ],
+      "writing_prompt_en": "Write a 120-word executive client letter explaining a proactive security key rotation taken 'out of an abundance of caution', why legacy unencrypted webhooks became 'untenable', and reaffirming that you 'stand behind' your reliability commitments.",
+      "exercises": [
+        {
+          "item_id": "c2_n6_ex1",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Informas a clientes corporativos una acción preventiva antes de cualquier impacto:",
+          "prompt_en": "___, we temporarily isolated the affected node while verifying checksums.",
+          "target_lexeme": "Out of an abundance of caution",
+          "grammar_tag": "c2_crisis_phrase_abundance_of_caution",
+          "explanation_es": "Fórmula estándar de comunicación institucional C2 para transmitir rigor preventivo y control.",
+          "tts_text": "Out of an abundance of caution, we temporarily isolated the affected node while verifying checksums.",
+          "tts_sha256": "d09e46ac336513e63928621a26da3cb27e578d6baa28c88361c584d359de0716",
+          "canonical_answer": "Out of an abundance of caution",
+          "accepted_answers": [
+            "Out of an abundance of caution"
+          ],
+          "options": [
+            "Out of an abundance of caution",
+            "For too much precaution",
+            "Because of big fear",
+            "With excess of care"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n6_ex2",
+          "exercise_type": "contextual_choice",
+          "prompt_es": "Elige el adjetivo exacto C2 para una postura contractual o económica que ya no puede sostenerse:",
+          "prompt_en": "Maintaining bespoke on-premise forks for each client proved operationally ___.",
+          "target_lexeme": "untenable",
+          "grammar_tag": "c2_lexical_untenable",
+          "explanation_es": "'Untenable' es el término culto exacto para posiciones, acuerdos o costos que ya no pueden defenderse ni mantenerse.",
+          "tts_text": "Maintaining bespoke on-premise forks for each client proved operationally untenable.",
+          "tts_sha256": "5a9f7d79706db9ceed2005bda334e897fb89ef7ea4f01a4c18bb922b7f5a8029",
+          "canonical_answer": "untenable",
+          "accepted_answers": [
+            "untenable"
+          ],
+          "options": [
+            "untenable",
+            "insupportable",
+            "inmaintainable",
+            "unholdable"
+          ],
+          "correct_index": 0,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n6_ex3",
+          "exercise_type": "listening_cloze",
+          "prompt_es": "Escucha cómo el CEO reafirma garantía total ante sus clientes y completa:",
+          "prompt_en": "We ___ squarely behind our platform and every customer who relies on it.",
+          "target_lexeme": "stand behind",
+          "grammar_tag": "c2_commitment_stand_behind",
+          "explanation_es": "'Stand behind' (reforzado opcionalmente con 'squarely' o 'firmly') proyecta responsabilidad sin excusas.",
+          "tts_text": "We stand squarely behind our platform and every customer who relies on it.",
+          "tts_sha256": "4e37e2d660af8788f9f68db21913b1bc5d316eac91f13bf753f60fb4b96831e9",
+          "canonical_answer": "stand",
+          "accepted_answers": [
+            "stand"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": "We ___ squarely behind our platform and every customer who relies on it.",
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n6_ex4",
+          "exercise_type": "guided_rewrite",
+          "prompt_es": "Transforma esta negativa seca en una declinación institucional C2 impecable:",
+          "prompt_en": "We looked at your buyout offer and we say no.",
+          "target_lexeme": "Following careful deliberation ... decline",
+          "grammar_tag": "c2_institutional_declination",
+          "explanation_es": "Demostrar proceso ('Following careful deliberation') antes de 'respectfully/regretfully decline' preserva puentes futuros.",
+          "tts_text": "Following careful deliberation by the board, we must respectfully decline the acquisition proposal.",
+          "tts_sha256": "ab8cc5a124ef9071c2f754753acf27bee99d01b330243ad1b2697377df58ebee",
+          "canonical_answer": "Following careful deliberation by the board, we must respectfully decline the acquisition proposal.",
+          "accepted_answers": [
+            "Following careful deliberation by the board, we must respectfully decline the acquisition proposal.",
+            "After thorough deliberation, we must regretfully decline your buyout proposal."
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": "We looked at your buyout offer and we say no."
+        },
+        {
+          "item_id": "c2_n6_ex5",
+          "exercise_type": "sentence_bridge",
+          "prompt_es": "Cierra un comunicado sensible uniendo transparencia con acción correctiva ya completada:",
+          "prompt_en": "No customer records were accessed; [ ___ ] we have hardened token validation across all edge gateways.",
+          "target_lexeme": "nevertheless (proactive hardening)",
+          "grammar_tag": "c2_crisis_reassurance_nevertheless",
+          "explanation_es": "Confirmar cero impacto y aun así añadir '; nevertheless, we have hardened...' construye máxima credibilidad.",
+          "tts_text": "No customer records were accessed; nevertheless, we have hardened token validation across all edge gateways.",
+          "tts_sha256": "bc79e65c7c89362b41d00b44ca48938f4b2fcabe474c50fbe61dfa279b2633b8",
+          "canonical_answer": "nevertheless,",
+          "accepted_answers": [
+            "nevertheless,"
+          ],
+          "options": [
+            "nevertheless,",
+            "insofar as",
+            "whereas",
+            "unless"
+          ],
+          "correct_index": 0,
+          "clause_a": "No customer records were accessed;",
+          "clause_b": "we have hardened token validation across all edge gateways.",
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n6_ex6",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: escribe el adjetivo C2 de una palabra para una posición o cláusula 'insostenible / indefendible':",
+          "prompt_en": "Accepting uncapped consequential damages is commercially ___.",
+          "target_lexeme": "untenable",
+          "grammar_tag": "c2_recall_untenable",
+          "explanation_es": "'Commercially untenable' zanja negociaciones leoninas sin levantar la voz.",
+          "tts_text": "Accepting uncapped consequential damages is commercially untenable.",
+          "tts_sha256": "ed9c1a10a87c24f0be74d37af5af542c26bf4034719f735b2aa8306eac00f59a",
+          "canonical_answer": "untenable",
+          "accepted_answers": [
+            "untenable"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        },
+        {
+          "item_id": "c2_n6_ex7",
+          "exercise_type": "active_recall_typing",
+          "prompt_es": "Producción activa: completa la frase fija 'Out of an ___ of caution' ('Por extrema precaución'):",
+          "prompt_en": "Out of an ___ of caution, we invalidated all active sessions issued before noon.",
+          "target_lexeme": "out of an abundance of caution",
+          "grammar_tag": "c2_recall_abundance_of_caution",
+          "explanation_es": "'Out of an abundance of caution' cierra con maestría toda la escalera curricular A1 -> C2.",
+          "tts_text": "Out of an abundance of caution, we invalidated all active sessions issued before noon.",
+          "tts_sha256": "3e0f4cff5a9a67b4cc2258bef98c4ec6492f4ea86d17cf11a3da244ba746d337",
+          "canonical_answer": "abundance",
+          "accepted_answers": [
+            "abundance"
+          ],
+          "options": null,
+          "correct_index": null,
+          "clause_a": null,
+          "clause_b": null,
+          "masked_sentence_en": null,
+          "source_sentence": null
+        }
+      ]
+    }
+  ]
+}

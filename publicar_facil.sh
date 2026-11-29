@@ -36,12 +36,14 @@ if [[ -z "${RAW_DB_URL}" ]]; then
   exit 1
 fi
 
-# Convertir automáticamente cualquier URL postgresql:// de Neon a formato SQLAlchemy asyncpg
-CLEAN_DB_URL="${RAW_DB_URL/#postgres:\/\//postgresql+asyncpg:\/\/}"
+# Limpiar automáticamente formato "psql 'postgresql://...'" de Neon si copió el snippet directo
+STRIPPED_DB_URL="$(echo "${RAW_DB_URL}" | sed -E "s/^[[:space:]]*psql[[:space:]]+//; s/^['\"]+//; s/['\"]+[[:space:]]*$//")"
+CLEAN_DB_URL="${STRIPPED_DB_URL/#postgres:\/\//postgresql+asyncpg:\/\/}"
 CLEAN_DB_URL="${CLEAN_DB_URL/#postgresql:\/\//postgresql+asyncpg:\/\/}"
 CLEAN_DB_URL="${CLEAN_DB_URL/sslmode=require/ssl=require}"
 CLEAN_DB_URL="${CLEAN_DB_URL/&channel_binding=require/}"
 CLEAN_DB_URL="${CLEAN_DB_URL/?channel_binding=require&/?}"
+CLEAN_DB_URL="${CLEAN_DB_URL/?channel_binding=require/}"
 
 AUTO_JWT_SECRET="$(openssl rand -hex 32)"
 SAFE_PROJECT_SLUG="$(echo "${CURRENT_PROJECT}" | tr '[:upper:]_' '[:lower:]-' | tr -cd 'a-z0-9-')"

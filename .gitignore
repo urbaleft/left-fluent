@@ -89,6 +89,7 @@ yarn-error.log*
 # 4. Contenedores, Bases de Datos Locales y Sistema Operativo / IDEs
 # ------------------------------------------------------------------------------
 postgres_data/
+.docker/
 *.sqlite3
 *.db
 *.log

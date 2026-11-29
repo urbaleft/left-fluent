@@ -57,15 +57,26 @@ async def _authenticate_ws_user(token: str | None) -> UUID | None:
         return None
 
 
-def is_ws_origin_allowed(origin: str | None, settings: Settings) -> bool:
-    """Validate WebSocket Origin header against `ALLOWED_ORIGINS` in production."""
+def is_ws_origin_allowed(
+    origin: str | None,
+    settings: Settings,
+    *,
+    request_host: str | None = None,
+) -> bool:
+    """Validate WebSocket Origin header against `ALLOWED_ORIGINS` (or same-host HTTPS when unset)."""
     if settings.ENVIRONMENT != "production":
         return True
     if not origin:
         return False
     normalized = origin.strip().rstrip("/")
     allowed = {o.rstrip("/") for o in settings.effective_allowed_origins}
-    return "*" in allowed or normalized in allowed
+    if "*" in allowed or normalized in allowed:
+        return True
+    if not settings.ALLOWED_ORIGINS.strip() and request_host:
+        clean_host = request_host.strip().lower()
+        if normalized.lower() == f"https://{clean_host}":
+            return True
+    return False
 
 
 @router.websocket("/ws")
@@ -77,7 +88,12 @@ async def live_voice_websocket(
 ) -> None:
     """Secure bidirectional WebSocket proxy between PWA WebAudio and Gemini Live API."""
     settings = get_settings()
-    if not is_ws_origin_allowed(websocket.headers.get("origin"), settings):
+    ws_host = websocket.headers.get("x-forwarded-host") or websocket.headers.get("host")
+    if not is_ws_origin_allowed(
+        websocket.headers.get("origin"),
+        settings,
+        request_host=ws_host,
+    ):
         await websocket.close(code=status.WS_1008_POLICY_VIOLATION)
         return
 

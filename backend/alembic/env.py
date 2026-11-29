@@ -9,6 +9,7 @@ from sqlalchemy import pool
 from sqlalchemy.engine import Connection
 from sqlalchemy.ext.asyncio import async_engine_from_config
 
+from app.core.config import build_async_engine_connect_args, normalize_database_url
 from app.models import Base
 
 config = context.config
@@ -17,8 +18,10 @@ if config.config_file_name is not None:
     fileConfig(config.config_file_name)
 
 db_url = os.environ.get("DATABASE_URL")
-if db_url:
-    config.set_main_option("sqlalchemy.url", db_url)
+normalized_db_url = normalize_database_url(db_url) if db_url else ""
+if normalized_db_url:
+    # Escape '%' for ConfigParser interpolation safety
+    config.set_main_option("sqlalchemy.url", normalized_db_url.replace("%", "%%"))
 
 target_metadata = Base.metadata
 
@@ -49,10 +52,12 @@ def do_run_migrations(connection: Connection) -> None:
 
 async def run_async_migrations() -> None:
     """Create an AsyncEngine and run migrations within an async connection."""
+    active_url = normalized_db_url or (config.get_main_option("sqlalchemy.url") or "")
     connectable = async_engine_from_config(
         config.get_section(config.config_ini_section, {}),
         prefix="sqlalchemy.",
         poolclass=pool.NullPool,
+        connect_args=build_async_engine_connect_args(active_url),
     )
     async with connectable.connect() as connection:
         await connection.run_sync(do_run_migrations)

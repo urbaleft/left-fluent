@@ -113,8 +113,15 @@ async def upsert_curriculum_nodes(
 
 
 async def _run_cli(database_url: str, create_tables: bool = False) -> None:
+    from app.core.config import build_async_engine_connect_args, normalize_database_url
+
+    normalized_url = normalize_database_url(database_url)
     nodes = load_and_validate_curriculum_files()
-    engine = create_async_engine(database_url, future=True)
+    engine = create_async_engine(
+        normalized_url,
+        future=True,
+        connect_args=build_async_engine_connect_args(normalized_url),
+    )
     if create_tables:
         async with engine.begin() as conn:
             await conn.run_sync(Base.metadata.create_all)

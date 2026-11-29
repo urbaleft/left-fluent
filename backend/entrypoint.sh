@@ -10,12 +10,17 @@ import asyncio
 import os
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
+from app.core.config import build_async_engine_connect_args, normalize_database_url
 from app.models.entities import CurriculumNode
 from scripts.load_curriculum import upsert_curriculum_nodes
 
 async def ensure_seeded() -> None:
-    db_url = os.environ["DATABASE_URL"]
-    engine = create_async_engine(db_url, future=True)
+    db_url = normalize_database_url(os.environ["DATABASE_URL"])
+    engine = create_async_engine(
+        db_url,
+        future=True,
+        connect_args=build_async_engine_connect_args(db_url),
+    )
     factory = async_sessionmaker(bind=engine, expire_on_commit=False)
     async with factory() as session:
         count = int((await session.execute(select(func.count(CurriculumNode.id)))).scalar_one())

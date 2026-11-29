@@ -87,6 +87,15 @@ class TTSCacheService:
         if self._settings.ENVIRONMENT == "test":
             return None
 
+        import os
+
+        if not (
+            os.environ.get("GOOGLE_APPLICATION_CREDENTIALS")
+            or os.environ.get("K_SERVICE")
+            or os.environ.get("GOOGLE_CLOUD_PROJECT")
+        ):
+            return None
+
         try:
             from google.cloud import storage  # type: ignore[import-untyped]
 

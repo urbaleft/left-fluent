@@ -9,7 +9,7 @@ from sqlalchemy.ext.asyncio import (
     create_async_engine,
 )
 
-from app.core.config import get_settings
+from app.core.config import build_async_engine_connect_args, get_settings
 
 _engine: AsyncEngine | None = None
 _session_factory: async_sessionmaker[AsyncSession] | None = None
@@ -26,8 +26,11 @@ def get_engine() -> AsyncEngine:
             "future": True,
         }
         if not is_sqlite:
-            engine_kwargs["pool_size"] = 10
-            engine_kwargs["max_overflow"] = 20
+            engine_kwargs["pool_size"] = 5
+            engine_kwargs["max_overflow"] = 10
+            connect_args = build_async_engine_connect_args(settings.DATABASE_URL)
+            if connect_args:
+                engine_kwargs["connect_args"] = connect_args
         _engine = create_async_engine(settings.DATABASE_URL, **engine_kwargs)
     return _engine
 

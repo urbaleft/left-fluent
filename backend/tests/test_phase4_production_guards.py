@@ -14,7 +14,11 @@ from httpx import AsyncClient
 import pytest
 
 from app.api.v1.live import is_ws_origin_allowed
-from app.core.config import Settings
+from app.core.config import (
+    Settings,
+    build_async_engine_connect_args,
+    normalize_database_url,
+)
 from app.core.rate_limit import LiveSessionBudgetGuard, rate_limiter
 
 
@@ -89,3 +93,42 @@ def test_strict_allowed_origins_and_ws_origin_guard_in_production() -> None:
     assert is_ws_origin_allowed("https://fluent.left.corp", prod_settings)
     assert not is_ws_origin_allowed("https://evil.example.com", prod_settings)
     assert not is_ws_origin_allowed(None, prod_settings)
+
+
+def test_neon_database_url_auto_normalization_and_same_host_ws() -> None:
+    raw_neon_psql = (
+        "psql 'postgresql://db_user:dummy_pass@ep-example-pooler.us-east-1.aws.neon.tech"
+        "/neondb?sslmode=require&channel_binding=require'"
+    )
+    normalized = normalize_database_url(raw_neon_psql)
+    assert normalized == (
+        "postgresql+asyncpg://db_user:dummy_pass@ep-example-pooler.us-east-1.aws.neon.tech"
+        "/neondb?ssl=require&prepared_statement_cache_size=0"
+    )
+    assert build_async_engine_connect_args(normalized) == {"statement_cache_size": 0}
+    assert normalize_database_url("sqlite+aiosqlite:///./dev.db") == "sqlite+aiosqlite:///./dev.db"
+
+    unified_prod = Settings(
+        ENVIRONMENT="production",
+        ALLOWED_ORIGINS="",
+        DATABASE_URL=raw_neon_psql,
+        JWT_SECRET="prod-secret-with-at-least-32-chars-entropy",
+        GEMINI_API_KEY="prod-key-placeholder-check",
+        GEMINI_LIVE_MODEL="env-live",
+        GEMINI_FAST_MODEL="env-fast",
+        GEMINI_PRO_MODEL="env-pro",
+        GEMINI_TTS_MODEL="env-tts",
+        GCS_TTS_BUCKET="left-fluent-tts-cache",
+    )
+    assert unified_prod.DATABASE_URL == normalized
+    assert is_ws_origin_allowed(
+        "https://left-fluent.onrender.com",
+        unified_prod,
+        request_host="left-fluent.onrender.com",
+    )
+    assert not is_ws_origin_allowed(
+        "https://attacker.example.com",
+        unified_prod,
+        request_host="left-fluent.onrender.com",
+    )
+

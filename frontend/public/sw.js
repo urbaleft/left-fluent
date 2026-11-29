@@ -4,7 +4,7 @@
  * Caches only static shell assets, icons, AudioWorklet processor, and immutable JS/CSS bundles.
  */
 
-const CACHE_NAME = "left-fluent-static-v1";
+const CACHE_NAME = "left-fluent-static-v2";
 const PRECACHE_ASSETS = [
   "/manifest.json",
   "/icons/icon-192.png",

@@ -15,24 +15,28 @@
           "lexeme": "baggage claim",
           "meaning_es": "recogida de equipaje",
           "example_en": "My suitcase didn't show up at baggage claim.",
+          "example_es": "Mi maleta no apareció en la recogida de equipaje.",
           "tts_sha256": "a935882e8b5279faa7d2cb24ff054f68ff95107375bb5412b16cf4e8f4fcb8b9"
         },
         {
           "lexeme": "over-the-counter",
           "meaning_es": "sin receta médica",
           "example_en": "Do you have something over-the-counter for a sore throat?",
+          "example_es": "¿Tienen algo sin receta médica para el dolor de garganta?",
           "tts_sha256": "76d3952238ffff8eaf3d13dc28b664f66d5559fbcc7e0a510be1813e01baa11d"
         },
         {
           "lexeme": "rebook",
           "meaning_es": "reubicar en otro vuelo",
           "example_en": "Can you rebook me on the next direct flight?",
+          "example_es": "¿Puedes reubicarme en el próximo vuelo directo?",
           "tts_sha256": "bee0df34e184af7c40686534e1608e4a8cea2cf8e91d1287e98bd781589f910d"
         },
         {
           "lexeme": "show up",
           "meaning_es": "aparecer / llegar",
           "example_en": "Our driver hasn't shown up yet.",
+          "example_es": "Nuestro conductor todavía no ha aparecido.",
           "tts_sha256": "c26553820817430a08a88f3bcc106b2add512aab2259e336a50ff6d3e88ee902"
         }
       ],
@@ -56,6 +60,7 @@
           "grammar_tag": "a2_past_negative_base_verb",
           "explanation_es": "El auxiliar 'didn't' ya marca el pasado, así que el verbo queda en base ('show up').\nAdemás, 'show up' suena mucho más natural que 'appear'.",
           "tts_text": "Hi, I just flew in from Madrid and my checked bag didn't show up.",
+          "sentence_es": "Hola, acabo de llegar en un vuelo desde Madrid y mi maleta facturada no apareció.",
           "tts_sha256": "e48a599e237f01a051f9c2f639db6a7e7d0072f9fa2f77d5d4c4d56c232811c8",
           "canonical_answer": "didn't show up",
           "accepted_answers": [
@@ -82,6 +87,7 @@
           "grammar_tag": "a2_health_pharmacy_lexis",
           "explanation_es": "'Over-the-counter' (OTC) designa cualquier medicamento de venta libre en farmacias.",
           "tts_text": "You can grab this allergy relief over-the-counter — no prescription needed.",
+          "sentence_es": "Puedes comprar este medicamento para la alergia sin receta: no hace falta prescripción médica.",
           "tts_sha256": "6f9d7f3422f4ca0320e2c1be76a8b69107880d62d55d5fd6b023ea9361fa9563",
           "canonical_answer": "over-the-counter",
           "accepted_answers": [
@@ -104,6 +110,7 @@
           "grammar_tag": "a2_flight_preposition_on",
           "explanation_es": "En inglés viajamos 'ON a flight / ON a train / ON a bus' (no 'in').\n'Rebook me on...' es la frase exacta que usan los agentes.",
           "tts_text": "Could you rebook me on the 6 p.m. flight to Boston?",
+          "sentence_es": "¿Podrías reubicarme en el vuelo de las 6 p.m. a Boston?",
           "tts_sha256": "28f8697323e45df4857c5d122cee324d9d041538d99e60542390d3e2a4932ef2",
           "canonical_answer": "rebook / on",
           "accepted_answers": [
@@ -130,6 +137,7 @@
           "grammar_tag": "a2_result_connector_so",
           "explanation_es": "'So' introduce de forma limpia y conversacional la consecuencia directa de un imprevisto.",
           "tts_text": "Our first flight landed an hour late, so we missed our connection in Atlanta.",
+          "sentence_es": "Nuestro primer vuelo aterrizó una hora tarde, así que perdimos nuestra conexión en Atlanta.",
           "tts_sha256": "47a088b89aac2b4a2ce9f942d374be12dbb32011f43a7bd6c8b8675318cc4597",
           "canonical_answer": "so",
           "accepted_answers": [
@@ -156,6 +164,7 @@
           "grammar_tag": "a2_health_indefinite_article",
           "explanation_es": "En inglés 'headache', 'sore throat', 'cold' y 'fever' llevan artículo 'a'.\nY si dices 'since this morning', usa 'I've had'.",
           "tts_text": "I've had a headache and a sore throat since this morning.",
+          "sentence_es": "Tengo dolor de cabeza y dolor de garganta desde esta mañana.",
           "tts_sha256": "f03fbf704617a97db0564ae58a47f61d18f15e1451cd3943339d85b4ee16332f",
           "canonical_answer": "I've had a headache and a sore throat since this morning.",
           "accepted_answers": [
@@ -178,6 +187,7 @@
           "grammar_tag": "a2_time_clause_as_soon_as",
           "explanation_es": "'As soon as' ('en cuanto / tan pronto como') lleva presente simple ('arrives') aunque hable del futuro.",
           "tts_text": "We'll deliver your suitcase straight to your hotel as soon as it arrives.",
+          "sentence_es": "Entregaremos tu maleta directamente en tu hotel tan pronto como llegue.",
           "tts_sha256": "77f39ec7534dc453d17ca384d3aa7f345bbc700a34b0e7e43a274efb602127f0",
           "canonical_answer": "as",
           "accepted_answers": [
@@ -199,6 +209,7 @@
           "grammar_tag": "a2_airport_lexis",
           "explanation_es": "'Baggage claim' es la señalización estándar en aeropuertos internacionales.",
           "tts_text": "Meet me downstairs near baggage claim carousel four.",
+          "sentence_es": "Nos vemos abajo, cerca de la cinta cuatro de recogida de equipaje.",
           "tts_sha256": "88f6174fe9b079582417f6f22a75c4a718df4ebd044ada09c1bd1838b17007c7",
           "canonical_answer": "baggage claim",
           "accepted_answers": [
@@ -227,24 +238,28 @@
           "lexeme": "since 2023",
           "meaning_es": "desde 2023 (punto de inicio)",
           "example_en": "I've led the operations team since 2023.",
+          "example_es": "Lidero el equipo de operaciones desde 2023.",
           "tts_sha256": "4864e78fd3e1727b2c64f5bb168a0f05f59ac842077401c1e6c97d3e515090ae"
         },
         {
           "lexeme": "for three years",
           "meaning_es": "durante / desde hace tres años",
           "example_en": "We've used this platform for three years.",
+          "example_es": "Llevamos tres años usando esta plataforma.",
           "tts_sha256": "c5adc4a6303a663f06b7a486f2201e0dcce2a59c4a4a8a0777671c3180edf9a9"
         },
         {
           "lexeme": "so far",
           "meaning_es": "hasta ahora",
           "example_en": "We've onboarded twelve clients so far this quarter.",
+          "example_es": "Hasta ahora hemos incorporado a doce clientes este trimestre.",
           "tts_sha256": "1ddf5ecd39f512e097ca0a6ca9ed89efaf764f819ce4998f7c6e0f0e13c015cb"
         },
         {
           "lexeme": "last quarter",
           "meaning_es": "el trimestre pasado (cerrado)",
           "example_en": "We launched the mobile app last quarter.",
+          "example_es": "Lanzamos la aplicación móvil el trimestre pasado.",
           "tts_sha256": "51191acaa55572a2a737571cfd42b6daa375b91c16c6f04e1b79b9d692a280f6"
         }
       ],
@@ -268,6 +283,7 @@
           "grammar_tag": "a2_present_perfect_duration",
           "explanation_es": "En español decimos 'Trabajo aquí desde hace 4 años' en presente, pero en inglés eso exige Present Perfect ('I've worked').",
           "tts_text": "I have worked at LEFT Corp for four years now.",
+          "sentence_es": "Llevo ya cuatro años trabajando en LEFT Corp.",
           "tts_sha256": "7a1136ed9f7d7b25f58d6f0520270bf31c2420c40ffa37af0ab8b91444885720",
           "canonical_answer": "have worked",
           "accepted_answers": [
@@ -294,6 +310,7 @@
           "grammar_tag": "a2_past_simple_closed_time",
           "explanation_es": "Con marcadores de tiempo cerrado como 'last Wednesday' o 'in 2024', el Present Perfect está prohibido; usa Past Simple ('signed').",
           "tts_text": "We signed the partnership agreement last Wednesday.",
+          "sentence_es": "Firmamos el acuerdo de colaboración el miércoles pasado.",
           "tts_sha256": "ac324b69dbf07abd68e80f41f1ff5ea45432b72042ee0740679ae55496bf7e96",
           "canonical_answer": "signed",
           "accepted_answers": [
@@ -320,6 +337,7 @@
           "grammar_tag": "a2_for_vs_since",
           "explanation_es": "Usa 'since' ante el punto exacto de inicio ('January', 'Monday', '2022') y 'for' ante la cantidad de tiempo.",
           "tts_text": "Our team hasn't had a single production outage since January.",
+          "sentence_es": "Nuestro equipo no ha tenido ni una sola caída en producción desde enero.",
           "tts_sha256": "8a18b6a7c8578768ebb382031d53f2f8271dfc1558f50f9ec1943b353a2ad032",
           "canonical_answer": "since",
           "accepted_answers": [
@@ -341,6 +359,7 @@
           "grammar_tag": "a2_present_perfect_be_for",
           "explanation_es": "Cambia 'I am' por 'I've been' y cambia 'since' por 'for' porque 'five years' es una duración, no una fecha de inicio.",
           "tts_text": "I've been a project manager for five years.",
+          "sentence_es": "Soy gerente de proyectos desde hace cinco años.",
           "tts_sha256": "aa5054e594b1be3c5d14047076a66cd1f8e067349adf744654647e5f9da4480d",
           "canonical_answer": "I've been a project manager for five years.",
           "accepted_answers": [
@@ -363,6 +382,7 @@
           "grammar_tag": "a2_since_clause_pattern",
           "explanation_es": "Cuando 'since' une dos verbos, el resultado actual va en Present Perfect y el hito inicial en Past Simple ('redesigned').",
           "tts_text": "Sales have grown by 30% since we redesigned the checkout page in May.",
+          "sentence_es": "Las ventas han crecido un 30 % desde que rediseñamos la página de pago en mayo.",
           "tts_sha256": "017b7266859b0c5f50a7dd4130a79bb5ad86fb1e19323e252d1c896b8618266e",
           "canonical_answer": "since",
           "accepted_answers": [
@@ -389,6 +409,7 @@
           "grammar_tag": "a2_present_perfect_so_far",
           "explanation_es": "'So far' ('hasta ahora / por el momento') es señal directa de tiempo abierto y combina perfecto con Present Perfect.",
           "tts_text": "Everything has gone smoothly so far this week.",
+          "sentence_es": "Todo ha ido sin contratiempos hasta ahora esta semana.",
           "tts_sha256": "80e23006f355b3b602b42603203b5b8ee18a41c2b11f610f8ec09478234e3543",
           "canonical_answer": "so",
           "accepted_answers": [
@@ -410,6 +431,7 @@
           "grammar_tag": "a2_already_vs_yet",
           "explanation_es": "'Yet' cierra preguntas ('¿ya...?') y oraciones negativas ('aún no').",
           "tts_text": "Have you received the signed invoice yet?",
+          "sentence_es": "¿Ya has recibido la factura firmada?",
           "tts_sha256": "c6dc8756bbaf2a0281c534776dd512f9bed97bd56217601e3b2c220f7941cdae",
           "canonical_answer": "yet",
           "accepted_answers": [
@@ -437,24 +459,28 @@
           "lexeme": "full refund",
           "meaning_es": "reembolso completo",
           "example_en": "I'd like to request a full refund for this order.",
+          "example_es": "Me gustaría solicitar un reembolso completo por este pedido.",
           "tts_sha256": "0bb41b4e808f9cd79c035a8e066214a934db383aa67e3c48ce83021bba346785"
         },
         {
           "lexeme": "charged twice",
           "meaning_es": "cobrado dos veces",
           "example_en": "It looks like my card was charged twice.",
+          "example_es": "Parece que me cobraron dos veces en la tarjeta.",
           "tts_sha256": "25f5b88ec582d608e5100138322b2426638c1122a3ca00a14936806a26dfc7f1"
         },
         {
           "lexeme": "receipt",
           "meaning_es": "recibo / comprobante de compra",
           "example_en": "Do you still have the digital receipt?",
+          "example_es": "¿Todavía tienes el recibo digital?",
           "tts_sha256": "5dfc7d591feee26c7c275f0854d32a83272d541ec729bf3ee5aeb3ea480dd70c"
         },
         {
           "lexeme": "track the package",
           "meaning_es": "rastrear el paquete",
           "example_en": "You can track the package with this link.",
+          "example_es": "Puedes rastrear el paquete con este enlace.",
           "tts_sha256": "72b32fb2034c83fed46fdf5a1aeb73cb3a9e2432fda94d6ec75d50ad50bdeac1"
         }
       ],
@@ -478,6 +504,7 @@
           "grammar_tag": "a2_passive_billing_issues",
           "explanation_es": "'I was charged twice' expresa con total naturalidad 'me cobraron dos veces'.\nUsa 'twice' en lugar de 'two times'.",
           "tts_text": "Hi, I checked my statement and I was charged twice for the monthly plan.",
+          "sentence_es": "Hola, revisé mi estado de cuenta y me cobraron dos veces el plan mensual.",
           "tts_sha256": "beb895b75b64ec59b3ff60b966351cda52fdacb94491e570d7cacf6a1557b96a",
           "canonical_answer": "I was charged twice",
           "accepted_answers": [
@@ -504,6 +531,7 @@
           "grammar_tag": "a2_receipt_vs_recipe_ticket",
           "explanation_es": "'Receipt' = comprobante de pago (la 'p' no suena).\n'Recipe' = receta de cocina; 'prescription' = receta médica; 'ticket' = entrada o boleto.",
           "tts_text": "Could you email me the receipt so I can expense this dinner?",
+          "sentence_es": "¿Podrías enviarme el recibo por correo para poder pasar esta cena como gasto?",
           "tts_sha256": "b24c1f73c399be8a055c5b3b4ad0d1dc64afadffea21a7533983cc3ae64fae33",
           "canonical_answer": "receipt",
           "accepted_answers": [
@@ -530,6 +558,7 @@
           "grammar_tag": "a2_consumer_refund_lexis",
           "explanation_es": "'Refund' funciona tanto como sustantivo ('un reembolso') como verbo ('reembolsar').",
           "tts_text": "Your refund should appear on your card within three to five business days.",
+          "sentence_es": "Tu reembolso debería reflejarse en tu tarjeta en un plazo de tres a cinco días hábiles.",
           "tts_sha256": "8bd67caa0ac7a871ac53ff042ade6b2562867e7adf7635b7c2c97fb6c44b9262",
           "canonical_answer": "refund",
           "accepted_answers": [
@@ -551,6 +580,7 @@
           "grammar_tag": "a2_condition_as_long_as",
           "explanation_es": "'As long as' ('siempre y cuando') es ideal para expresar requisitos o políticas de servicio.",
           "tts_text": "You can return any item within 30 days as long as it's unworn and still has the original tags.",
+          "sentence_es": "Puedes devolver cualquier artículo dentro de los 30 días siempre y cuando esté sin usar y conserve las etiquetas originales.",
           "tts_sha256": "6caa1b531376e332dc43fb3c351d79caab0c27fe637859c6f9f94a1b3fec947a",
           "canonical_answer": "as long as",
           "accepted_answers": [
@@ -577,6 +607,7 @@
           "grammar_tag": "a2_polite_complaint_framing",
           "explanation_es": "Describe el fallo con 'aren't working / don't work' y pide solución con 'Could I get a full refund?'.",
           "tts_text": "The headphones aren't working — could I get a full refund?",
+          "sentence_es": "Los auriculares no funcionan; ¿podrían darme un reembolso completo?",
           "tts_sha256": "2dd870071688c9085a77bc76631a995d828dfc4e32a4cc7bec0f64bc0279ca20",
           "canonical_answer": "The headphones aren't working — could I get a full refund?",
           "accepted_answers": [
@@ -599,6 +630,7 @@
           "grammar_tag": "a2_shipping_status_chunks",
           "explanation_es": "'Out for delivery' es el estado estándar de mensajería cuando el repartidor ya va en camino.",
           "tts_text": "Your order is out for delivery and will arrive before 6 p.m.",
+          "sentence_es": "Tu pedido está en reparto y llegará antes de las 6 p.m.",
           "tts_sha256": "a9e45bb9f7558bf22ca489d4cedacbf7c57831f9269ffa99aeb0c2f6d665dc43",
           "canonical_answer": "out for",
           "accepted_answers": [
@@ -620,6 +652,7 @@
           "grammar_tag": "a2_business_days_collocation",
           "explanation_es": "'Business days' (EE. UU.) o 'working days' (Reino Unido) traduce exactamente 'días hábiles'.",
           "tts_text": "Standard shipping takes three to five business days.",
+          "sentence_es": "El envío estándar tarda de tres a cinco días hábiles.",
           "tts_sha256": "9b9f5b71e8321f5d7ed869e453b94432b2e2b2b30059d9a8fbc9333bb495536c",
           "canonical_answer": "business days",
           "accepted_answers": [
@@ -648,24 +681,28 @@
           "lexeme": "way more reliable",
           "meaning_es": "mucho más confiable",
           "example_en": "Fiber internet is way more reliable than hotel Wi-Fi.",
+          "example_es": "El internet por fibra es mucho más confiable que el Wi-Fi del hotel.",
           "tts_sha256": "859b9d1b1a98a77d4376ed8c8ccc8bf79503052a14523e16f014fe766c6cd8cd"
         },
         {
           "lexeme": "as fast as",
           "meaning_es": "tan rápido como",
           "example_en": "The web version isn't quite as fast as the desktop app.",
+          "example_es": "La versión web no es tan rápida como la aplicación de escritorio.",
           "tts_sha256": "13647dd3899b5977c3409214e0db0fae52a787622a65d41b4f6e101c8740c631"
         },
         {
           "lexeme": "worth the extra cost",
           "meaning_es": "vale el costo extra",
           "example_en": "Direct flights are definitely worth the extra cost.",
+          "example_es": "Los vuelos directos definitivamente valen el costo extra.",
           "tts_sha256": "aa02d7ac5e7f9c4d01de60cc0025f0465c30d7fd566e4ca3fe410682b04348ef"
         },
         {
           "lexeme": "cheaper in the long run",
           "meaning_es": "más barato a largo plazo",
           "example_en": "Annual billing is cheaper in the long run.",
+          "example_es": "La facturación anual sale más barata a largo plazo.",
           "tts_sha256": "cbee6c0ada3ab78e45acf249635019f9a61e5852bc2d3fa6ecea055e3e840a46"
         }
       ],
@@ -689,6 +726,7 @@
           "grammar_tag": "a2_comparative_modifiers",
           "explanation_es": "'Fast' es corto -> 'faster', y para intensificar un comparativo se usa 'much / far / way', jamás 'very'.",
           "tts_text": "Honestly, the new cloud setup is much faster than our old server.",
+          "sentence_es": "Sinceramente, la nueva configuración en la nube es mucho más rápida que nuestro antiguo servidor.",
           "tts_sha256": "6e1beb4ef3f2264c42620d78af285ed5e8ce9dd5e9a2de47f19545839b244059",
           "canonical_answer": "much faster",
           "accepted_answers": [
@@ -715,6 +753,7 @@
           "grammar_tag": "a2_be_worth_it",
           "explanation_es": "'Valer la pena' en inglés se construye con 'be worth it' o 'be worth + sustantivo/-ing' ('It's worth the trip').",
           "tts_text": "The noise-canceling headphones are pricey, but they're totally worth it.",
+          "sentence_es": "Los auriculares con cancelación de ruido son caros, pero valen totalmente la pena.",
           "tts_sha256": "2856fa7d972fa695730041651fea1a021b569c9d39d685596c2b0042799a3340",
           "canonical_answer": "worth it",
           "accepted_answers": [
@@ -741,6 +780,7 @@
           "grammar_tag": "a2_equality_comparison_as_as",
           "explanation_es": "En español decimos 'tan rápido COMO', pero en inglés ambos extremos llevan 'as': 'as quick as' (nunca 'as quick like').",
           "tts_text": "Taking a cab at rush hour isn't as quick as taking the subway.",
+          "sentence_es": "Tomar un taxi en hora punta no es tan rápido como tomar el metro.",
           "tts_sha256": "c172e525a5cee4146d4f65eb34c6d10e5ba12824d08aba97baf5924316436353",
           "canonical_answer": "as",
           "accepted_answers": [
@@ -763,6 +803,7 @@
           "grammar_tag": "a2_irregular_and_y_comparatives",
           "explanation_es": "Adjetivos en '-y' cambian a '-ier' ('easier'), y 'good' tiene comparativo irregular obligatorio: 'better'.",
           "tts_text": "Option B is easier and better than Option A.",
+          "sentence_es": "La opción B es más fácil y mejor que la opción A.",
           "tts_sha256": "7ec6bd56200b60b8d10e2170bd50f4889ccbc3b75a79d6b4e18c7b28c528f268",
           "canonical_answer": "Option B is easier and better than Option A.",
           "accepted_answers": [
@@ -784,6 +825,7 @@
           "grammar_tag": "a2_upfront_vs_long_run",
           "explanation_es": "'Upfront' (pago inicial) y 'in the long run' (a largo plazo) forman una pareja clave en decisiones de negocio.",
           "tts_text": "The annual license costs more upfront, but it's 25% cheaper in the long run.",
+          "sentence_es": "La licencia anual cuesta más al principio, pero es un 25 % más barata a largo plazo.",
           "tts_sha256": "923a7f6331e509b68c42e9477b10b1d1826f510653743709109452f227d1d0cd",
           "canonical_answer": "but",
           "accepted_answers": [
@@ -810,6 +852,7 @@
           "grammar_tag": "a2_spoken_intensifier_way",
           "explanation_es": "En inglés hablado profesional e informal, 'way more + adjetivo' es muy frecuente para enfatizar diferencia.",
           "tts_text": "Direct cable is way more reliable for video calls.",
+          "sentence_es": "El cable directo es mucho más confiable para las videollamadas.",
           "tts_sha256": "a1ad731f0d8eb1350206b14ba01ae7921f47e712ef6136f7c63fa59c4778707f",
           "canonical_answer": "way",
           "accepted_answers": [
@@ -833,6 +876,7 @@
           "grammar_tag": "a2_time_idiom_long_run",
           "explanation_es": "'In the long run' es idiomático, natural y muy usado al justificar decisiones estratégicas.",
           "tts_text": "Automated testing saves hundreds of hours in the long run.",
+          "sentence_es": "Las pruebas automatizadas ahorran cientos de horas a largo plazo.",
           "tts_sha256": "ab82a6a5e8f4cf44b77a99b7cb5023d7df23ce224a1465be3ce1fdca9db9407f",
           "canonical_answer": "in the long run",
           "accepted_answers": [
@@ -862,24 +906,28 @@
           "lexeme": "I'm meeting",
           "meaning_es": "me reúno (ya agendado)",
           "example_en": "I'm meeting the client for lunch tomorrow at one.",
+          "example_es": "Me reúno con el cliente para almorzar mañana a la una.",
           "tts_sha256": "cadc630eebddbdc75b2b570a01183b43300681493f27cb27475f6ac93523285b"
         },
         {
           "lexeme": "we're going to",
           "meaning_es": "vamos a (plan decidido)",
           "example_en": "We're going to migrate the database this weekend.",
+          "example_es": "Vamos a migrar la base de datos este fin de semana.",
           "tts_sha256": "5264937cf7fc76b0dfbf3af15925892428d72a35ccb4b6c1763ef626cd284a8d"
         },
         {
           "lexeme": "I'll send it right now",
           "meaning_es": "te lo mando ahora mismo (decisión espontánea)",
           "example_en": "Oh, good catch — I'll fix that typo right now.",
+          "example_es": "¡Ah, bien visto! Corrijo ese error tipográfico ahora mismo.",
           "tts_sha256": "228f36b6adbbd5f2c820625e7adf2d275c30daafc9c662426442fbcf60fefb00"
         },
         {
           "lexeme": "let you know",
           "meaning_es": "avisarte",
           "example_en": "I'll let you know if anything changes.",
+          "example_es": "Te avisaré si cambia algo.",
           "tts_sha256": "5eb23a0e085464e7aaaf2021d7487bf3b9ffc618e804859831b1267bdf03927f"
         }
       ],
@@ -903,6 +951,7 @@
           "grammar_tag": "a2_spontaneous_will",
           "explanation_es": "En español usamos presente ('Te lo mando ya'), pero para ofrecimientos instantáneos el inglés exige 'I'll' ('I'll send / Slack it').",
           "tts_text": "No worries, I'll Slack it to you right now.",
+          "sentence_es": "No te preocupes, te lo mando por Slack ahora mismo.",
           "tts_sha256": "941f6811af63937c52b97f5b738a77492a0584fea193e9fa02dc4d40e09713f1",
           "canonical_answer": "I'll Slack",
           "accepted_answers": [
@@ -929,6 +978,7 @@
           "grammar_tag": "a2_present_continuous_future",
           "explanation_es": "Para vuelos, cenas o reuniones ya confirmadas en agenda, el Present Continuous ('I'm flying') es la opción más natural.",
           "tts_text": "I can't join dinner tonight — I'm flying to Bogota at 8 p.m.",
+          "sentence_es": "No puedo sumarme a la cena esta noche: vuelo a Bogotá a las 8 p.m.",
           "tts_sha256": "147682df7099d16848141d6355956529dcd8332668f1c6c90f36a565df2289f0",
           "canonical_answer": "I'm flying",
           "accepted_answers": [
@@ -955,6 +1005,7 @@
           "grammar_tag": "a2_let_someone_know",
           "explanation_es": "En inglés no existe un verbo común equivalente directo a 'avisar' en oficina: se dice siempre 'let someone know' (sin 'to').",
           "tts_text": "I'll let you know as soon as the client replies.",
+          "sentence_es": "Te avisaré tan pronto como responda el cliente.",
           "tts_sha256": "dc50c8ed367d156fa3b26607daa078df7174033790841740184cbb50ac8f3133",
           "canonical_answer": "let",
           "accepted_answers": [
@@ -976,6 +1027,7 @@
           "grammar_tag": "a2_no_will_in_time_clauses",
           "explanation_es": "Después de 'when', 'as soon as', 'before' o 'until' con sentido futuro, jamás uses 'will': usa Present Simple ('finishes').",
           "tts_text": "When the meeting finishes, I'll call you.",
+          "sentence_es": "Cuando termine la reunión, te llamaré.",
           "tts_sha256": "195298a6cd03b05009dfdbaac8bff50861f6cd914ce8ef4a28b458c0b15dc35e",
           "canonical_answer": "When the meeting finishes, I'll call you.",
           "accepted_answers": [
@@ -998,6 +1050,7 @@
           "grammar_tag": "a2_precaution_in_case",
           "explanation_es": "'In case' ('por si acaso') explica por qué tomas una precaución preventiva hoy.",
           "tts_text": "Bring your charger to the conference room in case the session runs longer than expected.",
+          "sentence_es": "Trae tu cargador a la sala de conferencias por si acaso la sesión se alarga más de lo previsto.",
           "tts_sha256": "bf11a1b643326f8c2cb8d05d649e9ebe331d9a8ef575415fd82b3345db74a2f3",
           "canonical_answer": "in case",
           "accepted_answers": [
@@ -1024,6 +1077,7 @@
           "grammar_tag": "a2_gonna_listening_awareness",
           "explanation_es": "En habla fluida 'going to' suena 'gonna'; debes reconocerlo al instante al oído (en correos formales escribe 'going to').",
           "tts_text": "We're gonna review the budget numbers after lunch.",
+          "sentence_es": "Vamos a revisar las cifras del presupuesto después del almuerzo.",
           "tts_sha256": "c34752eb7fed77243f22bd28e78cb3588da35c9c6ab6f356113b5112267eb3b3",
           "canonical_answer": "gonna",
           "accepted_answers": [
@@ -1046,6 +1100,7 @@
           "grammar_tag": "a2_keep_you_posted",
           "explanation_es": "'Keep someone posted' es la fórmula profesional ideal para cerrar actualizaciones de avance.",
           "tts_text": "Everything is on track — I'll keep you posted.",
+          "sentence_es": "Todo marcha según lo previsto; te mantendré al tanto.",
           "tts_sha256": "bd8ade67ad9d5be01af3001c737142867b91917116cc78585a19dab355fe4417",
           "canonical_answer": "keep",
           "accepted_answers": [
@@ -1073,24 +1128,28 @@
           "lexeme": "Would you mind",
           "meaning_es": "¿te importaría... (+ -ing)?",
           "example_en": "Would you mind sharing your screen for a second?",
+          "example_es": "¿Te importaría compartir tu pantalla un segundo?",
           "tts_sha256": "d3095da38ec74a929f18b2987378691633008304c8c732df327d800ef4a2734e"
         },
         {
           "lexeme": "when you get a chance",
           "meaning_es": "cuando tengas un momento",
           "example_en": "Could you take a look at this doc when you get a chance?",
+          "example_es": "¿Podrías echarle un vistazo a este documento cuando tengas un momento?",
           "tts_sha256": "ff43f334d0d767bb56c1808cb4f8e054e0e8529744fa483adc8cbe8ab78f9ed6"
         },
         {
           "lexeme": "double-check",
           "meaning_es": "verificar dos veces / confirmar",
           "example_en": "Let me double-check the figures before we send them.",
+          "example_es": "Déjame revisar bien las cifras antes de que las enviemos.",
           "tts_sha256": "e35ea720045c0cc31a9e838e48ece5638b86d31a547e9e34c95c597bcde7838e"
         },
         {
           "lexeme": "loop in",
           "meaning_es": "incluir en copia / conversación",
           "example_en": "Should we loop in Sarah from finance on this thread?",
+          "example_es": "¿Deberíamos incluir a Sarah de finanzas en este hilo?",
           "tts_sha256": "e0bc6d0bb4884ebf6079af29f5e056427961f565b9657ac6924ae4e272201cf0"
         }
       ],
@@ -1114,6 +1173,7 @@
           "grammar_tag": "a2_would_you_mind_gerund",
           "explanation_es": "'Would you mind' va seguido directamente de verbo en '-ing' ('sharing'), jamás de 'to share'.",
           "tts_text": "Hey Marco, would you mind sharing your screen so we can see the chart?",
+          "sentence_es": "Oye, Marco, ¿te importaría compartir tu pantalla para que podamos ver el gráfico?",
           "tts_sha256": "ded08a30de95a9864fc6c3035d4b7d5b9f64a76cfbd5b5bb68cb9bbe32692b20",
           "canonical_answer": "would you mind",
           "accepted_answers": [
@@ -1140,6 +1200,7 @@
           "grammar_tag": "a2_replying_to_would_you_mind",
           "explanation_es": "'Yes' literal significaría 'Sí, me molesta'. Responde 'Not at all!' ('Para nada') o 'Of course, right away!'.",
           "tts_text": "Not at all — sending it right now!",
+          "sentence_es": "¡Para nada! Te lo envío ahora mismo.",
           "tts_sha256": "836fd57863b368484a6a42c9b5e7dbd5b25912c4f9c198d61ea47f15b5683c41",
           "canonical_answer": "Not at all — sending it right now!",
           "accepted_answers": [
@@ -1166,6 +1227,7 @@
           "grammar_tag": "a2_softener_when_you_get_a_chance",
           "explanation_es": "Añadir 'when you get a chance' quita toda presión innecesaria y mejora el tono colaborativo.",
           "tts_text": "Could you review slide six when you get a chance?",
+          "sentence_es": "¿Podrías revisar la diapositiva seis cuando tengas un momento?",
           "tts_sha256": "3a02d1687c9c1d4f135fa74153d74c4032800fa1f5f0f6fee3cf9983dbc5dc28",
           "canonical_answer": "chance",
           "accepted_answers": [
@@ -1189,6 +1251,7 @@
           "grammar_tag": "a2_imperative_to_polite_modal",
           "explanation_es": "Sustituye imperativos secos ('Send me', 'Put') por 'Could you...' y el phrasal natural 'loop in' (o 'cc').",
           "tts_text": "Could you send over the numbers today and loop Carlos in, please?",
+          "sentence_es": "¿Podrías enviarme los números hoy e incluir a Carlos en copia, por favor?",
           "tts_sha256": "2a938ccace682e066e522d02e1720c27491107a6e6de6056863dd16e302a1b31",
           "canonical_answer": "Could you send over the numbers today and loop Carlos in, please?",
           "accepted_answers": [
@@ -1212,6 +1275,7 @@
           "grammar_tag": "a2_polite_interruption_opener",
           "explanation_es": "'Sorry to bother you, but...' es la fórmula clásica y amable para pedir dos minutos sin invadir.",
           "tts_text": "Sorry to bother you, but do you have two minutes to double-check this invoice?",
+          "sentence_es": "Disculpa la molestia, pero ¿tienes dos minutos para revisar bien esta factura?",
           "tts_sha256": "57ce9f7876120a9fcb140916be6331e59e08b0c4ba53a682a2e31e502054b0b9",
           "canonical_answer": "but",
           "accepted_answers": [
@@ -1238,6 +1302,7 @@
           "grammar_tag": "a2_workplace_verb_double_check",
           "explanation_es": "'Double-check' suena mucho más natural y preciso que decir 'verify again'.",
           "tts_text": "Let me double-check the room number before everyone walks upstairs.",
+          "sentence_es": "Déjame confirmar bien el número de sala antes de que todos suban.",
           "tts_sha256": "2c2e84a1f7543a3aa73c3cba6afbfc8a3b2fb885a7a96f57875f1e592952d410",
           "canonical_answer": "double-check",
           "accepted_answers": [
@@ -1260,6 +1325,7 @@
           "grammar_tag": "a2_email_phrasal_loop_in",
           "explanation_es": "'Loop in' (de 'keep in the loop') es estándar diario en correos y chats corporativos.",
           "tts_text": "Let's loop in legal before we reply to the client.",
+          "sentence_es": "Incluyamos al equipo legal en copia antes de responderle al cliente.",
           "tts_sha256": "38b8ee18f80382d649c62047ac079770e91a7d81ac891d45327c4fdf88a98e38",
           "canonical_answer": "loop in",
           "accepted_answers": [

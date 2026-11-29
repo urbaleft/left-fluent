@@ -111,6 +111,7 @@ export interface GlossaryEntry {
   lexeme: string;
   meaning_es: string;
   example_en: string;
+  example_es?: string;
   tts_sha256: string;
 }
 
@@ -119,6 +120,7 @@ export interface CurriculumExercise {
   exercise_type: ExerciseType;
   prompt_es: string;
   prompt_en: string;
+  sentence_es?: string;
   target_lexeme: string;
   grammar_tag: string;
   explanation_es: string;

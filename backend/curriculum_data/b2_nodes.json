@@ -15,24 +15,28 @@
           "lexeme": "roll back",
           "meaning_es": "revertir a la versión estable previa",
           "example_en": "Let's roll back the deployment to restore service immediately.",
+          "example_es": "Revirtamos el despliegue para restablecer el servicio de inmediato.",
           "tts_sha256": "838f207d794c8c1b22b9644e9c2fe22d2b31599f356c5963cb1d287caaea39cd"
         },
         {
           "lexeme": "root cause",
           "meaning_es": "causa raíz del problema",
           "example_en": "We'll run a post-mortem once we isolate the root cause.",
+          "example_es": "Haremos un análisis posmortem en cuanto aislemos la causa raíz.",
           "tts_sha256": "d5416311d87e52d0e0eb3af7dd017558eb175ff639449a66d40c29202d9ee9a0"
         },
         {
           "lexeme": "iron out",
           "meaning_es": "pulir / resolver fricciones pendientes",
           "example_en": "We still need to iron out two edge cases in billing.",
+          "example_es": "Todavía tenemos que pulir dos casos borde en facturación.",
           "tts_sha256": "23688ff3d00c7bf0e04d930f7f7b8ec9e9127bf9e3f7c39e7b149d7a18e69145"
         },
         {
           "lexeme": "workaround",
           "meaning_es": "solución temporal operativa",
           "example_en": "Support shared a quick workaround with affected users.",
+          "example_es": "Soporte compartió una solución temporal rápida con los usuarios afectados.",
           "tts_sha256": "b84daf1b733a53efa78cd8e6c289f981d39ea6eec65fdc5ab8381f67a2089f71"
         }
       ],
@@ -56,6 +60,7 @@
           "grammar_tag": "b2_separable_phrasal_roll_back",
           "explanation_es": "Con pronombres ('it') los phrasal verbs separables exigen el pronombre en medio: 'roll it back' (nunca 'roll back it').",
           "tts_text": "Checkout errors spiked right after release 4.2 — let's roll it back immediately.",
+          "sentence_es": "Los errores en el proceso de pago se dispararon justo después de la versión 4.2; revirtámosla de inmediato.",
           "tts_sha256": "7084e1a478074b62ca3673b47ce6040e8397e60b2b6d98a93feccd336353cfa6",
           "canonical_answer": "roll it back",
           "accepted_answers": [
@@ -82,6 +87,7 @@
           "grammar_tag": "b2_phrasal_iron_out",
           "explanation_es": "'Iron out' ('planchar arrugas') es la metáfora favorita en negocios e ingeniería para afinar flecos pendientes.",
           "tts_text": "The integration works end-to-end, though we still need to iron out a few permission glitches.",
+          "sentence_es": "La integración funciona de punta a punta, aunque todavía debemos pulir algunos fallos menores de permisos.",
           "tts_sha256": "49d78f7d2a389f3de162dbcb8ae8278a823bacfc31b96a23605e8c5410ff11d6",
           "canonical_answer": "iron out",
           "accepted_answers": [
@@ -103,6 +109,7 @@
           "grammar_tag": "b2_incident_parallel_actions",
           "explanation_es": "'While' coordina dos frentes simultáneos: contener el impacto al cliente mientras se investiga el origen.",
           "tts_text": "Let's deploy the workaround for enterprise accounts now while the platform team traces the underlying root cause.",
+          "sentence_es": "Despleguemos ahora la solución temporal para las cuentas corporativas mientras el equipo de plataforma rastrea la causa raíz de fondo.",
           "tts_sha256": "82de8d55e5451175b00e48d12118b1d1b25a9bae4d5de69168e26f6f7dc580af",
           "canonical_answer": "while",
           "accepted_answers": [
@@ -129,6 +136,7 @@
           "grammar_tag": "b2_blameless_postmortem_tone",
           "explanation_es": "En cultura corporativa global se enfoca el proceso ('stemmed from an untested script'), jamás el ataque personal.",
           "tts_text": "The outage stemmed from an untested migration script, which we've now rolled back.",
+          "sentence_es": "La caída se originó por un script de migración sin probar, que ya hemos revertido.",
           "tts_sha256": "6467c454a99de58a261cef194e209534c0a34f7316a7a3002e425be0ba3efd5f",
           "canonical_answer": "The outage stemmed from an untested migration script, which we've now rolled back.",
           "accepted_answers": [
@@ -151,6 +159,7 @@
           "grammar_tag": "b2_phrasal_narrow_down",
           "explanation_es": "'Narrow down' significa acotar opciones o causas hasta dar con el foco exacto del problema.",
           "tts_text": "Logs helped us narrow down the memory leak to the PDF export worker.",
+          "sentence_es": "Los registros nos ayudaron a acotar la fuga de memoria al proceso de exportación de PDF.",
           "tts_sha256": "9a1dd1fd6305cfa782840267931c72954a3c68bcae2fcaf860bc018ea492b0cc",
           "canonical_answer": "narrow down",
           "accepted_answers": [
@@ -177,6 +186,7 @@
           "grammar_tag": "b2_recall_workaround",
           "explanation_es": "'Workaround' comunica pragmatismo inmediato sin prometer que sea la arquitectura definitiva.",
           "tts_text": "Until the vendor patches the bug, exporting via CSV is a reliable workaround.",
+          "sentence_es": "Hasta que el proveedor corrija el fallo con un parche, exportar en CSV es una solución temporal confiable.",
           "tts_sha256": "e47cfb6ceac9f5f1385aa099f1b9d95a409596b9620b2bc5647de4c6e4733691",
           "canonical_answer": "workaround",
           "accepted_answers": [
@@ -198,6 +208,7 @@
           "grammar_tag": "b2_recall_root_cause",
           "explanation_es": "'Address the root cause' es colocación imprescindible en gestión de calidad y operaciones.",
           "tts_text": "Fixing symptoms isn't enough — we need to address the root cause.",
+          "sentence_es": "Corregir los síntomas no basta; debemos abordar la causa raíz.",
           "tts_sha256": "5fe13f582ac0a10ee9798a2e1d13ab16b464363754ad5b8cafd69f8eed6ae353",
           "canonical_answer": "root cause",
           "accepted_answers": [
@@ -225,24 +236,28 @@
           "lexeme": "should've flagged",
           "meaning_es": "deberíamos haber alertado",
           "example_en": "In hindsight, we should've flagged the budget risk earlier.",
+          "example_es": "En retrospectiva, deberíamos haber alertado antes sobre el riesgo presupuestario.",
           "tts_sha256": "da020a4e08527bf4cd78fc8966ad47e669f9387c07e65514265db72df5d9bb74"
         },
         {
           "lexeme": "could've avoided",
           "meaning_es": "podríamos haber evitado",
           "example_en": "Clearer specs could've avoided two weeks of rework.",
+          "example_es": "Unas especificaciones más claras podrían haber evitado dos semanas de retrabajo.",
           "tts_sha256": "485d402fec3b53cdb84bbc68409cee6d00e8012a167fb52dec31f0017d867c5e"
         },
         {
           "lexeme": "must've missed",
           "meaning_es": "seguro se me pasó / debe haberse perdido",
           "example_en": "I must've missed your message in the thread.",
+          "example_es": "Seguro se me pasó tu mensaje en el hilo.",
           "tts_sha256": "94699928f02a7d64550388817e89164e38b5116ff301b17f918056f7f23e6e1e"
         },
         {
           "lexeme": "in hindsight",
           "meaning_es": "en retrospectiva / visto ahora",
           "example_en": "In hindsight, launching in two markets at once was ambitious.",
+          "example_es": "En retrospectiva, lanzar en dos mercados a la vez fue ambicioso.",
           "tts_sha256": "85f99af035514bf0f8edad13139325ac5026e953f7f20f8797d6e6f10e06ca50"
         }
       ],
@@ -266,6 +281,7 @@
           "grammar_tag": "b2_past_modal_should_have",
           "explanation_es": "'Should've + participio' expresa lecciones aprendidas sobre el pasado; evita 'we should involve yesterday'.",
           "tts_text": "In hindsight, we should've involved security during the design phase.",
+          "sentence_es": "En retrospectiva, deberíamos haber involucrado al equipo de seguridad durante la fase de diseño.",
           "tts_sha256": "d6c47d99166efdbbf788c85a75c439b7f00194b35d4e55f8cbb76956fb24c51f",
           "canonical_answer": "should've",
           "accepted_answers": [
@@ -288,6 +304,7 @@
           "grammar_tag": "b2_logical_deduction_must_have",
           "explanation_es": "Para deducir algo muy probable en el pasado usa 'must have / must've + participio' (no 'must + pasado simple').",
           "tts_text": "He's always punctual — he must've missed the updated calendar invite.",
+          "sentence_es": "Siempre es puntual; debe habérsele pasado la invitación actualizada del calendario.",
           "tts_sha256": "7f9f7e2e7d87f4afaafdeaad9eda1d619c6fc522375a4487e456ea883a20c761",
           "canonical_answer": "must've missed",
           "accepted_answers": [
@@ -314,6 +331,7 @@
           "grammar_tag": "b2_third_conditional_structure",
           "explanation_es": "En el 3er condicional ('Si hubiéramos probado... habríamos detectado'), usa 'had + participio' -> 'would've + participio'.",
           "tts_text": "If we had tested mobile Safari earlier, we would've caught the audio bug.",
+          "sentence_es": "Si hubiéramos probado Safari móvil antes, habríamos detectado el fallo de audio.",
           "tts_sha256": "90da299dea6861c9fd9ad38be0c12e3bb6c960ec6c666528e55d5840600e70ed",
           "canonical_answer": "would've",
           "accepted_answers": [
@@ -340,6 +358,7 @@
           "grammar_tag": "b2_missing_have_in_past_modals",
           "explanation_es": "Nunca pongas un verbo en pasado directo detrás de 'should'; inserta siempre 'have' ('should've locked in').",
           "tts_text": "We should've locked in the exchange rate last month.",
+          "sentence_es": "Deberíamos haber asegurado el tipo de cambio el mes pasado.",
           "tts_sha256": "defd6c7049615ab70e845df612290f09c19b9ec21509f8397287d2a7091e08e4",
           "canonical_answer": "We should've locked in the exchange rate last month.",
           "accepted_answers": [
@@ -362,6 +381,7 @@
           "grammar_tag": "b2_concessive_though_clause",
           "explanation_es": "'Though' tras coma suaviza el balance final ('aunque podría haber sido mucho más disruptivo').",
           "tts_text": "The migration took two extra hours, though it could've been far more disruptive without the rehearsal.",
+          "sentence_es": "La migración tomó dos horas adicionales, aunque podría haber sido mucho más disruptiva sin el ensayo.",
           "tts_sha256": "9579cdf3c154adbe16777f332ffb4713dfda8d057ec2f5f55b00d47723fcfba2",
           "canonical_answer": "though",
           "accepted_answers": [
@@ -388,6 +408,7 @@
           "grammar_tag": "b2_recall_in_hindsight",
           "explanation_es": "'In hindsight' abre reflexiones ejecutivas maduras sin sonar defensivo.",
           "tts_text": "In hindsight, splitting the monolith first saved us months of friction.",
+          "sentence_es": "En retrospectiva, dividir primero el monolito nos ahorró meses de fricción.",
           "tts_sha256": "ba1cd57526233393e25afeb92df49fd6afb0a65514a8c5cacb88ad43098a5cd3",
           "canonical_answer": "In hindsight",
           "accepted_answers": [
@@ -410,6 +431,7 @@
           "grammar_tag": "b2_recall_could_have_participle",
           "explanation_es": "'Could've + participio' señala oportunidades pasadas concretas con tono analítico.",
           "tts_text": "With two competing bids on the table, we could've negotiated better payment terms.",
+          "sentence_es": "Con dos ofertas competidoras sobre la mesa, podríamos haber negociado mejores condiciones de pago.",
           "tts_sha256": "964ab28988d90ee3469b0340024da5d74ce8e61770c86f5965b574e965291c75",
           "canonical_answer": "could've negotiated",
           "accepted_answers": [
@@ -438,24 +460,28 @@
           "lexeme": "see where you're coming from",
           "meaning_es": "entender tu postura / punto",
           "example_en": "I see where you're coming from on the launch date.",
+          "example_es": "Entiendo tu postura con respecto a la fecha de lanzamiento.",
           "tts_sha256": "8adae78660026e802f76c48436e293582af19d0acb7c16ce100e4655de3a89b7"
         },
         {
           "lexeme": "having said that",
           "meaning_es": "dicho esto / ahora bien",
           "example_en": "The upside is clear; having said that, bandwidth is tight.",
+          "example_es": "El beneficio potencial es evidente; dicho esto, nuestra capacidad operativa está ajustada.",
           "tts_sha256": "9a60317d1c7a63657e7dbffa81b8a09184908c844007614a159a67c1ebb57398"
         },
         {
           "lexeme": "trade-off",
           "meaning_es": "concesión mutua / sacrificio de prioridad",
           "example_en": "Speed versus customization is the main trade-off here.",
+          "example_es": "Aquí el equilibrio clave está entre rapidez y personalización.",
           "tts_sha256": "59e575edcd6c6cbbc41baa819bb45afc062b90614ea1124327d3077201bcd93f"
         },
         {
           "lexeme": "sign off on",
           "meaning_es": "dar el visto bueno formal",
           "example_en": "Finance needs to sign off on any discount above 15%.",
+          "example_es": "Finanzas tiene que dar el visto bueno formal a cualquier descuento superior al 15 %.",
           "tts_sha256": "05d986854d7138d39561e0c363e9d74cf837910eac6a59dddea7a9ea236adeba"
         }
       ],
@@ -479,6 +505,7 @@
           "grammar_tag": "b2_false_friend_commitment_compromise",
           "explanation_es": "'Commitment' = compromiso / dedicación firme.\n'Compromise' significa ceder a mitad de camino o incluso poner en riesgo ('compromise security')!",
           "tts_text": "Delivering zero-downtime reliability is our core commitment to enterprise customers.",
+          "sentence_es": "Ofrecer una confiabilidad sin caídas de servicio es nuestro compromiso fundamental con los clientes corporativos.",
           "tts_sha256": "fa8070ba19c9e95c98e137d18f9f7fb3a60ebc2f5786416d5a1088f137de0598",
           "canonical_answer": "commitment",
           "accepted_answers": [
@@ -505,6 +532,7 @@
           "grammar_tag": "b2_pivot_having_said_that",
           "explanation_es": "'Having said that' ('dicho esto') es el puente B2/C1 preferido para introducir límites sin confrontar.",
           "tts_text": "Adding custom analytics would definitely impress the board; having said that, it would push our launch date into Q1.",
+          "sentence_es": "Añadir analíticas personalizadas sin duda impresionaría a la junta directiva; dicho esto, desplazaría nuestra fecha de lanzamiento al primer trimestre.",
           "tts_sha256": "751ddf055a0f5900adbb4bd499caeb52bbfef3b3d3fcf2907c6349c7e798fbaf",
           "canonical_answer": "having said that,",
           "accepted_answers": [
@@ -531,6 +559,7 @@
           "grammar_tag": "b2_phrasal_sign_off_on",
           "explanation_es": "'Sign off on something' expresa aprobación ejecutiva oficial antes de avanzar.",
           "tts_text": "Once legal signs off on the redlines, we can countersign today.",
+          "sentence_es": "En cuanto el equipo legal dé el visto bueno a los cambios marcados, podemos firmar por nuestra parte hoy mismo.",
           "tts_sha256": "7e5e014c4cb3ce49bde273dbabac9a1f201cd955b93f030a68b83d3489fd29f2",
           "canonical_answer": "off",
           "accepted_answers": [
@@ -552,6 +581,7 @@
           "grammar_tag": "b2_yes_if_negotiation_frame",
           "explanation_es": "En negociación internacional cambia el 'No, we can't X' por 'We can do X if we agree on Y'.",
           "tts_text": "We can include onboarding training if we move to a two-year agreement.",
+          "sentence_es": "Podemos incluir la capacitación inicial si pasamos a un contrato de dos años.",
           "tts_sha256": "e1ad70b19f9be5c1ea0bce6ce41d70c9395c250d6fca7e15391bef724f8d9af2",
           "canonical_answer": "We can include onboarding training if we move to a two-year agreement.",
           "accepted_answers": [
@@ -574,6 +604,7 @@
           "grammar_tag": "b2_empathy_framing",
           "explanation_es": "Nunca digas 'I give you the reason' (calco de 'te doy la razón'); di 'You have a fair point' o 'I see where you're coming from'.",
           "tts_text": "I completely see where you're coming from on keeping unit costs predictable.",
+          "sentence_es": "Entiendo perfectamente tu postura sobre mantener predecibles los costos unitarios.",
           "tts_sha256": "8f345e42b5a2a9ab56be61b83fc07eb8b077dc0d9600df9addae3bec4e104872",
           "canonical_answer": "see where you're coming from",
           "accepted_answers": [
@@ -600,6 +631,7 @@
           "grammar_tag": "b2_recall_trade_off",
           "explanation_es": "'Trade-off' resume en una sola palabra la esencia de cualquier priorización ejecutiva.",
           "tts_text": "Every architecture decision involves a trade-off between speed and flexibility.",
+          "sentence_es": "Toda decisión de arquitectura implica un equilibrio entre velocidad y flexibilidad.",
           "tts_sha256": "4e96c68809ac52ab94d89537435f71f24baaec8e85d77de887502df83a32b8ca",
           "canonical_answer": "trade-off",
           "accepted_answers": [
@@ -622,6 +654,7 @@
           "grammar_tag": "b2_recall_commitment",
           "explanation_es": "Fija en memoria activa: 'mi compromiso' = 'my commitment'; 'llegar a un punto medio' = 'reach a compromise'.",
           "tts_text": "Thank you for your team's ongoing commitment to quality.",
+          "sentence_es": "Gracias por el compromiso constante de tu equipo con la calidad.",
           "tts_sha256": "961ec8b32d27f1f1af3fc84d3a6feca0fa0af138471fad88b0fb6fb762d3d7a0",
           "canonical_answer": "commitment",
           "accepted_answers": [
@@ -649,24 +682,28 @@
           "lexeme": "have the contract reviewed",
           "meaning_es": "hacer revisar el contrato",
           "example_en": "Let's have the contract reviewed by external counsel.",
+          "example_es": "Hagamos revisar el contrato por asesores legales externos.",
           "tts_sha256": "37ddb6fd65e815aad52f26a1769526cb994ebf20f60cb3c3b49367ef154e2139"
         },
         {
           "lexeme": "get this approved",
           "meaning_es": "conseguir que aprueben esto",
           "example_en": "How fast can we get this budget approved?",
+          "example_es": "¿Qué tan rápido podemos conseguir que aprueben este presupuesto?",
           "tts_sha256": "6e8d114c33fbd1ff7d172ff5c47ea244be3a49f9d2f1f99bc78236e02334f631"
         },
         {
           "lexeme": "is expected to",
           "meaning_es": "se prevé que",
           "example_en": "Demand is expected to rebound in the second half.",
+          "example_es": "Se prevé que la demanda repunte en el segundo semestre.",
           "tts_sha256": "a5b29cf1b63de38eb5d68d22f8304bab8a926bebf97ac585d81aeb03f17f4f7b"
         },
         {
           "lexeme": "was pushed back",
           "meaning_es": "fue pospuesto (foco en el hecho)",
           "example_en": "The regulatory filing was pushed back to June.",
+          "example_es": "La entrega regulatoria fue pospuesta para junio.",
           "tts_sha256": "2008a9463699bef32650884074557fa78fed715a43ce08af5e603a9e6a1ee465"
         }
       ],
@@ -690,6 +727,7 @@
           "grammar_tag": "b2_causative_word_order",
           "explanation_es": "En la causativa inglesa el objeto va EN MEDIO ('had [our platform] [audited]').\nSi dices 'had audited our platform', suena a que tú mismo hiciste la auditoría antes.",
           "tts_text": "Before launching in Europe, we had our platform audited by an independent firm.",
+          "sentence_es": "Antes de lanzar en Europa, hicimos auditar nuestra plataforma por una firma independiente.",
           "tts_sha256": "bd7d7d184e7c3e09189c5ce80fe8e135e32e9679138d5b76310685fef3e420bc",
           "canonical_answer": "had our platform audited",
           "accepted_answers": [
@@ -716,6 +754,7 @@
           "grammar_tag": "b2_causative_get_done",
           "explanation_es": "'Get something signed / approved / fixed' transmite gestión activa para lograr el resultado.",
           "tts_text": "We need to get the vendor NDA signed before tomorrow's workshop.",
+          "sentence_es": "Tenemos que conseguir que se firme el acuerdo de confidencialidad del proveedor antes del taller de mañana.",
           "tts_sha256": "1246675ccb5fe5080fce8ad26675e9a276c60f516222d4ee84ad1ab5ea43300b",
           "canonical_answer": "signed",
           "accepted_answers": [
@@ -738,6 +777,7 @@
           "grammar_tag": "b2_reporting_passive_expected_to",
           "explanation_es": "El español usa pasiva refleja ('Se espera que crezca'), mientras que el inglés prefiere 'X is expected to grow'.",
           "tts_text": "Cloud spending across the region is expected to grow by 18% next year.",
+          "sentence_es": "Se prevé que el gasto en la nube en toda la región crezca un 18 % el próximo año.",
           "tts_sha256": "8e4fc0ed20721c5063cd2ad2a5c4b8c0187e3729843d5b541d8208e5737f59b3",
           "canonical_answer": "is expected to",
           "accepted_answers": [
@@ -764,6 +804,7 @@
           "grammar_tag": "b2_active_to_causative_rewrite",
           "explanation_es": "'We had the manual translated' pone el foco ejecutivo en tu gestión del entregable.",
           "tts_text": "We had the compliance manual translated by a certified agency.",
+          "sentence_es": "Hicimos traducir el manual de cumplimiento normativo por una agencia certificada.",
           "tts_sha256": "a6f4166a5d32f3680e6127ec08dc841e5115c9fe83e14c2582f98e610341e9e2",
           "canonical_answer": "We had the compliance manual translated by a certified agency.",
           "accepted_answers": [
@@ -786,6 +827,7 @@
           "grammar_tag": "b2_now_that_passive_transition",
           "explanation_es": "'Now that X has been signed off, we can...' marca transiciones limpias de ejecución.",
           "tts_text": "Now that the headcount has been signed off, we can publish the two senior roles today.",
+          "sentence_es": "Ahora que se aprobó el cupo de contrataciones, podemos publicar las dos vacantes sénior hoy mismo.",
           "tts_sha256": "3308a36bee0964b4ea0a6378ba699c9da2755ad933e94cbd4d0f524096619829",
           "canonical_answer": "—",
           "accepted_answers": [
@@ -812,6 +854,7 @@
           "grammar_tag": "b2_recall_is_expected_to",
           "explanation_es": "'Is expected / projected to + verbo' reemplaza cualquier 'It is waited that...' mal calcado.",
           "tts_text": "Mobile checkout volume is expected to double during Q4.",
+          "sentence_es": "Se prevé que el volumen de compras desde el móvil se duplique durante el cuarto trimestre.",
           "tts_sha256": "f6ae15cc66b9f068f13ee987a94c3b715c50f5c42299e37618e1c8fcab58fdf2",
           "canonical_answer": "expected",
           "accepted_answers": [
@@ -835,6 +878,7 @@
           "grammar_tag": "b2_recall_get_object_updated",
           "explanation_es": "'Get the deck updated' es directo, natural y orientado a cierre.",
           "tts_text": "Let's get the investor deck updated before Monday's rehearsal.",
+          "sentence_es": "Hagamos actualizar la presentación para inversores antes del ensayo del lunes.",
           "tts_sha256": "d0967fcaf97f41235ddb57ceef74eceeee26aaa63c7879cdaf5459d6f99c49bf",
           "canonical_answer": "updated",
           "accepted_answers": [
@@ -864,24 +908,28 @@
           "lexeme": "account for",
           "meaning_es": "representar (un %) / explicar",
           "example_en": "Enterprise subscriptions account for 68% of recurring revenue.",
+          "example_es": "Las suscripciones corporativas representan el 68 % de los ingresos recurrentes.",
           "tts_sha256": "8eb9da29c90659f993eef9e922d39085617e6edf9d00b04f939ad60eda4ac7a1"
         },
         {
           "lexeme": "phase out",
           "meaning_es": "retirar gradualmente",
           "example_en": "We plan to phase out the legacy API over six months.",
+          "example_es": "Planeamos retirar gradualmente la API antigua a lo largo de seis meses.",
           "tts_sha256": "c3716de32b6e1389b8a02055c65b3fb5ae9ba05526ad40c91e26eeb16180a768"
         },
         {
           "lexeme": "boil down to",
           "meaning_es": "resumirse en / reducirse en el fondo a",
           "example_en": "Ultimately, churn boils down to slow onboarding.",
+          "example_es": "En el fondo, la cancelación de clientes se reduce a una incorporación lenta.",
           "tts_sha256": "84856dda9b8e6e49accf1d3bc3b4e2c6040091029322406200b2a93f53a33b9b"
         },
         {
           "lexeme": "rule out",
           "meaning_es": "descartar una opción o hipótesis",
           "example_en": "We haven't ruled out opening a hub in Toronto.",
+          "example_es": "No hemos descartado abrir un centro operativo en Toronto.",
           "tts_sha256": "5d06c052ffd4e7661222f033ac3d60f009b4742261be576ebbf4984649e666d1"
         }
       ],
@@ -905,6 +953,7 @@
           "grammar_tag": "b2_metrics_account_for",
           "explanation_es": "'Account for' es el verbo rey para porcentajes y cuotas de mercado.\nAdemás recuerda: jamás existe 'count with' por 'contar con' (usa 'have' o 'rely on').",
           "tts_text": "Latin America now accounts for nearly 35% of our total active users.",
+          "sentence_es": "Latinoamérica representa actualmente casi el 35 % del total de nuestros usuarios activos.",
           "tts_sha256": "8b292a677309da03a38e5acec189013cfd6112ebdaa659efc430dab47ab2ce5d",
           "canonical_answer": "accounts for",
           "accepted_answers": [
@@ -931,6 +980,7 @@
           "grammar_tag": "b2_phrasal_phase_out",
           "explanation_es": "'Phase out' transmite transición controlada por etapas sin cortar el servicio de golpe.",
           "tts_text": "Instead of shutting it down overnight, we'll phase out v1 by November.",
+          "sentence_es": "En lugar de apagarla de la noche a la mañana, retiraremos gradualmente la versión 1 de aquí a noviembre.",
           "tts_sha256": "c0ef1b7892a0aaaca648d5345c8ec9f63387c471f83d8decdda21be2c336d0b2",
           "canonical_answer": "phase out",
           "accepted_answers": [
@@ -952,6 +1002,7 @@
           "grammar_tag": "b2_synthesis_boil_down_to",
           "explanation_es": "'Boil down to' ('reducirse en esencia a') proyecta capacidad de síntesis ejecutiva inmediata.",
           "tts_text": "When you strip away the noise, the whole debate boils down to trust and speed.",
+          "sentence_es": "Cuando quitas el ruido, todo el debate se resume en confianza y velocidad.",
           "tts_sha256": "e6a31aed69fe2ecf2aa73fe47d5a681958618fe2a2d92c2ba91f9a7a2611d84d",
           "canonical_answer": "boils down to",
           "accepted_answers": [
@@ -978,6 +1029,7 @@
           "grammar_tag": "b2_rule_out_vs_discard_false_friend",
           "explanation_es": "'Discard' es tirar algo a la basura o descartar cartas; para opciones o hipótesis usa siempre 'rule out'.\nY reemplaza 'count with' por 'have'.",
           "tts_text": "We have strong cash flow, so we haven't ruled out an acquisition.",
+          "sentence_es": "Contamos con un flujo de caja sólido, así que no hemos descartado una adquisición.",
           "tts_sha256": "0be0081852f773a5b66f6c9ed2ea72176479f07a13943523b1d1eaaadb02cdbf",
           "canonical_answer": "We have strong cash flow, so we haven't ruled out an acquisition.",
           "accepted_answers": [
@@ -1000,6 +1052,7 @@
           "grammar_tag": "b2_formal_result_consequently",
           "explanation_es": "Tras punto y coma, 'consequently,' o 'therefore,' enlaza datos cuantitativos con decisiones de inversión.",
           "tts_text": "Self-serve plans account for half of new sign-ups; consequently, streamlining self-onboarding is our top Q3 bet.",
+          "sentence_es": "Los planes de autoservicio representan la mitad de los nuevos registros; por consiguiente, agilizar el alta autónoma es nuestra principal apuesta del tercer trimestre.",
           "tts_sha256": "eaf672317ab68cb6e25e3d8ba51458d35f6431d7715804847726c656654e9bab",
           "canonical_answer": "consequently,",
           "accepted_answers": [
@@ -1026,6 +1079,7 @@
           "grammar_tag": "b2_recall_rule_out",
           "explanation_es": "'Rule out' sirve tanto en diagnóstico técnico/médico como en estrategia corporativa.",
           "tts_text": "Doctors haven't ruled out a quick recovery before next week.",
+          "sentence_es": "Los médicos no han descartado una pronta recuperación antes de la próxima semana.",
           "tts_sha256": "4de6152b15bd319cdd232ecf42de8e38d88447d93cd11aa467638ee05e37a27c",
           "canonical_answer": "ruled out",
           "accepted_answers": [
@@ -1047,6 +1101,7 @@
           "grammar_tag": "b2_recall_account_for",
           "explanation_es": "Sujeto compuesto plural ('Cloud infrastructure and AI inference') -> 'account for'.",
           "tts_text": "Cloud infrastructure and AI inference account for 40% of our COGS.",
+          "sentence_es": "La infraestructura en la nube y la inferencia de IA representan el 40 % de nuestro costo de ventas.",
           "tts_sha256": "b71e2dd3adb4c17a105cd48471bdc20a81a11b8d179dddd6f4db98f72e66006d",
           "canonical_answer": "account for",
           "accepted_answers": [
@@ -1074,24 +1129,28 @@
           "lexeme": "nonetheless",
           "meaning_es": "no obstante / aun así",
           "example_en": "The market is crowded; nonetheless, our retention sets us apart.",
+          "example_es": "El mercado está saturado; no obstante, nuestra retención nos diferencia.",
           "tts_sha256": "e701d24243a45e5c5119599bf3697b3e507b15c75f2d21ce44c738653c6e0065"
         },
         {
           "lexeme": "on the one hand ... on the other hand",
           "meaning_es": "por un lado ... por otro lado",
           "example_en": "On the one hand, it cuts cost; on the other hand, it adds latency.",
+          "example_es": "Por un lado, reduce costos; por otro lado, añade latencia.",
           "tts_sha256": "a157b440b6e9e6c11b4ae8a77bfe89368118a06896cc0f355cda60be3d30f975"
         },
         {
           "lexeme": "compelling",
           "meaning_es": "convincente / sólido (argumento o dato)",
           "example_en": "The pilot delivered compelling evidence of ROI.",
+          "example_es": "El piloto aportó evidencia convincente del retorno de inversión.",
           "tts_sha256": "b028861af2d204369c93f05ea230e6fe7375ffee79fc86e00c58310d2041c237"
         },
         {
           "lexeme": "far outweigh",
           "meaning_es": "superar con creces",
           "example_en": "The long-term gains far outweigh the switching costs.",
+          "example_es": "Los beneficios a largo plazo superan con creces los costos de cambio.",
           "tts_sha256": "936f1cd2fcd1c26faaf88e2187237c017bba029a530b40cc74538223e797d73a"
         }
       ],
@@ -1115,6 +1174,7 @@
           "grammar_tag": "b2_collocation_far_outweigh",
           "explanation_es": "'Outweigh' ('pesar más que') intensificado con 'far' es la fórmula predilecta en memos de decisión.",
           "tts_text": "In our assessment, the security benefits far outweigh the initial setup effort.",
+          "sentence_es": "Según nuestra evaluación, los beneficios de seguridad superan con creces el esfuerzo de configuración inicial.",
           "tts_sha256": "803b9250fa1ba7722f6b6446b9ce65469c521dcca483b3652e6fd50beb0a458c",
           "canonical_answer": "far outweigh",
           "accepted_answers": [
@@ -1141,6 +1201,7 @@
           "grammar_tag": "b2_connector_punctuation_nonetheless",
           "explanation_es": "Entre punto y coma y coma ('; nonetheless,') solo encaja un adverbio conjuntivo como 'nonetheless' o 'however'.",
           "tts_text": "Transitioning legacy clients will require dedicated support; nonetheless, unifying everyone on one platform will cut maintenance in half.",
+          "sentence_es": "Migrar a los clientes antiguos requerirá soporte dedicado; no obstante, unificar a todos en una sola plataforma reducirá el mantenimiento a la mitad.",
           "tts_sha256": "9aaafd4a8a76e67c316c8eb4212bdc83d68e8e705ca4e2931a7d33bba54b168e",
           "canonical_answer": "nonetheless,",
           "accepted_answers": [
@@ -1167,6 +1228,7 @@
           "grammar_tag": "b2_idiom_on_the_other_hand",
           "explanation_es": "La expresión fija e inalterable es 'On the other hand,' (jamás uses 'by other side' ni 'for other part').",
           "tts_text": "Centralizing procurement lowers prices. On the other hand, regional teams lose some speed.",
+          "sentence_es": "Centralizar las compras reduce los precios. Por otro lado, los equipos regionales pierden algo de agilidad.",
           "tts_sha256": "c371b0920886dc0015065a2702fd7521e607ae7e2a9a4f649edb4ebc8f335e72",
           "canonical_answer": "On the other hand",
           "accepted_answers": [
@@ -1193,6 +1255,7 @@
           "grammar_tag": "b2_lexical_compelling_case",
           "explanation_es": "'Make a compelling case for...' ('presentar un argumento convincente a favor de...') eleva al instante tu escritura.",
           "tts_text": "Three months of usage data make a compelling case for expanding the team.",
+          "sentence_es": "Tres meses de datos de uso constituyen un argumento convincente para ampliar el equipo.",
           "tts_sha256": "af3196c8592dee8864f91680f7e20943df852c825fc8fe0c7c455663996f20bc",
           "canonical_answer": "compelling",
           "accepted_answers": [
@@ -1215,6 +1278,7 @@
           "grammar_tag": "b2_comma_splice_correction",
           "explanation_es": "En inglés escrito cuidado, 'however' entre dos oraciones completas requiere ';' o '.' antes y ',' después.",
           "tts_text": "The tool is expensive; however, its advantages far outweigh the cost.",
+          "sentence_es": "La herramienta es cara; sin embargo, sus ventajas superan con creces el costo.",
           "tts_sha256": "0761958f7086bb3655639c20fae2dffd04f6e7301ad19f2104be8dcd2fd36cf7",
           "canonical_answer": "The tool is expensive; however, its advantages far outweigh the cost.",
           "accepted_answers": [
@@ -1237,6 +1301,7 @@
           "grammar_tag": "b2_recall_outweigh",
           "explanation_es": "'Outweigh' sintetiza análisis costo-beneficio con elegancia inmediata.",
           "tts_text": "Strategic upside must clearly outweigh operational complexity.",
+          "sentence_es": "El potencial estratégico debe superar claramente la complejidad operativa.",
           "tts_sha256": "a7b2cc824567f3f0b9a4028e1e3e71fedfad1e54a62e9a5fd45e5cc055fef6a4",
           "canonical_answer": "outweigh",
           "accepted_answers": [
@@ -1258,6 +1323,7 @@
           "grammar_tag": "b2_recall_nonetheless",
           "explanation_es": "'Nonetheless' aporta variedad y autoridad frente al uso repetitivo de 'however'.",
           "tts_text": "Initial adoption was slow; nonetheless, retention hit 94% among active teams.",
+          "sentence_es": "La adopción inicial fue lenta; no obstante, la retención alcanzó el 94 % entre los equipos activos.",
           "tts_sha256": "da3f84589ba082d9d7dd4f7379babda645ab5bed6238e28ccbb50358c916e343",
           "canonical_answer": "nonetheless",
           "accepted_answers": [

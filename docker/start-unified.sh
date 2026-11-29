@@ -31,12 +31,11 @@ async def ensure_seeded() -> None:
     )
     factory = async_sessionmaker(bind=engine, expire_on_commit=False)
     async with factory() as session:
-        count = int((await session.execute(select(func.count(CurriculumNode.id)))).scalar_one())
-        if count == 0:
-            stats = await upsert_curriculum_nodes(session)
-            print(f"[LEFT Fluent Unified] Auto-seeded {stats['total_nodes']} curriculum nodes ({stats['total_exercises']} exercises).")
-        else:
-            print(f"[LEFT Fluent Unified] curriculum_nodes already populated ({count} nodes). Skipping seed.")
+        stats = await upsert_curriculum_nodes(session)
+        print(
+            f"[LEFT Fluent Unified] Synced {stats['total_nodes']} curriculum nodes "
+            f"(inserted={stats['inserted']}, updated={stats['updated']})."
+        )
     await engine.dispose()
 
 asyncio.run(ensure_seeded())

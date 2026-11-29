@@ -146,12 +146,19 @@ export default function ElasticSessionPlayer({
     }
   }, [currentExercise, isChoiceType, showStudyCards]);
 
-  const handleReplayAudio = useCallback(() => {
-    if (!currentExercise) {
-      return;
-    }
-    void playTtsAudio(currentExercise.tts_sha256, currentExercise.tts_text);
-  }, [currentExercise]);
+  const handleReplayAudio = useCallback(
+    (speed: "normal" | "slow" = "normal") => {
+      if (!currentExercise) {
+        return;
+      }
+      void playTtsAudio(
+        currentExercise.tts_sha256,
+        currentExercise.tts_text,
+        speed,
+      );
+    },
+    [currentExercise],
+  );
 
   const finalizeSession = useCallback(
     async (finalItemsDone: number, finalCorrect: number, modeUsed: SessionMode) => {
@@ -456,35 +463,72 @@ export default function ElasticSessionPlayer({
               Primero escucha y aprende esta frase
             </p>
 
-            <div className="space-y-2 py-2">
+            <div className="space-y-2.5 py-1">
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
                 {activeStudyItem.lexeme}
               </h2>
               <p className="text-lg sm:text-xl font-semibold text-fluent-emerald">
                 Significa: «{activeStudyItem.meaning_es}»
               </p>
+              <button
+                type="button"
+                onClick={() =>
+                  void playTtsAudio("", activeStudyItem.lexeme, "slow")
+                }
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-obsidian-900 hover:bg-obsidian-800 border border-obsidian-700 text-xs font-semibold text-slate-200 transition"
+              >
+                <Volume2 className="w-3.5 h-3.5 text-fluent-emerald" />
+                <span>Oír solo «{activeStudyItem.lexeme}»</span>
+              </button>
             </div>
 
-            <div className="rounded-2xl bg-obsidian-900 border border-obsidian-800 p-4 space-y-1 text-left">
-              <p className="text-xs text-slate-400">Ejemplo en una frase real:</p>
-              <p className="text-base font-medium text-white leading-relaxed">
+            <div className="rounded-2xl bg-obsidian-900 border border-obsidian-800 p-4 space-y-2.5 text-left">
+              <p className="text-xs font-medium text-slate-400">
+                Ejemplo en una frase real:
+              </p>
+              <p className="text-base sm:text-lg font-semibold text-white leading-relaxed">
                 “{activeStudyItem.example_en}”
               </p>
+              {activeStudyItem.example_es && (
+                <div className="pt-2 border-t border-obsidian-800">
+                  <p className="text-xs text-slate-400">Traducción al español:</p>
+                  <p className="text-sm sm:text-base font-medium text-fluent-emerald leading-relaxed">
+                    «{activeStudyItem.example_es}»
+                  </p>
+                </div>
+              )}
             </div>
 
-            <button
-              type="button"
-              onClick={() =>
-                void playTtsAudio(
-                  activeStudyItem.tts_sha256,
-                  activeStudyItem.example_en,
-                )
-              }
-              className="w-full min-h-[54px] rounded-2xl bg-obsidian-900 hover:bg-obsidian-800 border border-fluent-emerald/50 text-fluent-emerald font-bold text-base flex items-center justify-center gap-2.5 transition"
-            >
-              <Volume2 className="w-5 h-5" />
-              <span>Escuchar cómo suena en inglés</span>
-            </button>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button
+                type="button"
+                onClick={() =>
+                  void playTtsAudio(
+                    activeStudyItem.tts_sha256,
+                    activeStudyItem.example_en,
+                    "normal",
+                  )
+                }
+                className="min-h-[54px] px-4 rounded-2xl bg-obsidian-900 hover:bg-obsidian-800 border border-fluent-emerald/50 text-fluent-emerald font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition"
+              >
+                <Volume2 className="w-5 h-5 shrink-0" />
+                <span>🔊 Escuchar normal</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() =>
+                  void playTtsAudio(
+                    activeStudyItem.tts_sha256,
+                    activeStudyItem.example_en,
+                    "slow",
+                  )
+                }
+                className="min-h-[54px] px-4 rounded-2xl bg-obsidian-900 hover:bg-obsidian-800 border border-indigo-400/50 text-indigo-200 font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition"
+              >
+                <span>🐢 Escuchar más lento</span>
+              </button>
+            </div>
 
             <button
               type="button"
@@ -555,8 +599,8 @@ export default function ElasticSessionPlayer({
                 }`}
               >
                 {sessionMode === "early_exit_1m"
-                  ? "Último reto (1m)"
-                  : "Cerrar sesión en 1 min"}
+                  ? "Última pregunta"
+                  : "Terminar pronto"}
               </button>
             </div>
           </div>
@@ -576,37 +620,38 @@ export default function ElasticSessionPlayer({
         </div>
       </header>
 
-      {/* =====================================================================
-          CUERPO ADAPTATIVO 3 PANTALLAS:
-          - iPhone: Tarjeta centrada + controles grandes en zona del pulgar
-          - Tablet Android (md..xl): Split-View (Ejercicio izq + Glosario/Notas der)
-          - PC Desktop (xl+): Ejercicio + Panel Glosario + Atajos sin mouse (1-4, Enter, R)
-         ===================================================================== */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 md:px-6 py-5 pb-36 md:pb-10 grid grid-cols-1 md:grid-cols-12 gap-6">
         {/* Left / Main Interactive Exercise Stage */}
         <section className="md:col-span-7 xl:col-span-8 space-y-5">
           <div className="rounded-3xl bg-obsidian-850 border border-obsidian-700 p-5 sm:p-7 space-y-6 shadow-xl">
-            {/* Header Badge + Audio Trigger */}
-            <div className="flex items-center justify-between gap-3">
+            {/* Header Badge + Normal & Slow Audio Triggers */}
+            <div className="flex flex-wrap items-center justify-between gap-2.5">
               <span className="px-3 py-1 rounded-full text-xs font-semibold bg-obsidian-900 border border-obsidian-700 text-fluent-emerald">
                 {EXERCISE_BADGE_LABELS[currentExercise.exercise_type]}
               </span>
 
-              <button
-                type="button"
-                onClick={handleReplayAudio}
-                className="min-h-[42px] px-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 border border-obsidian-700 text-xs font-medium text-slate-200 flex items-center gap-2 transition"
-              >
-                <Volume2 className="w-4 h-4 text-fluent-emerald" />
-                <span>Escuchar Audio</span>
-                <kbd className="hidden xl:inline-block text-[10px] px-1.5 py-0.5 rounded bg-obsidian-800 border border-obsidian-700 text-slate-400">
-                  R
-                </kbd>
-              </button>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => handleReplayAudio("normal")}
+                  className="min-h-[42px] px-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 border border-fluent-emerald/40 text-xs font-semibold text-fluent-emerald flex items-center gap-1.5 transition"
+                >
+                  <Volume2 className="w-4 h-4" />
+                  <span>Escuchar normal</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleReplayAudio("slow")}
+                  className="min-h-[42px] px-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 border border-indigo-400/40 text-xs font-semibold text-indigo-200 flex items-center gap-1.5 transition"
+                >
+                  <span>🐢 Más lento</span>
+                </button>
+              </div>
             </div>
 
-            {/* Spanish Contextual Cue */}
-            <div className="space-y-2">
+            {/* Spanish Contextual Cue + English Sentence + Full Spanish Translation */}
+            <div className="space-y-2.5">
               <p className="text-sm text-slate-300 font-medium">
                 {currentExercise.prompt_es}
               </p>
@@ -631,7 +676,7 @@ export default function ElasticSessionPlayer({
                 <div className="space-y-2">
                   <div className="rounded-2xl bg-obsidian-900 border border-fluent-amber/30 p-4">
                     <span className="text-[11px] uppercase tracking-wider text-fluent-amber block mb-1">
-                      Borrador Base a Transformar
+                      Frase original a mejorar
                     </span>
                     <p className="text-base sm:text-lg font-medium text-slate-200">
                       “{currentExercise.source_sentence}”
@@ -643,6 +688,17 @@ export default function ElasticSessionPlayer({
                 <div className="rounded-2xl bg-obsidian-900 border border-obsidian-800 p-4 text-base sm:text-lg font-semibold text-white leading-relaxed">
                   {currentExercise.masked_sentence_en ??
                     currentExercise.prompt_en}
+                </div>
+              )}
+
+              {currentExercise.sentence_es && (
+                <div className="rounded-2xl bg-obsidian-900/70 border border-fluent-emerald/30 px-4 py-3 space-y-0.5">
+                  <p className="text-[11px] font-medium text-slate-400">
+                    Significado completo en español:
+                  </p>
+                  <p className="text-sm sm:text-base font-medium text-fluent-emerald leading-relaxed">
+                    «{currentExercise.sentence_es}»
+                  </p>
                 </div>
               )}
             </div>
@@ -779,8 +835,8 @@ export default function ElasticSessionPlayer({
                 >
                   <span>
                     {currentIndex + 1 >= queue.length
-                      ? "Finalizar y Guardar Sesión"
-                      : "Siguiente Micro-Reto"}
+                      ? "Finalizar Lección"
+                      : "Siguiente Pregunta"}
                   </span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
@@ -789,42 +845,71 @@ export default function ElasticSessionPlayer({
           </div>
         </section>
 
-        {/* Right Companion Panel: Live Node Glossary + Grammar Notes (Tablet Split-View & PC) */}
+        {/* Right Companion Panel: Lesson Vocabulary + Helpful Tips */}
         <aside className="md:col-span-5 xl:col-span-4 space-y-5">
           <div className="rounded-3xl bg-obsidian-850 border border-obsidian-700 p-5 space-y-3.5">
             <h3 className="text-sm font-semibold text-white flex items-center gap-2">
               <BookOpen className="w-4 h-4 text-fluent-emerald" />
-              <span>Glosario Vivo del Nodo (Toca para Audio)</span>
+              <span>Palabras de esta Lección</span>
             </h3>
             <div className="space-y-2.5">
               {node.glossary.map((entry) => (
-                <button
+                <div
                   key={entry.lexeme}
-                  type="button"
-                  onClick={() =>
-                    void playTtsAudio(entry.tts_sha256, entry.example_en)
-                  }
-                  className="w-full text-left rounded-2xl bg-obsidian-900 hover:bg-obsidian-800 border border-obsidian-800 p-3 transition space-y-1"
+                  className="w-full text-left rounded-2xl bg-obsidian-900 border border-obsidian-800 p-3.5 space-y-2"
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-bold text-fluent-emerald">
                       {entry.lexeme}
                     </span>
-                    <span className="text-[11px] text-slate-400">
+                    <span className="text-[11px] text-slate-300 font-medium">
                       {entry.meaning_es}
                     </span>
                   </div>
-                  <p className="text-xs text-slate-300 leading-relaxed">
+                  <p className="text-xs text-white leading-relaxed">
                     “{entry.example_en}”
                   </p>
-                </button>
+                  {entry.example_es && (
+                    <p className="text-xs text-fluent-emerald/90 leading-relaxed">
+                      «{entry.example_es}»
+                    </p>
+                  )}
+                  <div className="flex items-center gap-2 pt-1">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        void playTtsAudio(
+                          entry.tts_sha256,
+                          entry.example_en,
+                          "normal",
+                        )
+                      }
+                      className="px-2.5 py-1 rounded-lg bg-obsidian-850 hover:bg-obsidian-800 border border-obsidian-700 text-[11px] font-semibold text-slate-200"
+                    >
+                      🔊 Normal
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        void playTtsAudio(
+                          entry.tts_sha256,
+                          entry.example_en,
+                          "slow",
+                        )
+                      }
+                      className="px-2.5 py-1 rounded-lg bg-obsidian-850 hover:bg-obsidian-800 border border-indigo-400/40 text-[11px] font-semibold text-indigo-200"
+                    >
+                      🐢 Lento
+                    </button>
+                  </div>
+                </div>
               ))}
             </div>
           </div>
 
           <div className="rounded-3xl bg-obsidian-850 border border-obsidian-700 p-5 space-y-3">
             <h3 className="text-sm font-semibold text-white">
-              Notas Contrastivas (Máx. 2 líneas)
+              Consejos Rápidos
             </h3>
             <div className="space-y-2">
               {node.grammar_notes_es.map((note) => (

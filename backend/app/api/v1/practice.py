@@ -562,6 +562,11 @@ async def get_tts_audio(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="Unknown TTS SHA-256 hash.",
         ) from exc
+    except Exception as exc:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Cloud TTS temporarily unavailable; use client speech synthesis.",
+        ) from exc
 
     return Response(
         content=audio_bytes,

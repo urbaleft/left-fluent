@@ -55,6 +55,7 @@ class GlossaryEntrySchema(BaseModel):
     lexeme: str = Field(..., min_length=2, max_length=120)
     meaning_es: str = Field(..., min_length=2, max_length=140)
     example_en: str = Field(..., min_length=8, max_length=240)
+    example_es: str = Field(default="", max_length=340)
     tts_sha256: str = Field(..., min_length=64, max_length=64)
 
     @model_validator(mode="after")
@@ -77,6 +78,7 @@ class CurriculumExerciseSchema(BaseModel):
     exercise_type: ExerciseType
     prompt_es: str = Field(..., min_length=6, max_length=200)
     prompt_en: str = Field(..., min_length=4, max_length=320)
+    sentence_es: str = Field(default="", max_length=380)
 
     # Required pedagogical & FSRS / ErrorLedger linkage fields
     target_lexeme: str = Field(..., min_length=2, max_length=140)

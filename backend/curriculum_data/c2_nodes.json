@@ -15,24 +15,28 @@
           "lexeme": "non-trivial exposure",
           "meaning_es": "riesgo / exposición considerable",
           "example_en": "Unhedged yen contracts create non-trivial balance-sheet exposure.",
+          "example_es": "Los contratos en yenes sin cobertura generan una exposición considerable en el balance general.",
           "tts_sha256": "0dfd9bc05d1593da8a169a6799b3eb10da66ae8e032c796b71d7c4bbe729e839"
         },
         {
           "lexeme": "warrant close scrutiny",
           "meaning_es": "ameritar un examen riguroso",
           "example_en": "The target's customer concentration warrants close scrutiny.",
+          "example_es": "La concentración de clientes de la empresa objetivo amerita un examen riguroso.",
           "tts_sha256": "570ae4790082a55dcc6b84e707209137822c38648abcb07e72ebfd8b62831f0e"
         },
         {
           "lexeme": "less than optimal",
           "meaning_es": "claramente deficiente (litote ejecutiva)",
           "example_en": "Running dual billing engines indefinitely is less than optimal.",
+          "example_es": "Mantener dos motores de facturación en paralelo de forma indefinida dista mucho de ser óptimo.",
           "tts_sha256": "16c65a1d8b49d79e4f0785ab27f55beef1341389dfc1db0368e6ab0999ff06ef"
         },
         {
           "lexeme": "premature at this stage",
           "meaning_es": "prematuro en esta etapa",
           "example_en": "Committing to exclusivity would be premature at this stage.",
+          "example_es": "Comprometerse con la exclusividad sería prematuro en esta etapa.",
           "tts_sha256": "b4e31b20ce15ed4d086820b5eb5b52da6971e9ad5a073caac0f950c6c4f0d45b"
         }
       ],
@@ -56,6 +60,7 @@
           "grammar_tag": "c2_boardroom_litotes_non_trivial",
           "explanation_es": "'Entails non-trivial exposure' transmite gravedad técnica y financiera sin perder compostura de directorio.",
           "tts_text": "Relying on a single cloud region for clearing entails non-trivial operational exposure.",
+          "sentence_es": "Depender de una única región en la nube para la compensación conlleva una exposición operativa considerable.",
           "tts_sha256": "14637e9b7db512af370641a9dd7c43c221c1ad8f7f984a6cb37a4d8cb29fd70e",
           "canonical_answer": "non-trivial",
           "accepted_answers": [
@@ -82,6 +87,7 @@
           "grammar_tag": "c2_verb_warrant_scrutiny",
           "explanation_es": "'Warrant / merit scrutiny' significa que los hechos justifican por sí mismos una revisión exhaustiva.",
           "tts_text": "Any sudden spike in deferred revenue warrants closer scrutiny before we sign off.",
+          "sentence_es": "Cualquier repunte repentino en los ingresos diferidos amerita un escrutinio más exhaustivo antes de dar nuestra aprobación.",
           "tts_sha256": "9cc5ec798e7a2d0836e3925833ec89c4cc65004214580939a00f69925f1ba774",
           "canonical_answer": "warrants",
           "accepted_answers": [
@@ -104,6 +110,7 @@
           "grammar_tag": "c2_emotional_to_boardroom_register",
           "explanation_es": "'Would be premature at this stage' cierra la puerta hoy dejando intacta la elegancia institucional.",
           "tts_text": "Entering into that agreement would be premature at this stage.",
+          "sentence_es": "Suscribir ese acuerdo resultaría prematuro en esta etapa.",
           "tts_sha256": "f6786aa02f3b8ac11ed1fedd3c3d6b107a67aab802f58312718f4f966733ead5",
           "canonical_answer": "Entering into that agreement would be premature at this stage.",
           "accepted_answers": [
@@ -126,6 +133,7 @@
           "grammar_tag": "c2_simultaneous_contrast_even_as",
           "explanation_es": "'Even as' ('incluso mientras / al mismo tiempo que') contrapone dos tendencias simultáneas con finura.",
           "tts_text": "Top-line bookings exceeded guidance, even as cash conversion remained less than optimal in EMEA.",
+          "sentence_es": "Las contrataciones brutas superaron las previsiones, aun cuando la conversión de caja siguió siendo poco óptima en EMEA.",
           "tts_sha256": "2e8016ebaae18b1fdc1efa29c730cc9238ccd3c28936948ff342d9ffe2cd1a28",
           "canonical_answer": "even as",
           "accepted_answers": [
@@ -152,6 +160,7 @@
           "grammar_tag": "c2_rhetorical_litotes",
           "explanation_es": "'A not insignificant cost' subraya deliberadamente la magnitud real mediante atenuación culta.",
           "tts_text": "Migrating forty million records live carries a not insignificant operational cost.",
+          "sentence_es": "Migrar cuarenta millones de registros en vivo conlleva un costo operativo nada desdeñable.",
           "tts_sha256": "b2bed8d156cb9184623a6b0356eb89dd614f3c4402cb5707b888ddfbd4246e03",
           "canonical_answer": "not insignificant",
           "accepted_answers": [
@@ -178,6 +187,7 @@
           "grammar_tag": "c2_recall_scrutiny",
           "explanation_es": "'Come under scrutiny' y 'warrant scrutiny' son esenciales en gobierno corporativo.",
           "tts_text": "Cross-border tax assumptions will come under close scrutiny from regulators.",
+          "sentence_es": "Los supuestos fiscales transfronterizos serán objeto de un minucioso escrutinio por parte de los reguladores.",
           "tts_sha256": "af3954e5449c8dff52ce17fc4ed3019d70b60f0bb395e1d079722670205a19b4",
           "canonical_answer": "scrutiny",
           "accepted_answers": [
@@ -199,6 +209,7 @@
           "grammar_tag": "c2_recall_entails",
           "explanation_es": "'Entail' expresa implicación estructural inevitable (más preciso que 'include').",
           "tts_text": "Carving out the division mid-year entails non-trivial execution risk.",
+          "sentence_es": "Escindir la división a mitad de año conlleva un riesgo de ejecución considerable.",
           "tts_sha256": "437c7c7a85b6e5fecb35833b72d98ff6a49c960ab753bccba44ccaa3d8c46fe6",
           "canonical_answer": "entails",
           "accepted_answers": [
@@ -228,24 +239,28 @@
           "lexeme": "Had we anticipated",
           "meaning_es": "Si hubiéramos anticipado (3er cond. invertido)",
           "example_en": "Had we anticipated the tariff shift, we would've diversified sooner.",
+          "example_es": "De haber anticipado el cambio arancelario, habríamos diversificado antes.",
           "tts_sha256": "51875b4f4434df30ec25847d2cc10d468e2e3a3ec4f9847505753f2db1cd1bf7"
         },
         {
           "lexeme": "Were the regulator to",
           "meaning_es": "Si el regulador llegara a (2do cond. remoto)",
           "example_en": "Were the regulator to block the merger, a breakup fee applies.",
+          "example_es": "Si el regulador llegara a bloquear la fusión, se aplica una penalización por ruptura.",
           "tts_sha256": "6e137b521e6f0bea73389b7d7067b7ebed6070d51d629f45a76f8bb2f58d869e"
         },
         {
           "lexeme": "Should you require",
           "meaning_es": "En caso de que requiera (1er cond. cortés)",
           "example_en": "Should you require granular cohort data, our team stands ready.",
+          "example_es": "En caso de que requiera datos desglosados por cohorte, nuestro equipo está a su entera disposición.",
           "tts_sha256": "9af0ec1c05851743f6a266560409f673eb0f0465c7197477eb5e005551286596"
         },
         {
           "lexeme": "mandate that ... be",
           "meaning_es": "exigir que ... sea (subjuntivo)",
           "example_en": "Board bylaws mandate that every conflict be disclosed promptly.",
+          "example_es": "Los estatutos del directorio exigen que todo conflicto sea declarado sin demora.",
           "tts_sha256": "915c307f1ca13be79508ac1c1abf707808a39fa292404078ed910031206b7bfd"
         }
       ],
@@ -269,6 +284,7 @@
           "grammar_tag": "c2_inverted_second_conditional",
           "explanation_es": "'Were [sujeto] to [verbo base]' plantea escenarios estratégicos hipotéticos con elegancia jurídica y financiera.",
           "tts_text": "Were the central bank to raise rates another fifty basis points, refinancing costs would surge.",
+          "sentence_es": "Si el banco central llegara a subir las tasas otros cincuenta puntos básicos, los costos de refinanciación se dispararían.",
           "tts_sha256": "86e00548c724db4fd1d6c21eae4a73799e6f5fe95c63e85b129eeb989a2a7b9b",
           "canonical_answer": "Were the central bank to raise",
           "accepted_answers": [
@@ -295,6 +311,7 @@
           "grammar_tag": "c2_mandative_subjunctive_be",
           "explanation_es": "Tras 'imperative / essential / insist / demand that', el inglés culto usa forma base invariable: 'be granted' (no 'is granted').",
           "tts_text": "It is imperative that the independent counsel be granted full access to all board minutes.",
+          "sentence_es": "Es imperativo que se otorgue al asesor legal independiente acceso total a todas las actas del directorio.",
           "tts_sha256": "1b234654657df1c9b885afb721b64d59c1f059e1e0a736bc794816526e490e4f",
           "canonical_answer": "be granted",
           "accepted_answers": [
@@ -321,6 +338,7 @@
           "grammar_tag": "c2_inverted_third_conditional_negative",
           "explanation_es": "En condicionales invertidos nunca uses contracción 'Hadn't we': escribe siempre 'Had + sujeto + not + participio'.",
           "tts_text": "Had we not automated failover in June, yesterday's fiber cut would've caused downtime.",
+          "sentence_es": "De no haber automatizado la conmutación por error en junio, el corte de fibra de ayer habría provocado tiempo de inactividad.",
           "tts_sha256": "4722004a34b56dd6723b646d8231d331b2dbad552f4f278736ec1990db3306e2",
           "canonical_answer": "Had",
           "accepted_answers": [
@@ -343,6 +361,7 @@
           "grammar_tag": "c2_inverted_first_conditional_should",
           "explanation_es": "'Should you require...' es el estándar dorado de cortesía ejecutiva y diplomática escrita.",
           "tts_text": "Should you need any further clarification, please contact my office.",
+          "sentence_es": "En caso de que necesite cualquier aclaración adicional, por favor póngase en contacto con mi oficina.",
           "tts_sha256": "5306c5600cf67f235f83811b644cfc92a23486612069cac13c6895ff85f7f3bf",
           "canonical_answer": "Should you need any further clarification, please contact my office.",
           "accepted_answers": [
@@ -365,6 +384,7 @@
           "grammar_tag": "c2_stipulate_that_subjunctive",
           "explanation_es": "'Stipulate that [sujeto] [base verb]' fija obligaciones contractuales sin ambigüedad modal.",
           "tts_text": "Audit committee rules stipulate that any related-party transaction be reviewed quarterly.",
+          "sentence_es": "El reglamento del comité de auditoría estipula que toda operación con partes vinculadas sea revisada trimestralmente.",
           "tts_sha256": "a02c5e2d1638ab4ca60d33805dc1e1a3c371aa1b93cbb99a080278ae403e1c8b",
           "canonical_answer": "that",
           "accepted_answers": [
@@ -391,6 +411,7 @@
           "grammar_tag": "c2_recall_subjunctive_base_verb",
           "explanation_es": "Aunque el sujeto sea 'the director' (he), el subjuntivo exige 'recuse' sin '-s'.",
           "tts_text": "Ethics counsel recommended that the director recuse himself from the vote.",
+          "sentence_es": "El asesor de ética recomendó que el director se inhibiera de participar en la votación.",
           "tts_sha256": "29e3486b12f39493f54c69098296c44c26713931e66fcb0da174a3e9e4549951",
           "canonical_answer": "recuse",
           "accepted_answers": [
@@ -412,6 +433,7 @@
           "grammar_tag": "c2_recall_were_we_to",
           "explanation_es": "'Were we to delay' proyecta dominio absoluto de la sintaxis hipotética C2.",
           "tts_text": "Were we to delay the filing, we would forfeit our priority window.",
+          "sentence_es": "Si llegáramos a retrasar la presentación, perderíamos nuestra ventana de prioridad.",
           "tts_sha256": "c61b2d7f26663ab2d645818feff8d174126f58084b53158ba5baebb08018ad38",
           "canonical_answer": "Were we to",
           "accepted_answers": [
@@ -439,24 +461,28 @@
           "lexeme": "tantamount to",
           "meaning_es": "equivalente en la práctica a",
           "example_en": "Delaying security patches for months is tantamount to negligence.",
+          "example_es": "Retrasar los parches de seguridad durante meses equivale en la práctica a una negligencia.",
           "tts_sha256": "089eca8283979a1e49cdaf432a43b201fdebc74bbdddc961821f4b82822ce2d3"
         },
         {
           "lexeme": "predicated on",
           "meaning_es": "basado / sustentado en la premisa de",
           "example_en": "Our valuation model is predicated on 92% net retention.",
+          "example_es": "Nuestro modelo de valoración se sustenta en una retención neta del 92%.",
           "tts_sha256": "ccbe5829888e7795aae8c78de032914dac1984bb76c6ba7e18c328cd81ec286f"
         },
         {
           "lexeme": "ostensibly",
           "meaning_es": "aparentemente / según se alega (con matiz escéptico)",
           "example_en": "The fee was ostensibly introduced to cover compliance costs.",
+          "example_es": "La tarifa se introdujo supuestamente para cubrir costos de cumplimiento normativo.",
           "tts_sha256": "cf4799dce57a6cffd28e2d553db9f355dff53e0f7a352b84f4d7beda4311aa5b"
         },
         {
           "lexeme": "commensurate with",
           "meaning_es": "proporcional / acorde a",
           "example_en": "Compensation will be commensurate with global P&L scope.",
+          "example_es": "La remuneración será acorde al alcance global de pérdidas y ganancias.",
           "tts_sha256": "0c5ad1a75914e03c68113d903c8d0e904338b5864c045a25568996fc1145dd6d"
         }
       ],
@@ -480,6 +506,7 @@
           "grammar_tag": "c2_nuance_ostensibly",
           "explanation_es": "'Ostensibly' señala 'según la versión oficial (aunque dudamos que sea toda la verdad)'.\nAdemás recuerda que 'notoriously' es solo para fama negativa!",
           "tts_text": "The rival firm paused hiring, ostensibly to streamline workflows, though insiders cite cash burn.",
+          "sentence_es": "La firma rival pausó las contrataciones, supuestamente para optimizar los flujos de trabajo, aunque fuentes internas apuntan al consumo de caja.",
           "tts_sha256": "9c8836b162d712d19e31e9106c43971c41a2b4f7ee82e682e05b6f2ada1707ee",
           "canonical_answer": "ostensibly",
           "accepted_answers": [
@@ -506,6 +533,7 @@
           "grammar_tag": "c2_collocation_tantamount_to",
           "explanation_es": "'Tantamount to' va seguido de sustantivo o gerundio ('giving away'), jamás de infinitivo porque 'to' aquí es preposición.",
           "tts_text": "Granting an irrevocable sub-license without royalties is tantamount to giving away our core IP.",
+          "sentence_es": "Otorgar una sublicencia irrevocable sin regalías equivale en la práctica a regalar nuestra propiedad intelectual clave.",
           "tts_sha256": "3c50b5256ccf7a45ba0afff7bd057715eaeb973d02e50aad3c99d635974bf144",
           "canonical_answer": "tantamount to",
           "accepted_answers": [
@@ -532,6 +560,7 @@
           "grammar_tag": "c2_preposition_predicated_on",
           "explanation_es": "'Be predicated on / upon' expresa que si esa premisa base cae, toda la estrategia cambia.",
           "tts_text": "The entire expansion thesis is predicated on securing local banking licenses by Q3.",
+          "sentence_es": "Toda la tesis de expansión se sustenta en obtener licencias bancarias locales para el tercer trimestre.",
           "tts_sha256": "654b96ca678a93ba9bd48142b9cbe80e026bdf1dff2fcdd01bd43f28500f0083",
           "canonical_answer": "on",
           "accepted_answers": [
@@ -554,6 +583,7 @@
           "grammar_tag": "c2_formal_commensurate_with",
           "explanation_es": "'Commensurate with' ('proporcional / acorde a') es lenguaje estándar en contratos ejecutivos y finanzas.",
           "tts_text": "The penalty cap should be commensurate with the annual contract value.",
+          "sentence_es": "El tope de penalización debería ser proporcional al valor anual del contrato.",
           "tts_sha256": "387df0d5e426d1c70258836b244d99d986549cec0dfbdba75e52e226a50db0ea",
           "canonical_answer": "The penalty cap should be commensurate with the annual contract value.",
           "accepted_answers": [
@@ -575,6 +605,7 @@
           "grammar_tag": "c2_concise_deduction_hence",
           "explanation_es": "'Hence,' introduce una deducción lógica directa con la máxima economía posible.",
           "tts_text": "Projected margin expansion is predicated on cloud unit-cost reductions; hence, engineering efficiency directly governs our EBITDA target.",
+          "sentence_es": "La expansión proyectada del margen se sustenta en reducciones del costo unitario en la nube; por ende, la eficiencia de ingeniería rige directamente nuestro objetivo de EBITDA.",
           "tts_sha256": "69b4af1f73d325399183c4b8cf61a0f8dc40db6636a146fc31cc1c738063b65f",
           "canonical_answer": "hence,",
           "accepted_answers": [
@@ -601,6 +632,7 @@
           "grammar_tag": "c2_recall_tantamount",
           "explanation_es": "Fíjate en el gerundio detrás de la preposición: 'tantamount to inviting'.",
           "tts_text": "Ignoring customer latency complaints is tantamount to inviting churn.",
+          "sentence_es": "Ignorar las quejas de los clientes por la latencia equivale en la práctica a fomentar la cancelación.",
           "tts_sha256": "1a11d6e8c4efab3fcc8e3d67f22db3b50b153744f6f85e619aca35055d08d966",
           "canonical_answer": "tantamount",
           "accepted_answers": [
@@ -622,6 +654,7 @@
           "grammar_tag": "c2_recall_predicated",
           "explanation_es": "'Predicated on' reemplaza con precisión quirúrgica a 'based on the assumption of'.",
           "tts_text": "Success in enterprise SaaS is predicated on relentless post-sale reliability.",
+          "sentence_es": "El éxito en el SaaS corporativo se sustenta en una fiabilidad posventa inquebrantable.",
           "tts_sha256": "b65ee1b33f81e408dcdc8551cfee06d48ccffacae594c597b0256da35997da3c",
           "canonical_answer": "predicated",
           "accepted_answers": [
@@ -649,24 +682,28 @@
           "lexeme": "insofar as",
           "meaning_es": "en la medida en que / siempre que",
           "example_en": "The partnership makes sense insofar as data ownership stays with us.",
+          "example_es": "La alianza tiene sentido en la medida en que la titularidad de los datos permanezca en nuestras manos.",
           "tts_sha256": "856b50d1185616b7d09eea159dd0cd71f0760a1e162788722bc0f292062bc0ed"
         },
         {
           "lexeme": "notwithstanding",
           "meaning_es": "no obstante / a pesar de (preposición o posposición)",
           "example_en": "Short-term volatility notwithstanding, long-term fundamentals remain intact.",
+          "example_es": "Pese a la volatilidad a corto plazo, los fundamentos a largo plazo permanecen intactos.",
           "tts_sha256": "bac51dad3544159cbc16ec25e42737b64cca722d8ba0b4d1bebf968499822f1e"
         },
         {
           "lexeme": "thereby",
           "meaning_es": "con ello / logrando así (+ -ing)",
           "example_en": "We cached TTS via SHA-256, thereby eliminating redundant synthesis.",
+          "example_es": "Almacenamos en caché el audio TTS mediante SHA-256, eliminando con ello la síntesis redundante.",
           "tts_sha256": "2f8520cc17547ee368fffd9cdf4a7e34c8605530ce19de7a3d78cbb7de209a2a"
         },
         {
           "lexeme": "vis-à-vis",
           "meaning_es": "frente a / en comparación con",
           "example_en": "Our CAC payback improved markedly vis-à-vis legacy competitors.",
+          "example_es": "Nuestro periodo de recuperación del CAC mejoró notablemente frente a los competidores tradicionales.",
           "tts_sha256": "ee5165c20eee2f96240332c14d041f223c3ca97c27221b38bc69d13b71f240c6"
         }
       ],
@@ -690,6 +727,7 @@
           "grammar_tag": "c2_scope_delimiter_insofar_as",
           "explanation_es": "'Insofar as' ('en la exacta medida en que') traza fronteras precisas de delegación y responsabilidad.",
           "tts_text": "We support delegating regional pricing, insofar as minimum gross-margin thresholds remain centrally enforced.",
+          "sentence_es": "Respaldamos delegar la fijación regional de precios, en la medida en que los umbrales mínimos de margen bruto se sigan aplicando de forma centralizada.",
           "tts_sha256": "37ff222233987abd19339fd024f99df1a8ca01a1d786461753c15be940b0049d",
           "canonical_answer": "insofar as",
           "accepted_answers": [
@@ -716,6 +754,7 @@
           "grammar_tag": "c2_result_participle_thereby",
           "explanation_es": "Tras coma, 'thereby' funciona como adverbio dentro de una cláusula participial de resultado: exige verbo en '-ing' ('slashing').",
           "tts_text": "We consolidated four regional ledgers into PostgreSQL, thereby slashing reconciliation time by 80%.",
+          "sentence_es": "Consolidamos cuatro libros contables regionales en PostgreSQL, reduciendo con ello el tiempo de conciliación en un 80%.",
           "tts_sha256": "4a79698167df916e473bea9feca026dd31271c201160362f12c30219660dc957",
           "canonical_answer": "slashing",
           "accepted_answers": [
@@ -742,6 +781,7 @@
           "grammar_tag": "c2_postposed_notwithstanding",
           "explanation_es": "Colocar 'notwithstanding' justo detrás del sustantivo ('Macroeconomic headwinds notwithstanding,') es un sello clásico de prosa C2.",
           "tts_text": "Macroeconomic headwinds notwithstanding, enterprise net retention reached an all-time high.",
+          "sentence_es": "Pese a los vientos macroeconómicos en contra, la retención neta corporativa alcanzó un máximo histórico.",
           "tts_sha256": "61b899795af09fa908410b1e3b2e608cdf1399721508354094c65584f2e6fbfc",
           "canonical_answer": "notwithstanding",
           "accepted_answers": [
@@ -764,6 +804,7 @@
           "grammar_tag": "c2_condense_with_thereby",
           "explanation_es": "Cambiar 'and by doing that it insulated' por ', thereby insulating' aporta fluidez ejecutiva instantánea.",
           "tts_text": "The company prepaid its floating-rate debt, thereby insulating cash flow from rate hikes.",
+          "sentence_es": "La compañía prepagó su deuda a tasa variable, blindando así el flujo de caja frente a las subidas de tasas.",
           "tts_sha256": "5436ea4a0342028d1c4988f0e487b5cf4eac225ebb2a0228d652a8925b57b22d",
           "canonical_answer": "The company prepaid its floating-rate debt, thereby insulating cash flow from rate hikes.",
           "accepted_answers": [
@@ -785,6 +826,7 @@
           "grammar_tag": "c2_comparative_preposition_vis_a_vis",
           "explanation_es": "'Vis-à-vis' (pronunciado /ˌviːzəˈviː/) reemplaza calcos imposibles como 'front to' al comparar posiciones.",
           "tts_text": "Our margin profile remains resilient vis-à-vis capital-intensive incumbents.",
+          "sentence_es": "Nuestro perfil de márgenes se mantiene resiliente frente a los actores tradicionales intensivos en capital.",
           "tts_sha256": "c9044bcc218d469410ce452e3ad24e8a6feb67cc5def7ee260e2aa847a28e06f",
           "canonical_answer": "vis-à-vis",
           "accepted_answers": [
@@ -811,6 +853,7 @@
           "grammar_tag": "c2_recall_insofar_as",
           "explanation_es": "En inglés moderno se escribe preferentemente unido: 'insofar as'.",
           "tts_text": "The indemnity is acceptable insofar as liability stays capped at twelve months of fees.",
+          "sentence_es": "La cláusula de indemnidad es aceptable en la medida en que la responsabilidad quede limitada a doce meses de honorarios.",
           "tts_sha256": "dab47f2b4e5134d6d84e8dbc30234b25207c1f29eae9a496f755fd839d86793d",
           "canonical_answer": "insofar as",
           "accepted_answers": [
@@ -832,6 +875,7 @@
           "grammar_tag": "c2_recall_thereby",
           "explanation_es": "'Thereby + -ing' o 'thus + -ing' cierran explicaciones de arquitectura y finanzas con nitidez total.",
           "tts_text": "Tokens stay strictly server-side, thereby eliminating browser credential leakage.",
+          "sentence_es": "Los tokens permanecen estrictamente del lado del servidor, eliminando con ello la filtración de credenciales en el navegador.",
           "tts_sha256": "9a96ac96cad932903e914d516becaffa567f299d6453686af3ca39cb58eec636",
           "canonical_answer": "thereby",
           "accepted_answers": [
@@ -860,24 +904,28 @@
           "lexeme": "move the goalposts",
           "meaning_es": "cambiar las reglas/criterios a mitad del juego",
           "example_en": "Every time we hit their KPI, procurement moves the goalposts.",
+          "example_es": "Cada vez que alcanzamos su KPI, el área de compras nos cambia las reglas del juego.",
           "tts_sha256": "6fca5b0b547ae7262b293ba3d6c0197e4a59350a6aded183e828829db0f77fee"
         },
         {
           "lexeme": "kick the can down the road",
           "meaning_es": "patear el problema hacia adelante sin resolverlo",
           "example_en": "Patching legacy servers again is just kicking the can down the road.",
+          "example_es": "Volver a parchar servidores heredados es simplemente patear el problema hacia adelante.",
           "tts_sha256": "257d82b3033cd92543e23a4e02ab880d1278689513018bf3dfe50726738ed8e3"
         },
         {
           "lexeme": "by no stretch",
           "meaning_es": "de ninguna manera / ni por asomo",
           "example_en": "This quarter was solid, though by no stretch effortless.",
+          "example_es": "Este trimestre fue sólido, aunque ni por asomo sencillo.",
           "tts_sha256": "2bc3486dfbd5f7f0513e80d0fe228062b4c3a3b0aa9bb4c3fa8d74e1b9d72e56"
         },
         {
           "lexeme": "a foregone conclusion",
           "meaning_es": "un resultado cantado / inevitable de antemano",
           "example_en": "Regulatory approval is far from a foregone conclusion.",
+          "example_es": "La aprobación regulatoria dista mucho de ser un resultado cantado.",
           "tts_sha256": "7ec83af64b02ed9e702cbcb6c3a37ba8de8bac8f6736f27c7087831cbaee96ba"
         }
       ],
@@ -901,6 +949,7 @@
           "grammar_tag": "c2_idiom_kick_the_can",
           "explanation_es": "'Kick the can down the road' describe exactamente postergar un problema difícil para que estalle más adelante.",
           "tts_text": "Extending the temporary waiver again is merely kicking the can down the road.",
+          "sentence_es": "Prorrogar de nuevo la exención temporal no es más que patear el problema hacia adelante.",
           "tts_sha256": "c47cd0d84a0f44a661e392a1e0e3481af27c8eda93033ab5704dd7acf920f13d",
           "canonical_answer": "can",
           "accepted_answers": [
@@ -922,6 +971,7 @@
           "grammar_tag": "c2_idiom_move_the_goalposts",
           "explanation_es": "'Move the goalposts' expresa con precisión cuando alguien altera unilateralmente los criterios ya pactados.",
           "tts_text": "We met every security benchmark they set in May, and now they're moving the goalposts.",
+          "sentence_es": "Cumplimos cada criterio de seguridad que fijaron en mayo y ahora nos están cambiando las reglas del juego.",
           "tts_sha256": "4f7eab055815c05429db1f35a705ca6a2eb6b9b929f283677797b42ea0fbb982",
           "canonical_answer": "moving the goalposts",
           "accepted_answers": [
@@ -948,6 +998,7 @@
           "grammar_tag": "c2_collocation_foregone_conclusion",
           "explanation_es": "'A foregone conclusion' es un desenlace que se da por descontado; 'far from a foregone conclusion' pide cautela máxima.",
           "tts_text": "Winning the renewal is far from a foregone conclusion.",
+          "sentence_es": "Conseguir la renovación dista mucho de ser un resultado cantado.",
           "tts_sha256": "be2a6baafd8ebe21e4b0fcf5e524f7169ccb20b14036d7e29bc9f4da273d550a",
           "canonical_answer": "foregone",
           "accepted_answers": [
@@ -969,6 +1020,7 @@
           "grammar_tag": "c2_emphasis_by_no_stretch",
           "explanation_es": "'By no stretch (of the imagination)' niega con enorme fuerza estilística sin recurrir a adverbios infantiles.",
           "tts_text": "Achieving profitability in twelve months is by no stretch easy.",
+          "sentence_es": "Alcanzar la rentabilidad en doce meses no es, ni por asomo, sencillo.",
           "tts_sha256": "229141b935af47bcec53ca14b1dc377dc3ea43749f40ab96e67ff87adbe815ac",
           "canonical_answer": "Achieving profitability in twelve months is by no stretch easy.",
           "accepted_answers": [
@@ -991,6 +1043,7 @@
           "grammar_tag": "c2_adversative_yet",
           "explanation_es": "'Yet' tras coma es más incisivo y literario que 'but' en registros C1/C2.",
           "tts_text": "Our pilot metrics put us in pole position, yet signing the global rollout is by no means a foregone conclusion.",
+          "sentence_es": "Las métricas de nuestro piloto nos sitúan en primera posición; sin embargo, cerrar el despliegue global no es en absoluto un resultado cantado.",
           "tts_sha256": "5e7c8ae70ba2857cf1ee9efe55c33f2e05b6c7ed4692108f574100202253b580",
           "canonical_answer": "yet",
           "accepted_answers": [
@@ -1017,6 +1070,7 @@
           "grammar_tag": "c2_recall_goalposts",
           "explanation_es": "Se escribe junto y en plural: 'goalposts'.",
           "tts_text": "Clear acceptance criteria prevent stakeholders from moving the goalposts mid-sprint.",
+          "sentence_es": "Unos criterios de aceptación claros evitan que los interesados cambien las reglas a mitad del sprint.",
           "tts_sha256": "2df5bb11db7f1b881d293ee4880829fcd575e92dcb91493c9f587033018ee31d",
           "canonical_answer": "goalposts",
           "accepted_answers": [
@@ -1038,6 +1092,7 @@
           "grammar_tag": "c2_recall_foregone",
           "explanation_es": "Ortografía exacta con 'e' intermedia: 'foregone'.",
           "tts_text": "Antitrust clearance in Brussels is never a foregone conclusion.",
+          "sentence_es": "La autorización antimonopolio en Bruselas nunca es un resultado cantado.",
           "tts_sha256": "29eb7b0453be816274641a0555d5013e6de6d81d9af11a280eb881ad8bf5ffe4",
           "canonical_answer": "foregone",
           "accepted_answers": [
@@ -1065,24 +1120,28 @@
           "lexeme": "out of an abundance of caution",
           "meaning_es": "por extrema precaución",
           "example_en": "Out of an abundance of caution, we rotated all signing keys.",
+          "example_es": "Por extrema precaución, rotamos todas las claves de firma.",
           "tts_sha256": "fa95ecbde87af22265dc88456e21295564e059e33bc10b92ae56e9af221b562b"
         },
         {
           "lexeme": "regretfully decline",
           "meaning_es": "declinar respetuosamente",
           "example_en": "After thorough deliberation, we must regretfully decline the exclusivity terms.",
+          "example_es": "Tras una exhaustiva deliberación, lamentablemente debemos declinar las condiciones de exclusividad.",
           "tts_sha256": "82a9ae66ba104d55b5ed30e5e4cf0929a52568a346da7d060f6b597d64db0e33"
         },
         {
           "lexeme": "stand behind",
           "meaning_es": "respaldar íntegramente",
           "example_en": "We stand behind our SLA commitments and have issued full credits.",
+          "example_es": "Respaldamos íntegramente nuestros compromisos de nivel de servicio y hemos emitido los créditos completos.",
           "tts_sha256": "349076934beb09e9c33e7888eedcaba9dd0ab06a11fab39659fb438e2fb41af0"
         },
         {
           "lexeme": "untenable",
           "meaning_es": "insostenible en la práctica",
           "example_en": "Subsidizing negative-margin custom builds has become untenable.",
+          "example_es": "Subvencionar desarrollos a medida con margen negativo se ha vuelto insostenible.",
           "tts_sha256": "7e3be866f004ed8743ac89733afcff952a7b473052fea1f1536eeeb997c88f1e"
         }
       ],
@@ -1106,6 +1165,7 @@
           "grammar_tag": "c2_crisis_phrase_abundance_of_caution",
           "explanation_es": "Fórmula estándar de comunicación institucional C2 para transmitir rigor preventivo y control.",
           "tts_text": "Out of an abundance of caution, we temporarily isolated the affected node while verifying checksums.",
+          "sentence_es": "Por extrema precaución, aislamos temporalmente el nodo afectado mientras verificábamos las sumas de comprobación.",
           "tts_sha256": "d09e46ac336513e63928621a26da3cb27e578d6baa28c88361c584d359de0716",
           "canonical_answer": "Out of an abundance of caution",
           "accepted_answers": [
@@ -1132,6 +1192,7 @@
           "grammar_tag": "c2_lexical_untenable",
           "explanation_es": "'Untenable' es el término culto exacto para posiciones, acuerdos o costos que ya no pueden defenderse ni mantenerse.",
           "tts_text": "Maintaining bespoke on-premise forks for each client proved operationally untenable.",
+          "sentence_es": "Mantener bifurcaciones locales a medida para cada cliente resultó operativamente insostenible.",
           "tts_sha256": "5a9f7d79706db9ceed2005bda334e897fb89ef7ea4f01a4c18bb922b7f5a8029",
           "canonical_answer": "untenable",
           "accepted_answers": [
@@ -1158,6 +1219,7 @@
           "grammar_tag": "c2_commitment_stand_behind",
           "explanation_es": "'Stand behind' (reforzado opcionalmente con 'squarely' o 'firmly') proyecta responsabilidad sin excusas.",
           "tts_text": "We stand squarely behind our platform and every customer who relies on it.",
+          "sentence_es": "Respaldamos con total firmeza nuestra plataforma y a cada cliente que confía en ella.",
           "tts_sha256": "4e37e2d660af8788f9f68db21913b1bc5d316eac91f13bf753f60fb4b96831e9",
           "canonical_answer": "stand",
           "accepted_answers": [
@@ -1179,6 +1241,7 @@
           "grammar_tag": "c2_institutional_declination",
           "explanation_es": "Demostrar proceso ('Following careful deliberation') antes de 'respectfully/regretfully decline' preserva puentes futuros.",
           "tts_text": "Following careful deliberation by the board, we must respectfully decline the acquisition proposal.",
+          "sentence_es": "Tras una cuidadosa deliberación del directorio, debemos declinar respetuosamente la propuesta de adquisición.",
           "tts_sha256": "ab8cc5a124ef9071c2f754753acf27bee99d01b330243ad1b2697377df58ebee",
           "canonical_answer": "Following careful deliberation by the board, we must respectfully decline the acquisition proposal.",
           "accepted_answers": [
@@ -1201,6 +1264,7 @@
           "grammar_tag": "c2_crisis_reassurance_nevertheless",
           "explanation_es": "Confirmar cero impacto y aun así añadir '; nevertheless, we have hardened...' construye máxima credibilidad.",
           "tts_text": "No customer records were accessed; nevertheless, we have hardened token validation across all edge gateways.",
+          "sentence_es": "No se accedió a ningún registro de clientes; no obstante, hemos reforzado la validación de tokens en todas las pasarelas perimetrales.",
           "tts_sha256": "bc79e65c7c89362b41d00b44ca48938f4b2fcabe474c50fbe61dfa279b2633b8",
           "canonical_answer": "nevertheless,",
           "accepted_answers": [
@@ -1227,6 +1291,7 @@
           "grammar_tag": "c2_recall_untenable",
           "explanation_es": "'Commercially untenable' zanja negociaciones leoninas sin levantar la voz.",
           "tts_text": "Accepting uncapped consequential damages is commercially untenable.",
+          "sentence_es": "Aceptar daños indirectos sin límite resulta comercialmente insostenible.",
           "tts_sha256": "ed9c1a10a87c24f0be74d37af5af542c26bf4034719f735b2aa8306eac00f59a",
           "canonical_answer": "untenable",
           "accepted_answers": [
@@ -1248,6 +1313,7 @@
           "grammar_tag": "c2_recall_abundance_of_caution",
           "explanation_es": "'Out of an abundance of caution' cierra con maestría toda la escalera curricular A1 -> C2.",
           "tts_text": "Out of an abundance of caution, we invalidated all active sessions issued before noon.",
+          "sentence_es": "Por extrema precaución, invalidamos todas las sesiones activas emitidas antes del mediodía.",
           "tts_sha256": "3e0f4cff5a9a67b4cc2258bef98c4ec6492f4ea86d17cf11a3da244ba746d337",
           "canonical_answer": "abundance",
           "accepted_answers": [

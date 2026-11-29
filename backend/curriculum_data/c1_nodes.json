@@ -15,24 +15,28 @@
           "lexeme": "see the merit in",
           "meaning_es": "reconocer el valor de una idea",
           "example_en": "While I see the merit in moving fast, compliance comes first.",
+          "example_es": "Aunque reconozco el valor de avanzar rápido, el cumplimiento normativo es lo primero.",
           "tts_sha256": "c33a07e71f042890a6562a04e68055ba9517368ad845584fbf22ad313552fef8"
         },
         {
           "lexeme": "have reservations about",
           "meaning_es": "tener reparos / reservas frente a",
           "example_en": "We have strong reservations about single-sourcing this chip.",
+          "example_es": "Tenemos serias reservas frente a depender de un único proveedor para este chip.",
           "tts_sha256": "8bbf08309b5a6f74e0c9a878b8b752a9065f2d55e3cccd39c30f90384094b3ec"
         },
         {
           "lexeme": "a more viable path",
           "meaning_es": "una vía más factible",
           "example_en": "A more viable path would be a phased regional rollout.",
+          "example_es": "Una vía más factible sería un despliegue regional escalonado.",
           "tts_sha256": "9e5352f40bdacd495a17326275b18ed3af114a7718f4131993bc51787175d672"
         },
         {
           "lexeme": "push back on",
           "meaning_es": "objetar / frenar con criterio",
           "example_en": "Don't hesitate to push back on unrealistic assumptions.",
+          "example_es": "No dudes en objetar con criterio los supuestos poco realistas.",
           "tts_sha256": "57a7edec041eb9ac69b59cd02239991a72532d120e7913d6a1c6ff1b7c74d2ff"
         }
       ],
@@ -56,6 +60,7 @@
           "grammar_tag": "c1_diplomatic_concession_opener",
           "explanation_es": "'While I see the merit in + -ing' valida la intención ejecutiva antes de desmontar el riesgo con datos.",
           "tts_text": "While I see the merit in accelerating the launch, skipping stress tests exposes us to severe reputational risk.",
+          "sentence_es": "Aunque reconozco el valor de acelerar el lanzamiento, omitir las pruebas de carga nos expone a un grave riesgo reputacional.",
           "tts_sha256": "e93b055383a0512249b99811abd80cf6b34371e2e443ba66b2a01c0a18d07029",
           "canonical_answer": "While I see the merit in",
           "accepted_answers": [
@@ -82,6 +87,7 @@
           "grammar_tag": "c1_hedging_reservations",
           "explanation_es": "'Have reservations about' comunica oposición meditada y profesional en lugar de rechazo impulsivo.",
           "tts_text": "Frankly, I have serious reservations about locking ourselves into a five-year exclusivity clause.",
+          "sentence_es": "Francamente, tengo serias reservas respecto a atarnos a una cláusula de exclusividad de cinco años.",
           "tts_sha256": "2e15739a79a6edad3aa9058bc869774d0511b22609ba7e6291358082d56e0f23",
           "canonical_answer": "reservations",
           "accepted_answers": [
@@ -104,6 +110,7 @@
           "grammar_tag": "c1_strategic_hedging_modals",
           "explanation_es": "Despersonaliza ('Our/The forecast' en vez de 'Your') y atenúa con 'may be somewhat' respaldado por evidencia ('given...').",
           "tts_text": "Our Q1 forecast may be somewhat optimistic given current conversion trends.",
+          "sentence_es": "Nuestra previsión para el primer trimestre puede resultar algo optimista dadas las tendencias actuales de conversión.",
           "tts_sha256": "692e0007d981013a46fe318f60b0e97c07fced96e7b954d258849d706de324f1",
           "canonical_answer": "Our Q1 forecast may be somewhat optimistic given current conversion trends.",
           "accepted_answers": [
@@ -126,6 +133,7 @@
           "grammar_tag": "c1_concise_pivot_that_said",
           "explanation_es": "'That said,' (versión más ágil y ejecutiva de 'having said that') gira de inmediato hacia la solución.",
           "tts_text": "Full localization by Monday isn't realistic; that said, shipping English and Spanish first would capture 85% of demand.",
+          "sentence_es": "La localización completa para el lunes no es realista; dicho esto, lanzar primero en inglés y español captaría el 85% de la demanda.",
           "tts_sha256": "e8f0604370c0fd8c61d16568d60e9dc3f780a03b05f27e641293887de56fea3a",
           "canonical_answer": "that said,",
           "accepted_answers": [
@@ -152,6 +160,7 @@
           "grammar_tag": "c1_constructive_redirection",
           "explanation_es": "'Rather than X, a more viable path would be Y' encuadra tu propuesta como pragmatismo superior.",
           "tts_text": "Rather than freezing hiring across the board, a more viable path would be prioritizing revenue-generating roles.",
+          "sentence_es": "En lugar de congelar las contrataciones de forma generalizada, una vía más factible sería priorizar los puestos que generan ingresos.",
           "tts_sha256": "6eed9f7c7afc875f0ae3445ea57e3125ccbb0cb8df6caad447240ac4f3518f81",
           "canonical_answer": "a more viable path would be",
           "accepted_answers": [
@@ -178,6 +187,7 @@
           "grammar_tag": "c1_recall_see_the_merit",
           "explanation_es": "'See the merit in' demuestra escucha ejecutiva activa antes de presentar un contraargumento.",
           "tts_text": "While I see the merit in consolidating vendors, switching now would stall Q4 delivery.",
+          "sentence_es": "Aunque veo el valor de consolidar proveedores, cambiar ahora frenaría las entregas del cuarto trimestre.",
           "tts_sha256": "ce48ec4990cc86885e6f23d147ffc66692f13396ea4980d3936cf1ccda2d8d99",
           "canonical_answer": "merit",
           "accepted_answers": [
@@ -200,6 +210,7 @@
           "grammar_tag": "c1_recall_viable_path",
           "explanation_es": "'Viable' y 'feasible' son los dos adjetivos estándar para evaluar factibilidad real de negocio.",
           "tts_text": "Given regulatory timelines, partnering with a local bank is a far more viable path.",
+          "sentence_es": "Dados los plazos regulatorios, asociarse con un banco local es una vía mucho más factible.",
           "tts_sha256": "1633e2fd993cfc93a4af298918840d7aba02e7cb51033c372d5db9c76503d591",
           "canonical_answer": "viable",
           "accepted_answers": [
@@ -228,24 +239,28 @@
           "lexeme": "Not only did ...",
           "meaning_es": "No solo (+ inversión)...",
           "example_en": "Not only did latency drop by half, but cloud spend fell 22%.",
+          "example_es": "No solo se redujo la latencia a la mitad, sino que el gasto en la nube cayó un 22%.",
           "tts_sha256": "aa70796f29d9a33a7033415185ea162c9d546d4c0286ab43dd9d14c835db79ae"
         },
         {
           "lexeme": "Rarely do we see",
           "meaning_es": "Rara vez vemos",
           "example_en": "Rarely do we see such rapid enterprise adoption in quarter one.",
+          "example_es": "Rara vez vemos una adopción corporativa tan rápida en el primer trimestre.",
           "tts_sha256": "c3970050e89cc7addbae7e3cfd9e0a2463db3a708a6d0df86988352ab1d849f3"
         },
         {
           "lexeme": "Under no circumstances should",
           "meaning_es": "Bajo ninguna circunstancia debe",
           "example_en": "Under no circumstances should raw API keys enter client code.",
+          "example_es": "Bajo ninguna circunstancia deben incluirse claves de API en bruto en el código del cliente.",
           "tts_sha256": "9d2dcb4acacf5915a88dda635a9bf0000ecfc0510ebf6e7f58b8043f24f08659"
         },
         {
           "lexeme": "Only after ... did",
           "meaning_es": "Solo después de ... (+ inversión)",
           "example_en": "Only after stress-testing did the bottleneck become obvious.",
+          "example_es": "Solo después de las pruebas de carga se hizo evidente el cuello de botella.",
           "tts_sha256": "956f8d2d8f228d92dde23eb17fbe1a572547002668bbd43466d91020a63bddc8"
         }
       ],
@@ -269,6 +284,7 @@
           "grammar_tag": "c1_inversion_not_only",
           "explanation_es": "Al iniciar con 'Not only', el inglés exige orden de pregunta: 'did + sujeto + verbo base' ('did we exceed').",
           "tts_text": "Not only did we exceed our Q4 target, but we also expanded gross margin by four points.",
+          "sentence_es": "No solo superamos nuestro objetivo del cuarto trimestre, sino que además ampliamos el margen bruto en cuatro puntos.",
           "tts_sha256": "7663fca725ee3e0c79226b8bd576e967ad2522d1270f82a636a7f1be6a29d34c",
           "canonical_answer": "did we exceed",
           "accepted_answers": [
@@ -295,6 +311,7 @@
           "grammar_tag": "c1_inversion_under_no_circumstances",
           "explanation_es": "Tras 'Under no circumstances', el modal 'should' se adelanta al sujeto: 'should contractors access'.",
           "tts_text": "Under no circumstances should contractors access production databases directly from a laptop.",
+          "sentence_es": "Bajo ninguna circunstancia deben los contratistas acceder a las bases de datos de producción directamente desde un portátil.",
           "tts_sha256": "83bca510891381c2c171d7c00bbcf6c0bb53e3b1c307563a1eb7c58e7d2d04ca",
           "canonical_answer": "should contractors access",
           "accepted_answers": [
@@ -321,6 +338,7 @@
           "grammar_tag": "c1_inversion_only_after",
           "explanation_es": "'Only after interviewing...' actúa como bloque inicial y dispara inversión ('did we uncover') en el verbo principal.",
           "tts_text": "Only after interviewing churned users did we uncover the pricing friction.",
+          "sentence_es": "Solo después de entrevistar a los usuarios que cancelaron descubrimos la fricción en los precios.",
           "tts_sha256": "6795c6a944db4d278a09ac5cecb0d4e1cf85528bf336ea583e42d50db931c625",
           "canonical_answer": "did",
           "accepted_answers": [
@@ -342,6 +360,7 @@
           "grammar_tag": "c1_rewrite_rarely_inversion",
           "explanation_es": "Al mover 'Rarely' al frente en Present Simple, inserta 'do/does' antes del sujeto: 'Rarely do we witness...'.",
           "tts_text": "Rarely do we witness a turnaround this decisive within a single fiscal year.",
+          "sentence_es": "Rara vez presenciamos una recuperación tan contundente dentro de un solo ejercicio fiscal.",
           "tts_sha256": "e9e2d8c3b44a0491cef90e33629dd796dca1b1c5ef34803c25ec6d9b67af6d32",
           "canonical_answer": "Rarely do we witness a turnaround this decisive within a single fiscal year.",
           "accepted_answers": [
@@ -363,6 +382,7 @@
           "grammar_tag": "c1_correlative_not_only_but",
           "explanation_es": "La pareja correlativa canónica es 'Not only ..., but (sujeto + aux) also ...'.",
           "tts_text": "Not only has automation shortened onboarding from days to minutes, but it has eliminated manual data-entry errors.",
+          "sentence_es": "No solo ha reducido la automatización el tiempo de incorporación de días a minutos, sino que ha eliminado los errores de carga manual de datos.",
           "tts_sha256": "4c3d8c7128021c1209737d5cebae3731bea12e965fdef107cb73e2f4f4a631b1",
           "canonical_answer": "but",
           "accepted_answers": [
@@ -389,6 +409,7 @@
           "grammar_tag": "c1_recall_not_only_did_subject",
           "explanation_es": "Recuerda dejar el verbo principal ('deliver') en forma base porque 'did' ya absorbe el pasado.",
           "tts_text": "Not only did the team deliver on schedule, but they came in under budget.",
+          "sentence_es": "No solo entregó el equipo a tiempo, sino que se mantuvo por debajo del presupuesto.",
           "tts_sha256": "60901ea2793c572016e0f5031764e191ec20892051f7f9ca13dccf4afe8ad573",
           "canonical_answer": "did the team",
           "accepted_answers": [
@@ -410,6 +431,7 @@
           "grammar_tag": "c1_recall_under_no_circumstances",
           "explanation_es": "En inglés esta expresión fija va siempre en plural: 'Under no circumstances' (jamás en singular).",
           "tts_text": "Under no circumstances will customer PII be used to train external models.",
+          "sentence_es": "Bajo ninguna circunstancia se utilizarán datos personales de clientes para entrenar modelos externos.",
           "tts_sha256": "73846584fe8ca97c1b7221ffa37b89561cc826bef9b665ddc980d51cb555719d",
           "canonical_answer": "circumstances",
           "accepted_answers": [
@@ -437,24 +459,28 @@
           "lexeme": "spearhead an initiative",
           "meaning_es": "encabezar / liderar en punta una iniciativa",
           "example_en": "Clara will spearhead our expansion into the DACH market.",
+          "example_es": "Clara encabezará nuestra expansión hacia el mercado DACH.",
           "tts_sha256": "8eddf464cf31f131b07bf73ca045d911a721bb5d583109b221d42ef7e1872f55"
         },
         {
           "lexeme": "strike a balance",
           "meaning_es": "lograr un equilibrio preciso",
           "example_en": "We must strike a balance between governance and velocity.",
+          "example_es": "Debemos lograr un equilibrio preciso entre la gobernanza y la velocidad.",
           "tts_sha256": "c58506f089e2d8da68bb26eee1e4d2110d07595811aec53c7da540c5721ceebb"
         },
         {
           "lexeme": "mitigate exposure",
           "meaning_es": "mitigar exposición al riesgo",
           "example_en": "Currency hedging helped us mitigate FX exposure.",
+          "example_es": "La cobertura cambiaria nos ayudó a mitigar la exposición al riesgo de divisas.",
           "tts_sha256": "8bd00ca58aa272b9cb5ed2c86cae3f05c232957925ab84dbbb8c9fc144dcaf4e"
         },
         {
           "lexeme": "gain traction",
           "meaning_es": "cobrar impulso / adopción real",
           "example_en": "The enterprise tier is gaining strong traction in healthcare.",
+          "example_es": "El plan corporativo está cobrando un fuerte impulso en el sector salud.",
           "tts_sha256": "6a2460a99eaf0b7f9e2b342871687b9bc2ade59946672cfc3ffee1234ce961dc"
         }
       ],
@@ -478,6 +504,7 @@
           "grammar_tag": "c1_collocation_strike_a_balance",
           "explanation_es": "La colocación nativa fija es 'strike a balance between A and B'.",
           "tts_text": "Every scaling company has to strike a balance between speed and reliability.",
+          "sentence_es": "Toda empresa en crecimiento tiene que lograr un equilibrio entre velocidad y fiabilidad.",
           "tts_sha256": "caaa9b1e95c70eb56f5a4aafe0a1cd7ee6837a348eed426553f3793db82a7cce",
           "canonical_answer": "strike",
           "accepted_answers": [
@@ -504,6 +531,7 @@
           "grammar_tag": "c1_verb_spearhead_initiative",
           "explanation_es": "'Spearhead' transmite liderazgo proactivo abriendo camino en proyectos estratégicos nuevos.",
           "tts_text": "Mateo has been tapped to spearhead our cross-border payments initiative.",
+          "sentence_es": "Mateo ha sido elegido para encabezar nuestra iniciativa de pagos transfronterizos.",
           "tts_sha256": "957bde677e4e1b51e975bfb9e9e5ae4aa5dbcb7333c4552ed3980f0295c7bfb4",
           "canonical_answer": "spearhead",
           "accepted_answers": [
@@ -526,6 +554,7 @@
           "grammar_tag": "c1_collocation_gain_traction",
           "explanation_es": "'Gain traction' ('cobrar tracción / adopción comprobable') reemplaza calcos como 'take impulse'.",
           "tts_text": "After a quiet first month, our self-hosted edition is really gaining traction with banks.",
+          "sentence_es": "Tras un primer mes tranquilo, nuestra edición autohospedada realmente está ganando tracción entre los bancos.",
           "tts_sha256": "e33e956e6b3270ad09fda4214d0b020502bece0d8068648640168f0abc0f912a",
           "canonical_answer": "gaining traction",
           "accepted_answers": [
@@ -552,6 +581,7 @@
           "grammar_tag": "c1_upgrade_reduce_to_mitigate",
           "explanation_es": "'Mitigate risk / exposure' es el registro exacto esperado en reportes financieros y de operaciones.",
           "tts_text": "Diversifying suppliers helps us mitigate supply-chain exposure.",
+          "sentence_es": "Diversificar los proveedores nos ayuda a mitigar la exposición en la cadena de suministro.",
           "tts_sha256": "d94be926165acf0b8856438cba02953e7207cb3452cb050a8bf56d614b435baa",
           "canonical_answer": "Diversifying suppliers helps us mitigate supply-chain exposure.",
           "accepted_answers": [
@@ -574,6 +604,7 @@
           "grammar_tag": "c1_connector_accordingly",
           "explanation_es": "'Accordingly,' ('en consonancia / por consiguiente') vincula evidencia de negocio con una acción proporcional.",
           "tts_text": "The vertical SaaS offering is gaining unmistakable traction; accordingly, we plan to double its engineering allocation in Q2.",
+          "sentence_es": "La oferta de SaaS vertical está ganando una tracción innegable; en consonancia, planeamos duplicar su asignación de ingeniería en el segundo trimestre.",
           "tts_sha256": "ce120468e221339e9f5dc1f840d8bea27e9839f5ff3d191c92106b6a0fd90eb6",
           "canonical_answer": "accordingly,",
           "accepted_answers": [
@@ -600,6 +631,7 @@
           "grammar_tag": "c1_recall_traction",
           "explanation_es": "Tanto 'gain traction' como 'gain momentum' son pilares del inglés ejecutivo moderno.",
           "tts_text": "Once two flagship hospitals signed on, the platform quickly gained traction.",
+          "sentence_es": "Una vez que se sumaron dos hospitales de referencia, la plataforma cobró impulso rápidamente.",
           "tts_sha256": "ecc40dc303f2d26511807a838882eca303cbc59f553adea854e05ebe9e4bf3ca",
           "canonical_answer": "traction",
           "accepted_answers": [
@@ -622,6 +654,7 @@
           "grammar_tag": "c1_recall_strike_balance",
           "explanation_es": "Pasado: 'struck a balance'; presente/infinitivo: 'strike a balance'.",
           "tts_text": "Regulators are trying to strike a balance between consumer privacy and open banking.",
+          "sentence_es": "Los reguladores intentan lograr un equilibrio entre la privacidad del consumidor y la banca abierta.",
           "tts_sha256": "962e7f042217f845dc689341aa546a857be93d54574ed3cc31643292bec0f49b",
           "canonical_answer": "strike",
           "accepted_answers": [
@@ -649,24 +682,28 @@
           "lexeme": "ambitious timeline",
           "meaning_es": "cronograma arriesgado (subtexto cortés)",
           "example_en": "Shipping all three modules by June is certainly an ambitious timeline.",
+          "example_es": "Entregar los tres módulos para junio es sin duda un cronograma ambicioso.",
           "tts_sha256": "c2288bde98d4bb7aee21a1490ef2fac0551973c484a0fed4d4fcba8af971a352"
         },
         {
           "lexeme": "table the discussion",
           "meaning_es": "posponer el debate (US) / presentarlo (UK)",
           "example_en": "Let's table the pricing discussion until we see cohort data.",
+          "example_es": "Pospongamos el debate sobre precios hasta ver los datos de las cohortes.",
           "tts_sha256": "aa41b12bbc10845afe6b07fe30d8ae88d73523785e5885586a6305f912b544a4"
         },
         {
           "lexeme": "circle back",
           "meaning_es": "retomar el tema más adelante",
           "example_en": "Let's circle back to headcount once Q3 numbers close.",
+          "example_es": "Retomemos el tema de la plantilla una vez que cierren las cifras del tercer trimestre.",
           "tts_sha256": "0ec3fcc74d39233451ae49e84236e52337d22b5d52f64a38a87957e3d7d80e64"
         },
         {
           "lexeme": "on the same page",
           "meaning_es": "completamente alineados",
           "example_en": "Before we invite the vendor, let's make sure we're on the same page.",
+          "example_es": "Antes de invitar al proveedor, asegurémonos de estar completamente alineados.",
           "tts_sha256": "b565aeb59dc3f6d0c8be7a269b4f809bc79928a724d617ac359b0f5da4235307"
         }
       ],
@@ -690,6 +727,7 @@
           "grammar_tag": "c1_pragmatic_understatement_decoding",
           "explanation_es": "En registro ejecutivo anglosajón, 'quite ambitious' es una alerta cortés para que ajustes alcance o demuestres mitigación.",
           "tts_text": "Six weeks for a full core rewrite is quite ambitious.",
+          "sentence_es": "Seis semanas para reescribir por completo el sistema central resulta bastante ambicioso.",
           "tts_sha256": "95ee552a39119a69e81e4dd2a2c5253f4d85ce3125ce54e68a481585d289cbd3",
           "canonical_answer": "She doubts six weeks is realistic and expects scope or timeline adjustments.",
           "accepted_answers": [
@@ -716,6 +754,7 @@
           "grammar_tag": "c1_idiom_circle_back",
           "explanation_es": "'Circle back to X' mantiene el foco de la reunión sin ignorar el punto planteado.",
           "tts_text": "Great question — let's circle back to international taxes once we lock the product tiers.",
+          "sentence_es": "Excelente pregunta: retomemos el tema de los impuestos internacionales una vez que cerremos los niveles de producto.",
           "tts_sha256": "2922ab89bda8735e775d4ba1f0ebc48c38f538b6dea28ac7cce31f6a83fde807",
           "canonical_answer": "circle",
           "accepted_answers": [
@@ -737,6 +776,7 @@
           "grammar_tag": "c1_transatlantic_pragmatics_table",
           "explanation_es": "En equipos mixtos EE. UU./Reino Unido es más seguro decir 'shelve / defer it' (posponer) o 'bring it forward' (tratar ahora).",
           "tts_text": "Let's defer this item until Friday so there's zero ambiguity.",
+          "sentence_es": "Pospongamos este punto hasta el viernes para que no haya ninguna ambigüedad.",
           "tts_sha256": "de93d3cfcf3c38aad816149490502e9d0e40557358b7b1939591586b8b4b28bb",
           "canonical_answer": "In the US it means postpone it, whereas in the UK it means discuss it now.",
           "accepted_answers": [
@@ -763,6 +803,7 @@
           "grammar_tag": "c1_idiom_on_the_same_page",
           "explanation_es": "'On the same page' evita malentendidos costosos antes de salir a hablar con clientes o inversores.",
           "tts_text": "Just to make sure we're all on the same page, phase one excludes hardware.",
+          "sentence_es": "Solo para asegurarnos de que todos estemos completamente alineados, la primera fase excluye el hardware.",
           "tts_sha256": "4e5780547e8bdd5979bb7799ade6a6138d958923aed368f952a206d25b4de9d3",
           "canonical_answer": "same page",
           "accepted_answers": [
@@ -784,6 +825,7 @@
           "grammar_tag": "c1_idiom_tough_sell",
           "explanation_es": "'Might be a tough sell' ('sería difícil de vender/convencer') comunica el mismo 'no funcionará' con elegancia total.",
           "tts_text": "That approach might be a tough sell with enterprise buyers.",
+          "sentence_es": "Ese enfoque podría ser difícil de vender ante compradores corporativos.",
           "tts_sha256": "db118ba21ad4c16181ad670ec187dcbc20b286b5080d91ea8cbd0b8619b2b43c",
           "canonical_answer": "That approach might be a tough sell with enterprise buyers.",
           "accepted_answers": [
@@ -806,6 +848,7 @@
           "grammar_tag": "c1_recall_tough_sell",
           "explanation_es": "'A tough sell' es conciso, idiomático y muy frecuente en comités comerciales.",
           "tts_text": "Raising prices without adding SSO will be a tough sell for existing accounts.",
+          "sentence_es": "Subir los precios sin añadir SSO será difícil de vender ante las cuentas existentes.",
           "tts_sha256": "e157a265271c8322cebd9123cde3297a9e50beb00be7029ebacc9cd2daff3092",
           "canonical_answer": "tough sell",
           "accepted_answers": [
@@ -828,6 +871,7 @@
           "grammar_tag": "c1_recall_defer",
           "explanation_es": "'Defer X until Y' es inequívoco tanto en Nueva York como en Londres.",
           "tts_text": "Let's defer the M&A discussion until Q4 audited figures arrive.",
+          "sentence_es": "Aplacemos el debate sobre fusiones y adquisiciones hasta que lleguen las cifras auditadas del cuarto trimestre.",
           "tts_sha256": "99057aa4ad6c404a70b54800ee1db0440dae4c321de64b553c6bdb4d5a96be41",
           "canonical_answer": "defer",
           "accepted_answers": [
@@ -857,24 +901,28 @@
           "lexeme": "What sets us apart is",
           "meaning_es": "Lo que nos diferencia es",
           "example_en": "What sets us apart is sub-second voice latency.",
+          "example_es": "Lo que nos diferencia es una latencia de voz inferior a un segundo.",
           "tts_sha256": "64c2fb4c9d389fa8178aee71a07db9acdb7c01b3f6afb93cabfe08681bf5386e"
         },
         {
           "lexeme": "The reason why ... is that",
           "meaning_es": "La razón por la que ... es que",
           "example_en": "The reason why churn fell is that onboarding now takes two minutes.",
+          "example_es": "La razón por la que cayó la tasa de cancelación es que la incorporación ahora toma dos minutos.",
           "tts_sha256": "2e434e213485d46afbdad206f8afc2c474b32e085f5efb0b55bdc437652f0ad2"
         },
         {
           "lexeme": "Faced with",
           "meaning_es": "Ante / Enfrentados a",
           "example_en": "Faced with rising inference costs, we implemented SHA-256 caching.",
+          "example_es": "Ante el aumento de los costos de inferencia, implementamos almacenamiento en caché con SHA-256.",
           "tts_sha256": "08806b7a99f227a97c0db705903f839ffbdfd3b48219073957e0408e8e55e42e"
         },
         {
           "lexeme": "Driven by",
           "meaning_es": "Impulsado por",
           "example_en": "Driven by enterprise demand, ARR grew 62% year over year.",
+          "example_es": "Impulsados por la demanda corporativa, los ingresos anuales recurrentes crecieron un 62% interanual.",
           "tts_sha256": "d6c47f3f7befa2f8f8ca2b19e41e81020b715e6e2318d8c50a6390b173ac2439"
         }
       ],
@@ -898,6 +946,7 @@
           "grammar_tag": "c1_reason_is_that_not_because",
           "explanation_es": "En redacción ejecutiva C1, 'The reason ... is that' es impecable; 'The reason is because' duplica innecesariamente la idea causal.",
           "tts_text": "The primary reason margins expanded is that we automated tier-one support.",
+          "sentence_es": "La razón principal por la que se ampliaron los márgenes es que automatizamos el soporte de primer nivel.",
           "tts_sha256": "4f985e20c93df87cdc2413ff004cb5d06d7b79dc044953f4566e9472709e9e89",
           "canonical_answer": "is that",
           "accepted_answers": [
@@ -924,6 +973,7 @@
           "grammar_tag": "c1_no_dangling_participle",
           "explanation_es": "¿Quién estuvo 'enfrentado a las reglas'? 'Our engineering team', no 'regional hosting' ni 'it'.",
           "tts_text": "Faced with stricter EU data rules, our engineering team deployed regional hosting in Frankfurt.",
+          "sentence_es": "Ante normativas de datos más estrictas en la UE, nuestro equipo de ingeniería desplegó alojamiento regional en Fráncfort.",
           "tts_sha256": "e9afc3f7367393bd9f5eb1afd85442210b0329e8097fcbf377743a889e06067e",
           "canonical_answer": "our engineering team deployed",
           "accepted_answers": [
@@ -950,6 +1000,7 @@
           "grammar_tag": "c1_what_cleft_focus",
           "explanation_es": "Abrir con 'What [verbo] is...' crea expectativa retórica y clava el mensaje principal al final.",
           "tts_text": "What really matters to CFOs right now is predictable payback under six months.",
+          "sentence_es": "Lo que realmente les importa hoy a los directores financieros es una recuperación predecible de la inversión en menos de seis meses.",
           "tts_sha256": "9653b785fb3e7a49ba7f4b71e09487047bf87453d1b781e35c108968839b8b82",
           "canonical_answer": "What",
           "accepted_answers": [
@@ -972,6 +1023,7 @@
           "grammar_tag": "c1_participle_condensation",
           "explanation_es": "'Driven by...' reduce 15 palabras flojas a un arranque digno de informe trimestral a accionistas.",
           "tts_text": "Driven by strong enterprise renewals, Q4 cash flow hit a record.",
+          "sentence_es": "Impulsado por sólidas renovaciones corporativas, el flujo de caja del cuarto trimestre marcó un récord.",
           "tts_sha256": "5d53f3ab40976593a5dc669fdebb77e2b00d7be3c6f127b6e661eb096340dfcc",
           "canonical_answer": "Driven by strong enterprise renewals, Q4 cash flow hit a record.",
           "accepted_answers": [
@@ -993,6 +1045,7 @@
           "grammar_tag": "c1_what_vs_which_cleft",
           "explanation_es": "'What' significa aquí 'aquello que' ('the thing that') y no necesita antecedente previo.",
           "tts_text": "Competitors sell raw dashboards; what sets LEFT Fluent apart is hidden mathematical precision.",
+          "sentence_es": "Los competidores venden paneles con datos en bruto; lo que diferencia a LEFT Fluent es su precisión matemática oculta.",
           "tts_sha256": "22d0a3ae593fb4ae8b9ceeb2e002c935608cd97f15e40002e9f27ff3d5142ff1",
           "canonical_answer": "what",
           "accepted_answers": [
@@ -1019,6 +1072,7 @@
           "grammar_tag": "c1_recall_sets_us_apart",
           "explanation_es": "'Set someone/something apart' es la forma más idiomática de expresar diferenciación competitiva.",
           "tts_text": "What sets us apart is zero-latency curriculum delivery.",
+          "sentence_es": "Lo que nos diferencia es la entrega curricular sin latencia.",
           "tts_sha256": "a498af7d739ef0a59ae5ae7de484aa2585737b0f71090096a025911f2dba8900",
           "canonical_answer": "apart",
           "accepted_answers": [
@@ -1040,6 +1094,7 @@
           "grammar_tag": "c1_recall_faced_with",
           "explanation_es": "'Faced with + desafío, [sujeto] + acción' abre narrativas de liderazgo con enorme fuerza.",
           "tts_text": "Faced with a two-week chip shortage, operations re-routed assembly to Monterrey.",
+          "sentence_es": "Ante una escasez de chips de dos semanas, el área de operaciones redirigió el ensamblaje a Monterrey.",
           "tts_sha256": "eb48e266f021d23afac03cda66c54de6713dc8c790d6fbcd00071b32f9318ee9",
           "canonical_answer": "Faced",
           "accepted_answers": [
@@ -1068,24 +1123,28 @@
           "lexeme": "albeit",
           "meaning_es": "aunque / si bien (con adjetivo o frase corta)",
           "example_en": "Growth remained positive, albeit at a more moderate pace.",
+          "example_es": "El crecimiento se mantuvo en terreno positivo, si bien a un ritmo más moderado.",
           "tts_sha256": "bca4a6557d8630c6261966f8042b4dfd2e959d46e5b32a932719e9ba277d0f1f"
         },
         {
           "lexeme": "by the same token",
           "meaning_es": "por esa misma lógica / igualmente",
           "example_en": "AI speeds up drafting; by the same token, review standards must rise.",
+          "example_es": "La IA acelera la redacción; por esa misma lógica, los estándares de revisión deben elevarse.",
           "tts_sha256": "f5cc1a70d239248fafcabe0ff46a9323d684ac7af054c2aaefbc44a234aad2d5"
         },
         {
           "lexeme": "stem from",
           "meaning_es": "originarse en / derivar de",
           "example_en": "Most support escalations stem from unclear permissions.",
+          "example_es": "La mayoría de los escalamientos de soporte se originan en permisos poco claros.",
           "tts_sha256": "0a725ffeb29e624800305a5bffb518877aa37f1d4f51264860ef8e289429fb04"
         },
         {
           "lexeme": "actionable",
           "meaning_es": "accionable / ejecutable en la práctica",
           "example_en": "Keep board recommendations concise and immediately actionable.",
+          "example_es": "Haz que las recomendaciones para el directorio sean concisas y ejecutables de inmediato.",
           "tts_sha256": "8f00511e81cb448cb4c8bdcf0015c8d2f44b4e545682f477ab4edd7ae75c82f6"
         }
       ],
@@ -1109,6 +1168,7 @@
           "grammar_tag": "c1_concise_concession_albeit",
           "explanation_es": "'Albeit' conecta directamente un matiz adjetival o preposicional ('albeit on a modest sample') con máxima economía verbal.",
           "tts_text": "The Frankfurt pilot delivered positive unit economics, albeit on a modest initial sample.",
+          "sentence_es": "El piloto de Fráncfort arrojó una economía unitaria positiva, si bien sobre una muestra inicial modesta.",
           "tts_sha256": "fddf451291654b1fee4dad4cf400d2ee189f919b8bec7cc2b434d5d66949c05a",
           "canonical_answer": "albeit",
           "accepted_answers": [
@@ -1135,6 +1195,7 @@
           "grammar_tag": "c1_symmetric_logic_by_the_same_token",
           "explanation_es": "'By the same token' eleva el razonamiento mostrando las dos caras lógicas de una misma decisión.",
           "tts_text": "Decentralized teams ship features faster; by the same token, they require clearer architectural guardrails.",
+          "sentence_es": "Los equipos descentralizados entregan funcionalidades más rápido; por esa misma lógica, requieren directrices arquitectónicas más claras.",
           "tts_sha256": "102de229da8595dd497fb1131f70d804ebf0348419aa0f0e3e141cbd71274bbf",
           "canonical_answer": "by the same token,",
           "accepted_answers": [
@@ -1161,6 +1222,7 @@
           "grammar_tag": "c1_causal_verb_stem_from",
           "explanation_es": "'Stem from' ('tener su raíz en') supera con creces al repetitivo 'come from' en análisis escritos.",
           "tts_text": "Nearly 70% of billing disputes stem from manual invoice edits.",
+          "sentence_es": "Casi el 70% de las disputas de facturación tienen su origen en ediciones manuales de facturas.",
           "tts_sha256": "57b7984fe9840f585a90a1abfadec37ada8a4e1abd5b317d64bc92bffd954257",
           "canonical_answer": "stem",
           "accepted_answers": [
@@ -1183,6 +1245,7 @@
           "grammar_tag": "c1_clause_compression_albeit",
           "explanation_es": "Eliminar 'although it was' y usar ', albeit' limpia la prosa ejecutiva al instante.",
           "tts_text": "The rollout was successful, albeit slightly behind the original schedule.",
+          "sentence_es": "El despliegue fue exitoso, aunque con un leve retraso respecto al cronograma original.",
           "tts_sha256": "ca72ea188e9bb68c5fa561683789456030d43cce264e68f157cbceb26ecaad95",
           "canonical_answer": "The rollout was successful, albeit slightly behind the original schedule.",
           "accepted_answers": [
@@ -1205,6 +1268,7 @@
           "grammar_tag": "c1_collocation_actionable_recommendations",
           "explanation_es": "'Actionable' (que puede traducirse hoy mismo en acciones concretas) evita falsos amigos como 'realizable'.",
           "tts_text": "Below are three concrete, actionable recommendations to recover margin before year-end.",
+          "sentence_es": "A continuación se presentan tres recomendaciones concretas y accionables para recuperar margen antes de fin de año.",
           "tts_sha256": "67a3f5913af537566ac3f850317fec84cf3cc08f6d168be255090dcadd3e1af7",
           "canonical_answer": "concrete, actionable",
           "accepted_answers": [
@@ -1231,6 +1295,7 @@
           "grammar_tag": "c1_recall_albeit",
           "explanation_es": "Pronunciación clave: /ˌɔːlˈbiːɪt/ ('all-BEE-it').",
           "tts_text": "Net retention improved in Q2, albeit at a slower clip than in North America.",
+          "sentence_es": "La retención neta mejoró en el segundo trimestre, si bien a un ritmo menor que en Norteamérica.",
           "tts_sha256": "2d647484eebdae2b0974c0f0f382f024b50643d6a725182166b582bd9905d5c8",
           "canonical_answer": "albeit",
           "accepted_answers": [
@@ -1252,6 +1317,7 @@
           "grammar_tag": "c1_recall_by_the_same_token",
           "explanation_es": "Expresión invariable de cohesión argumentativa C1: 'by the same token'.",
           "tts_text": "Transparency builds trust with investors; by the same token, it sharpens internal discipline.",
+          "sentence_es": "La transparencia genera confianza ante los inversores; por esa misma razón, refuerza la disciplina interna.",
           "tts_sha256": "f615644bf0f200d5494f2968b1eb9fce8de4cea2cc22f00c2e4cb9c32c4424c9",
           "canonical_answer": "token",
           "accepted_answers": [

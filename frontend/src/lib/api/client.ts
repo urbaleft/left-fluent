@@ -182,34 +182,86 @@ export async function completePracticeSession(
   );
 }
 
+export type AudioSpeed = "normal" | "slow";
+
+let activeAudioElement: HTMLAudioElement | null = null;
+let cloudTtsUnavailable = false;
+
 export async function playTtsAudio(
   sha256Hash: string,
   fallbackText: string,
+  speed: AudioSpeed = "normal",
 ): Promise<void> {
   if (typeof window === "undefined") {
     return;
   }
 
-  try {
-    const res = await fetch(`${API_BASE_URL}/api/v1/tts/${sha256Hash}`);
-    if (res.ok) {
-      const blob = await res.blob();
-      const objectUrl = URL.createObjectURL(blob);
-      const audio = new Audio(objectUrl);
-      audio.setAttribute("playsinline", "true");
-      audio.onended = () => URL.revokeObjectURL(objectUrl);
-      await audio.play();
-      return;
+  if (activeAudioElement) {
+    activeAudioElement.pause();
+    activeAudioElement = null;
+  }
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+
+  const targetPlaybackRate = speed === "slow" ? 0.68 : 1.0;
+
+  if (
+    !cloudTtsUnavailable &&
+    /^[0-9a-f]{64}$/i.test(sha256Hash) &&
+    !/^0+$/.test(sha256Hash)
+  ) {
+    try {
+      const res = await fetch(`${API_BASE_URL}/api/v1/tts/${sha256Hash}`);
+      if (res.ok) {
+        const blob = await res.blob();
+        const objectUrl = URL.createObjectURL(blob);
+        const audio = new Audio(objectUrl) as HTMLAudioElement & {
+          preservesPitch?: boolean;
+          webkitPreservesPitch?: boolean;
+          mozPreservesPitch?: boolean;
+        };
+        audio.setAttribute("playsinline", "true");
+        audio.preservesPitch = true;
+        audio.webkitPreservesPitch = true;
+        audio.mozPreservesPitch = true;
+        audio.defaultPlaybackRate = targetPlaybackRate;
+        audio.playbackRate = targetPlaybackRate;
+        activeAudioElement = audio;
+        audio.onended = () => {
+          URL.revokeObjectURL(objectUrl);
+          if (activeAudioElement === audio) {
+            activeAudioElement = null;
+          }
+        };
+        await audio.play();
+        audio.playbackRate = targetPlaybackRate;
+        return;
+      }
+      if (res.status === 503 || res.status === 403 || res.status === 500) {
+        cloudTtsUnavailable = true;
+      }
+    } catch {
+      // Graceful fallback to browser speech synthesis
     }
-  } catch {
-    // Graceful fallback to browser speech synthesis when running offline preview
   }
 
   if ("speechSynthesis" in window) {
-    window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(fallbackText);
     utterance.lang = "en-US";
-    utterance.rate = 0.96;
+    utterance.rate = speed === "slow" ? 0.62 : 0.92;
+    const voices = window.speechSynthesis.getVoices();
+    const preferredVoice =
+      voices.find(
+        (v) =>
+          v.lang === "en-US" &&
+          /Samantha|Google US English|Natural/i.test(v.name),
+      ) ??
+      voices.find((v) => v.lang.startsWith("en-US")) ??
+      voices.find((v) => v.lang.startsWith("en"));
+    if (preferredVoice) {
+      utterance.voice = preferredVoice;
+    }
     window.speechSynthesis.speak(utterance);
   }
 }

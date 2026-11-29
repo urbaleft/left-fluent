@@ -31,10 +31,17 @@ def test_all_curriculum_json_batches_validate_strictly_across_a1_to_c2() -> None
         assert len(level_nodes) >= 6, f"Expected >=6 nodes for {level}, got {len(level_nodes)}"
         for node in level_nodes:
             assert len(node.exercises) >= 6
+            for g in node.glossary:
+                assert len(g.example_es.strip()) >= 6, (
+                    f"{node.node_slug} glossary '{g.lexeme}' missing example_es"
+                )
             for ex in node.exercises:
                 assert len(ex.explanation_es) <= 220
                 assert ex.explanation_es.count("\n") <= 1
                 assert len(ex.tts_sha256) == 64
+                assert len(ex.sentence_es.strip()) >= 6, (
+                    f"{node.node_slug} exercise '{ex.item_id}' missing sentence_es"
+                )
 
         if level in ("B1", "B2", "C1", "C2"):
             for node in level_nodes:

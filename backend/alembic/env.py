@@ -18,6 +18,8 @@ if config.config_file_name is not None:
     fileConfig(config.config_file_name)
 
 db_url = os.environ.get("DATABASE_URL")
+if not db_url and os.environ.get("RENDER"):
+    db_url = "sqlite+aiosqlite:////tmp/left_fluent.db"
 normalized_db_url = normalize_database_url(db_url) if db_url else ""
 if normalized_db_url:
     # Escape '%' for ConfigParser interpolation safety

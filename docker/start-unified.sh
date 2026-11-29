@@ -2,6 +2,10 @@
 set -euo pipefail
 
 export PORT="${PORT:-10000}"
+export DATABASE_URL="${DATABASE_URL:-AUTO_CLOUD_SQLITE}"
+if [[ -z "${JWT_SECRET:-}" ]]; then
+  export JWT_SECRET="$(python -c 'import secrets; print(secrets.token_hex(32))')"
+fi
 
 echo "[LEFT Fluent Unified] Running database migrations (alembic upgrade head)..."
 cd /app/backend

@@ -26,6 +26,10 @@ def normalize_database_url(raw_value: str) -> str:
     ):
         cleaned = cleaned[1:-1].strip()
 
+    upper = cleaned.upper()
+    if upper in ("AUTO", "AUTO_SQLITE", "AUTO_CLOUD_SQLITE") or upper.startswith("PEGA_AQUI"):
+        return "sqlite+aiosqlite:////tmp/left_fluent.db"
+
     if not cleaned or cleaned.startswith("sqlite"):
         return cleaned
 

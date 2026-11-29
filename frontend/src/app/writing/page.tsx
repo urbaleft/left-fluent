@@ -333,7 +333,7 @@ export default function ProgressiveWritingStudioPage() {
               {result.high_value_expressions.length > 0 && (
                 <div className="space-y-2">
                   <p className="text-xs font-semibold text-slate-300">
-                    Expresiones de Alto Valor (1 clic para tu mazo FSRS):
+                    Frases recomendadas (toca para guardarlas en tu repaso):
                   </p>
                   {result.high_value_expressions.map((expr) => {
                     const isSaved = savedKeys.includes(expr.lexeme);
@@ -373,12 +373,12 @@ export default function ProgressiveWritingStudioPage() {
                           {isSaved ? (
                             <>
                               <Check className="w-3.5 h-3.5" />
-                              <span>En FSRS</span>
+                              <span>Guardada</span>
                             </>
                           ) : (
                             <>
                               <BookmarkPlus className="w-3.5 h-3.5" />
-                              <span>Guardar FSRS</span>
+                              <span>Guardar frase</span>
                             </>
                           )}
                         </button>

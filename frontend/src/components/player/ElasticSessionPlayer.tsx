@@ -41,11 +41,11 @@ interface FeedbackState {
 }
 
 const EXERCISE_BADGE_LABELS: Record<CurriculumExercise["exercise_type"], string> = {
-  contextual_choice: "Decisión en Contexto Real",
-  sentence_bridge: "Puente de Conectores",
-  listening_cloze: "Listening Cloze (TTS SHA-256)",
-  guided_rewrite: "Reescritura Natural",
-  active_recall_typing: "Producción Activa (Recall)",
+  contextual_choice: "Elige la respuesta correcta",
+  sentence_bridge: "Completa la frase",
+  listening_cloze: "Escucha y escribe lo que oyes",
+  guided_rewrite: "Escríbelo de forma natural",
+  active_recall_typing: "Escribe en inglés",
 };
 
 export default function ElasticSessionPlayer({
@@ -369,14 +369,12 @@ export default function ElasticSessionPlayer({
           <div className="space-y-1.5">
             <p className="text-xs uppercase tracking-wider text-fluent-emerald font-semibold">
               {completedSessionSummary.mode === "early_exit_1m"
-                ? "Cierre Limpio en 1 Minuto Guardado"
-                : "Sesión Elástica Completada"}
+                ? "Práctica de 1 Minuto Guardada"
+                : "¡Lección Completada!"}
             </p>
             <h2 className="text-2xl font-bold text-white">{node.title}</h2>
             <p className="text-sm text-slate-300">
-              Todo tu progreso FSRS, vectores CEFR y registro en{" "}
-              <code className="text-fluent-emerald">session_logs</code> quedó
-              sincronizado sin fricción.
+              ¡Excelente trabajo! Todo tu avance de hoy quedó guardado en tu cuenta.
             </p>
           </div>
 
@@ -642,9 +640,9 @@ export default function ElasticSessionPlayer({
                     <span className="text-sm font-bold text-white">
                       {feedback.isCorrect
                         ? feedback.verifiedModality === "written"
-                          ? "Exacto · Producción Escrita Verificada en FSRS"
-                          : "Correcto · Reconocimiento Consolidado en FSRS"
-                        : "Ajuste Quirúrgico Registrado en Error Ledger"}
+                          ? "¡Excelente! Lo escribiste perfecto"
+                          : "¡Muy bien! Respuesta correcta"
+                        : "Casi — mira cómo se dice y lo repasaremos pronto"}
                     </span>
                   </div>
                 </div>

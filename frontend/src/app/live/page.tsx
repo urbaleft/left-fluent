@@ -27,18 +27,18 @@ const MODE_META: ReadonlyArray<{
 }> = [
   {
     id: "roleplay_mission",
-    title: "Roleplay · 3 Misiones",
-    desc: "Escenario realista con 3 objetivos verificados en vivo.",
+    title: "Situación Real Guiada",
+    desc: "Practica una conversación cotidiana cumpliendo 3 objetivos sencillos.",
   },
   {
     id: "shadow_fluency",
-    title: "Shadow Fluency",
-    desc: "Cero interrupciones verbales; tarjetas silenciosas discretas.",
+    title: "Hablar Libre sin Interrupciones",
+    desc: "Conversa fluido; las sugerencias aparecen escritas abajo sin cortarte.",
   },
   {
     id: "pronunciation_coach",
-    title: "Pronunciation & Linking",
-    desc: "Ritmo nativo, contracciones habladas y entonación ejecutiva.",
+    title: "Mejorar mi Pronunciación",
+    desc: "Practica cómo suenan y se unen las palabras al hablar.",
   },
 ];
 
@@ -49,23 +49,23 @@ export default function LiveConversationalCabinPage() {
   const [muted, setMuted] = useState<boolean>(false);
   const [micRms, setMicRms] = useState<number>(0);
   const [scenarioTitle, setScenarioTitle] = useState<string>(
-    "Negociación de Alcance con VP de Producto",
+    "Conversación Práctica Guiada",
   );
   const [missions, setMissions] = useState<string[]>([
-    "Validar la urgencia comercial sin prometer una fecha irreal",
-    "Usar al menos una expresión pendiente de tu mazo FSRS",
-    "Cerrar proponiendo una entrega escalonada verificable",
+    "Saludar en inglés con naturalidad",
+    "Responder una pregunta sencilla con tus palabras",
+    "Cerrar la conversación dando las gracias",
   ]);
   const [completedMissions, setCompletedMissions] = useState<number[]>([]);
   const [pendingLexemes, setPendingLexemes] = useState<string[]>([
-    "having said that",
-    "trade-off",
-    "on track",
+    "nice to meet you",
+    "could you help me",
+    "thank you",
   ]);
   const [verifiedLexemes, setVerifiedLexemes] = useState<string[]>([]);
   const [silentCards, setSilentCards] = useState<SilentFeedbackCardEvent[]>([]);
   const [tutorLine, setTutorLine] = useState<string>(
-    "Pulsa 'Iniciar Llamada Live' para desbloquear WebAudio 16kHz PCM y comenzar.",
+    "Toca el botón verde «Iniciar Conversación por Voz», acepta el permiso del micrófono y di «Hello!» para empezar.",
   );
   const [quickText, setQuickText] = useState<string>("");
 
@@ -215,7 +215,7 @@ export default function LiveConversationalCabinPage() {
               }`}
             />
             <span className="text-xs font-semibold text-white">
-              Cabina Conversacional Live · PCM 16kHz / 24kHz
+              Profesor de Voz en Vivo
             </span>
           </div>
 
@@ -228,7 +228,7 @@ export default function LiveConversationalCabinPage() {
                 : "bg-obsidian-850 border-obsidian-700 text-slate-300"
             }`}
           >
-            Manos Libres iPhone
+            Modo Manos Libres
           </button>
         </div>
       </header>
@@ -286,7 +286,7 @@ export default function LiveConversationalCabinPage() {
               “{tutorLine}”
             </p>
 
-            {/* Pending FSRS Spoken Lexemes */}
+            {/* Target Spoken Phrases */}
             <div className="flex flex-wrap justify-center gap-2">
               {pendingLexemes.map((lex) => {
                 const done = verifiedLexemes.includes(lex);
@@ -299,7 +299,7 @@ export default function LiveConversationalCabinPage() {
                         : "bg-obsidian-900 border-obsidian-700 text-slate-300"
                     }`}
                   >
-                    {done ? `✓ ${lex} (Spoken Verified)` : `Objetivo: ${lex}`}
+                    {done ? `✓ ¡Dicho!: ${lex}` : `Frase útil: ${lex}`}
                   </span>
                 );
               })}
@@ -314,7 +314,7 @@ export default function LiveConversationalCabinPage() {
                   className="flex-1 min-h-[54px] rounded-2xl bg-fluent-emerald text-obsidian-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-fluent-emerald/20"
                 >
                   <PhoneCall className="w-4 h-4" />
-                  <span>Iniciar Llamada Live</span>
+                  <span>Iniciar Conversación por Voz</span>
                 </button>
               ) : (
                 <>
@@ -332,7 +332,7 @@ export default function LiveConversationalCabinPage() {
                     ) : (
                       <Mic className="w-4 h-4 text-fluent-emerald" />
                     )}
-                    <span>{muted ? "Mic Silenciado" : "Escuchando 16kHz"}</span>
+                    <span>{muted ? "Micrófono Silenciado" : "Te estoy escuchando..."}</span>
                   </button>
 
                   <button

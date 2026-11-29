@@ -132,3 +132,43 @@ def test_neon_database_url_auto_normalization_and_same_host_ws() -> None:
         request_host="left-fluent.onrender.com",
     )
 
+
+async def test_private_invite_code_blocks_unauthorized_registration(
+    api_client: AsyncClient,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from app.core import config as config_mod
+
+    monkeypatch.setenv("ACCESS_INVITE_CODE", "LEFT2026")
+    config_mod.get_settings.cache_clear()
+    try:
+        policy_resp = await api_client.get("/api/v1/auth/access-policy")
+        assert policy_resp.status_code == 200
+        assert policy_resp.json()["invite_code_required"] is True
+
+        blocked = await api_client.post(
+            "/api/v1/auth/register",
+            json={
+                "email": "intruso@example.com",
+                "password": "PasswordSegura123",
+                "display_name": "Intruso",
+                "invite_code": "WRONG",
+            },
+        )
+        assert blocked.status_code == 403
+
+        allowed = await api_client.post(
+            "/api/v1/auth/register",
+            json={
+                "email": "autorizado@example.com",
+                "password": "PasswordSegura123",
+                "display_name": "Usuario Autorizado",
+                "invite_code": "LEFT2026",
+            },
+        )
+        assert allowed.status_code == 201
+    finally:
+        monkeypatch.delenv("ACCESS_INVITE_CODE", raising=False)
+        config_mod.get_settings.cache_clear()
+
+

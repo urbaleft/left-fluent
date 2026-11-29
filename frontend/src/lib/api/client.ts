@@ -23,6 +23,8 @@ export function getStoredToken(): string | null {
   return window.localStorage.getItem(TOKEN_STORAGE_KEY);
 }
 
+export const AUTH_CHANGE_EVENT = "left-fluent-auth-change";
+
 export function setStoredToken(token: string | null): void {
   if (typeof window === "undefined") {
     return;
@@ -32,6 +34,7 @@ export function setStoredToken(token: string | null): void {
   } else {
     window.localStorage.setItem(TOKEN_STORAGE_KEY, token);
   }
+  window.dispatchEvent(new Event(AUTH_CHANGE_EVENT));
 }
 
 async function apiFetch<T>(
@@ -66,11 +69,21 @@ async function apiFetch<T>(
   return (await response.json()) as T;
 }
 
+export async function fetchAccessPolicy(): Promise<{
+  invite_code_required: boolean;
+}> {
+  return apiFetch<{ invite_code_required: boolean }>(
+    "/api/v1/auth/access-policy",
+    { method: "GET" },
+  );
+}
+
 export async function registerAccount(input: {
   email: string;
   password: string;
   display_name: string;
   daily_goal_minutes?: number;
+  invite_code?: string;
 }): Promise<AuthTokenResponse> {
   return apiFetch<AuthTokenResponse>("/api/v1/auth/register", {
     method: "POST",
@@ -482,76 +495,75 @@ export function buildPreviewSessionPlan(targetMinutes: number): SessionPlanRespo
       {
         block_order: 1,
         block_type: "error_rescue",
-        title_es: "Rescate Quirúrgico de Errores y Memoria FSRS",
+        title_es: "Paso 1: Repaso rápido de tus frases anteriores",
         allocated_seconds: secs[0],
         target_skill: "grammar",
         missions_es: [],
         items: [
           {
-            item_key: "err_depend_on_preposition",
-            zone: "friction_i_plus_1",
-            target_modality: "spoken",
-            prompt_en: "The Q3 timeline depends heavily on API readiness.",
+            item_key: "a1_boarding_pass_polite",
+            zone: "consolidated",
+            target_modality: "passive",
+            prompt_en: "Could you show me your boarding pass and passport, please?",
             explanation_es:
-              "En inglés siempre es 'depend on' (jamás el calco 'depend of').",
-            cefr_level: "B2",
+              "Así te piden la tarjeta de embarque y el pasaporte en el aeropuerto.",
+            cefr_level: "A1",
           },
         ],
       },
       {
         block_order: 2,
         block_type: "curriculum_input",
-        title_es: "Input Estructurado 0 ms: Negociación de alcance y contrapropuestas",
+        title_es: "Paso 2: Lección del día — Aeropuerto y puerta de embarque",
         allocated_seconds: secs[1],
-        target_skill: "speaking",
-        node_slug: "b2-speaking-scope-negotiation-03",
+        target_skill: "listening",
+        node_slug: "a1-travel-airport-boarding-01",
         missions_es: [],
         items: [
           {
-            item_key: "b2_align_where_coming_from",
+            item_key: "a1_carry_on_bag",
             zone: "consolidated",
             target_modality: "passive",
-            prompt_en: "I completely see where you're coming from on customer urgency.",
+            prompt_en: "This carry-on bag fits in the overhead bin.",
             explanation_es:
-              "Valida la perspectiva del interlocutor antes de negociar alcance.",
-            cefr_level: "B2",
+              "'Carry-on bag' es tu equipaje de mano que va contigo arriba.",
+            cefr_level: "A1",
           },
           {
-            item_key: "b2_having_said_that_pivot",
+            item_key: "a1_gate_change",
             zone: "friction_i_plus_1",
             target_modality: "spoken",
-            prompt_en:
-              "The prototype looks promising; having said that, latency is still above target.",
+            prompt_en: "There was a last-minute gate change to B14.",
             explanation_es:
-              "'Having said that' pivota con elegancia hacia una restricción técnica real.",
-            cefr_level: "B2",
+              "'Gate change' significa que cambiaron la puerta de salida de tu vuelo.",
+            cefr_level: "A1",
           },
         ],
       },
       {
         block_order: 3,
         block_type: "live_conversation",
-        title_es: "Conversación Viva con 3 Misiones Autoverificables",
+        title_es: "Paso 3: Conversación guiada en voz alta",
         allocated_seconds: secs[2],
         target_skill: "speaking",
-        node_slug: "b2-speaking-scope-negotiation-03",
+        node_slug: "a1-travel-airport-boarding-01",
         conversational_mode: "roleplay_3_missions",
         missions_es: [
-          "Validar la urgencia comercial sin prometer una fecha irreal",
-          "Introducir una restricción real usando 'Having said that'",
-          "Cerrar acordando un entregable parcial verificable este viernes",
+          "Saludar con calma y entregar tu pasaporte",
+          "Preguntar cuál es tu puerta de embarque",
+          "Dar las gracias y despedirte con naturalidad",
         ],
         items: [],
       },
       {
         block_order: 4,
         block_type: "focused_writing",
-        title_es: "Reto Escrito Focalizado (Evaluación en 3 Capas)",
+        title_es: "Paso 4: Práctica corta de escritura",
         allocated_seconds: secs[3],
         target_skill: "writing",
-        node_slug: "b2-speaking-scope-negotiation-03",
+        node_slug: "a1-travel-airport-boarding-01",
         writing_prompt_en:
-          "Draft an 85-word reply to a regional director explaining what your team can ship this sprint and what moves to phase two.",
+          "Write 2 or 3 simple sentences telling a friend what city you are flying to and how long your layover is.",
         missions_es: [],
         items: [],
       },

@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
+import AuthGate from "@/components/auth/AuthGate";
 import InstallBanner from "@/components/pwa/InstallBanner";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "LEFT Fluent — Adaptive Cloud English Mastery (A1–C2)",
+  title: "LEFT Fluent — Tu Academia Privada de Inglés",
   description:
-    "Plataforma adaptativa multiusuario 100% Cloud para dominio progresivo de inglés (A1 a C2) con FSRS, sesiones elásticas y Complejidad Oculta.",
+    "Aprende y practica inglés paso a paso desde cero hasta nivel avanzado con lecciones guiadas, conversación por voz y corrección de textos.",
   applicationName: "LEFT Fluent",
   manifest: "/manifest.json",
   appleWebApp: {
@@ -47,7 +48,7 @@ export default function RootLayout({
     <html lang="es" className="dark">
       <body className="min-h-dvh bg-obsidian-900 text-slate-100 antialiased selection:bg-fluent-emerald/30 selection:text-white">
         <InstallBanner />
-        {children}
+        <AuthGate>{children}</AuthGate>
       </body>
     </html>
   );

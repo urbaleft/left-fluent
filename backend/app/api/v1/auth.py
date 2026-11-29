@@ -1,5 +1,6 @@
 """Authentication endpoints: `/api/v1/auth/register` and `/api/v1/auth/login`."""
 
+import hmac
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, status
@@ -7,11 +8,13 @@ from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
+from app.core.config import Settings, get_settings
 from app.core.database import get_db
 from app.core.rate_limit import rate_limit_auth
 from app.core.security import create_access_token, hash_password, verify_password
 from app.models.entities import SkillVector, User
 from app.schemas.api import (
+    AccessPolicyResponse,
     AuthTokenResponse,
     LoginRequest,
     RegisterRequest,
@@ -26,6 +29,16 @@ router = APIRouter(
 )
 
 
+@router.get("/access-policy", response_model=AccessPolicyResponse)
+async def get_access_policy(
+    cfg: Annotated[Settings, Depends(get_settings)],
+) -> AccessPolicyResponse:
+    """Return whether private invitation code is required to register new accounts."""
+    return AccessPolicyResponse(
+        invite_code_required=bool(cfg.ACCESS_INVITE_CODE.strip()),
+    )
+
+
 @router.post(
     "/register",
     response_model=AuthTokenResponse,
@@ -34,8 +47,18 @@ router = APIRouter(
 async def register_user(
     payload: RegisterRequest,
     db: Annotated[AsyncSession, Depends(get_db)],
+    cfg: Annotated[Settings, Depends(get_settings)],
 ) -> AuthTokenResponse:
     """Create a new user account and atomically initialize their 5-axis `skill_vectors` row."""
+    required_code = cfg.ACCESS_INVITE_CODE.strip()
+    if required_code and not hmac.compare_digest(
+        payload.invite_code.strip(), required_code
+    ):
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Código de acceso privado incorrecto.",
+        )
+
     normalized_email = payload.email.strip().lower()
     existing = (
         await db.execute(select(User).where(User.email == normalized_email))
@@ -43,7 +66,7 @@ async def register_user(
     if existing is not None:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
-            detail="An account with this email already exists.",
+            detail="Ya existe una cuenta registrada con este correo.",
         )
 
     user = User(

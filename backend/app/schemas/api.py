@@ -27,6 +27,12 @@ class HealthResponse(BaseModel):
     checks: dict[str, bool]
 
 
+class AccessPolicyResponse(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    invite_code_required: bool
+
+
 class RegisterRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -35,6 +41,7 @@ class RegisterRequest(BaseModel):
     display_name: str = Field(..., min_length=2, max_length=120)
     native_lang: str = Field(default="es", min_length=2, max_length=10)
     daily_goal_minutes: int = Field(default=10, ge=5, le=60)
+    invite_code: str = Field(default="", max_length=64)
 
     @field_validator("display_name")
     @classmethod

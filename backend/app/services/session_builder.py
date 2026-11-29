@@ -254,7 +254,7 @@ async def build_elastic_session_plan(
                 SessionBlockOut(
                     block_order=1,
                     block_type="consolidation_sprint",
-                    title_es="Cierre Limpio en 1 Minuto (Consolidación sin Penalización)",
+                    title_es="Práctica Rápida de 1 Minuto",
                     allocated_seconds=60,
                     target_skill=weakest_skill,
                     node_slug=selected_node.node_slug,
@@ -299,7 +299,7 @@ async def build_elastic_session_plan(
         SessionBlockOut(
             block_order=1,
             block_type="error_rescue",
-            title_es="Rescate Quirúrgico de Errores y Memoria FSRS",
+            title_es="Paso 1: Repaso rápido de tus frases anteriores",
             allocated_seconds=allocations["error_rescue"],
             target_skill="grammar",
             items=b1_items,
@@ -307,7 +307,7 @@ async def build_elastic_session_plan(
         SessionBlockOut(
             block_order=2,
             block_type="curriculum_input",
-            title_es=f"Input Estructurado 0 ms: {selected_node.title}",
+            title_es=f"Paso 2: Lección del día — {selected_node.title}",
             allocated_seconds=allocations["curriculum_input"],
             target_skill=selected_node.skill_focus,
             node_slug=selected_node.node_slug,
@@ -316,7 +316,7 @@ async def build_elastic_session_plan(
         SessionBlockOut(
             block_order=3,
             block_type="live_conversation",
-            title_es="Conversación Viva con 3 Misiones Autoverificables",
+            title_es="Paso 3: Conversación guiada en voz alta",
             allocated_seconds=allocations["live_conversation"],
             target_skill="speaking",
             node_slug=selected_node.node_slug,
@@ -327,7 +327,7 @@ async def build_elastic_session_plan(
         SessionBlockOut(
             block_order=4,
             block_type="focused_writing",
-            title_es="Reto Escrito Focalizado (Evaluación en 3 Capas)",
+            title_es="Paso 4: Práctica corta de escritura",
             allocated_seconds=allocations["focused_writing"],
             target_skill="writing",
             node_slug=selected_node.node_slug,

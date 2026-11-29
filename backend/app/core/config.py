@@ -113,6 +113,7 @@ class Settings(BaseSettings):
     JWT_SECRET: str = Field(..., min_length=16)
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60 * 24 * 7  # 7 days
+    ACCESS_INVITE_CODE: str = ""
 
     # 3. Exclusive google-genai SDK configuration (NEVER hardcode model names)
     GEMINI_API_KEY: str = Field(..., min_length=8)

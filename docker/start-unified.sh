@@ -3,6 +3,7 @@ set -euo pipefail
 
 export PORT="${PORT:-10000}"
 export DATABASE_URL="${DATABASE_URL:-AUTO_CLOUD_SQLITE}"
+export ACCESS_INVITE_CODE="${ACCESS_INVITE_CODE:-LEFT2026}"
 if [[ -z "${JWT_SECRET:-}" ]]; then
   export JWT_SECRET="$(python -c 'import secrets; print(secrets.token_hex(32))')"
 fi

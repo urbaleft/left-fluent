@@ -139,7 +139,9 @@ class TTSCacheService:
         ):
             return _generate_dev_cue_wav()
 
-        client = genai.Client(api_key=api_key)
+        from app.ai.client import build_genai_client
+
+        client = build_genai_client(api_key)
         config = types.GenerateContentConfig(
             response_modalities=["AUDIO"],
         )

@@ -30,6 +30,14 @@ def compute_tts_sha256_key(
     return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
+def build_genai_client(api_key: str) -> genai.Client:
+    """Instantiate official google-genai Client supporting both AIza* and AQ.* (Vertex Express) keys."""
+    cleaned = api_key.strip()
+    if cleaned.startswith("AQ."):
+        return genai.Client(vertexai=True, api_key=cleaned)
+    return genai.Client(api_key=cleaned)
+
+
 class GeminiGateway:
     """Safe, typed gateway around `google.genai.Client`."""
 
@@ -41,7 +49,7 @@ class GeminiGateway:
     def client(self) -> genai.Client:
         """Lazily instantiate the official google-genai client."""
         if self._client is None:
-            self._client = genai.Client(api_key=self._settings.GEMINI_API_KEY)
+            self._client = build_genai_client(self._settings.GEMINI_API_KEY)
         return self._client
 
     @property

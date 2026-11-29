@@ -179,7 +179,9 @@ async def live_voice_websocket(
             )
             return
 
-        genai_client = genai.Client(api_key=settings.GEMINI_API_KEY)
+        from app.ai.client import build_genai_client
+
+        genai_client = build_genai_client(settings.GEMINI_API_KEY)
         live_config = types.LiveConnectConfig(
             response_modalities=["AUDIO"],
             system_instruction=types.Content(

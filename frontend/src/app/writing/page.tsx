@@ -27,28 +27,28 @@ const SUGGESTED_CONNECTORS = [
 
 const PROMPTS_BY_BAND = [
   {
-    band: "B1/B2",
+    band: "Libre (Cualquier frase)",
     prompt:
-      "Draft an 85-word email to a regional director explaining what your team can ship this sprint, why custom reporting moves to phase two, and how you will keep them updated.",
+      "Escribe abajo cualquier frase, mensaje o correo que quieras revisar o pasar al inglés (incluso puedes mezclar palabras en español si no te sabes alguna).",
   },
   {
-    band: "C1",
+    band: "Cotidiano / Trabajo",
     prompt:
-      "Write a 110-word executive briefing evaluating a vendor proposal: acknowledge its speed advantages while recommending a staged security pilot first.",
+      "Escribe un mensaje corto avisando a un compañero o cliente que llegarás 15 minutos tarde o proponiendo cambiar la hora de una llamada.",
   },
   {
-    band: "C2",
+    band: "Avanzado (C1/C2)",
     prompt:
-      "Compose a 120-word board memo recommending pausing an acquisition target until regulatory clarity improves, maintaining diplomatic precision.",
+      "Escribe un párrafo evaluando una propuesta comercial: reconoce sus ventajas y sugiere hacer primero una prueba corta.",
   },
 ] as const;
 
 export default function ProgressiveWritingStudioPage() {
-  const [selectedPromptIdx, setSelectedPromptIdx] = useState<number>(1);
+  const [selectedPromptIdx, setSelectedPromptIdx] = useState<number>(0);
   const [draft, setDraft] = useState<string>("");
   const [activeLayer, setActiveLayer] = useState<
     "direct_fix" | "native_rewrite" | "c1_upgrade"
-  >("c1_upgrade");
+  >("native_rewrite");
   const [result, setResult] = useState<WritingEvaluation | null>(null);
   const [savedKeys, setSavedKeys] = useState<string[]>([]);
   const [isEvaluating, setIsEvaluating] = useState<boolean>(false);
@@ -66,7 +66,7 @@ export default function ProgressiveWritingStudioPage() {
   }, [draft]);
 
   const handleEvaluate = async () => {
-    if (draft.trim().length < 10 || isEvaluating) {
+    if (draft.trim().length < 3 || isEvaluating) {
       return;
     }
     setIsEvaluating(true);

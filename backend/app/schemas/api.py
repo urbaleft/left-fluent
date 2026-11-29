@@ -33,6 +33,12 @@ class AccessPolicyResponse(BaseModel):
     invite_code_required: bool
 
 
+class QuickAccessRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    access_code: str = Field(..., min_length=1, max_length=64)
+
+
 class RegisterRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 

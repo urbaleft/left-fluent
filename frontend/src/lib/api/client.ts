@@ -78,6 +78,15 @@ export async function fetchAccessPolicy(): Promise<{
   );
 }
 
+export async function quickAccessLogin(
+  accessCode: string,
+): Promise<AuthTokenResponse> {
+  return apiFetch<AuthTokenResponse>("/api/v1/auth/quick-access", {
+    method: "POST",
+    body: JSON.stringify({ access_code: accessCode }),
+  });
+}
+
 export async function registerAccount(input: {
   email: string;
   password: string;

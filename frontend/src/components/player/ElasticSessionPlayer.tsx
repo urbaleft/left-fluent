@@ -65,6 +65,10 @@ export default function ElasticSessionPlayer({
     return node.exercises;
   });
   const [currentIndex, setCurrentIndex] = useState<number>(0);
+  const [showStudyCards, setShowStudyCards] = useState<boolean>(
+    () => node.glossary.length > 0 && initialMode !== "early_exit_1m",
+  );
+  const [studyIndex, setStudyIndex] = useState<number>(0);
   const [selectedOptionIdx, setSelectedOptionIdx] = useState<number | null>(null);
   const [typedAnswer, setTypedAnswer] = useState<string>("");
   const [feedback, setFeedback] = useState<FeedbackState | null>(null);
@@ -125,6 +129,9 @@ export default function ElasticSessionPlayer({
 
   // Auto-play TTS on listening_cloze arrival & focus text input on typing cards
   useEffect(() => {
+    if (showStudyCards) {
+      return;
+    }
     cardShownAtRef.current = Date.now();
     if (!currentExercise) {
       return;
@@ -137,7 +144,7 @@ export default function ElasticSessionPlayer({
         textInputRef.current?.focus();
       }, 40);
     }
-  }, [currentExercise, isChoiceType]);
+  }, [currentExercise, isChoiceType, showStudyCards]);
 
   const handleReplayAudio = useCallback(() => {
     if (!currentExercise) {
@@ -413,6 +420,96 @@ export default function ElasticSessionPlayer({
     );
   }
 
+  const activeStudyItem = showStudyCards ? node.glossary[studyIndex] : undefined;
+  if (showStudyCards && activeStudyItem) {
+    const isLastCard = studyIndex + 1 >= node.glossary.length;
+    return (
+      <div className="min-h-dvh flex flex-col bg-obsidian-900 text-slate-100">
+        <header className="sticky top-0 z-30 bg-obsidian-950/95 border-b border-obsidian-800 pt-safe pl-safe pr-safe">
+          <div className="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+            <button
+              type="button"
+              onClick={() => onExit(latestSkillVector)}
+              className="min-h-[42px] px-3 rounded-xl bg-obsidian-850 hover:bg-obsidian-800 border border-obsidian-700 text-slate-200 flex items-center gap-1.5 text-xs font-semibold"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              <span>Volver</span>
+            </button>
+
+            <span className="text-xs font-semibold text-fluent-emerald">
+              Frase {studyIndex + 1} de {node.glossary.length}
+            </span>
+
+            <button
+              type="button"
+              onClick={() => setShowStudyCards(false)}
+              className="min-h-[42px] px-3 rounded-xl bg-obsidian-850 hover:bg-obsidian-800 border border-obsidian-700 text-slate-300 text-xs"
+            >
+              Ir a preguntas →
+            </button>
+          </div>
+        </header>
+
+        <main className="flex-1 flex items-center justify-center p-4 pb-10">
+          <div className="w-full max-w-lg rounded-3xl bg-obsidian-850 border border-obsidian-700 p-6 sm:p-8 shadow-2xl space-y-6 text-center">
+            <p className="text-xs font-semibold uppercase tracking-wide text-indigo-300">
+              Primero escucha y aprende esta frase
+            </p>
+
+            <div className="space-y-2 py-2">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+                {activeStudyItem.lexeme}
+              </h2>
+              <p className="text-lg sm:text-xl font-semibold text-fluent-emerald">
+                Significa: «{activeStudyItem.meaning_es}»
+              </p>
+            </div>
+
+            <div className="rounded-2xl bg-obsidian-900 border border-obsidian-800 p-4 space-y-1 text-left">
+              <p className="text-xs text-slate-400">Ejemplo en una frase real:</p>
+              <p className="text-base font-medium text-white leading-relaxed">
+                “{activeStudyItem.example_en}”
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onClick={() =>
+                void playTtsAudio(
+                  activeStudyItem.tts_sha256,
+                  activeStudyItem.example_en,
+                )
+              }
+              className="w-full min-h-[54px] rounded-2xl bg-obsidian-900 hover:bg-obsidian-800 border border-fluent-emerald/50 text-fluent-emerald font-bold text-base flex items-center justify-center gap-2.5 transition"
+            >
+              <Volume2 className="w-5 h-5" />
+              <span>Escuchar cómo suena en inglés</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                if (isLastCard) {
+                  setShowStudyCards(false);
+                } else {
+                  setStudyIndex((i) => i + 1);
+                }
+              }}
+              className="w-full min-h-[56px] rounded-2xl bg-fluent-emerald text-obsidian-950 font-bold text-base flex items-center justify-center gap-2 shadow-lg shadow-fluent-emerald/25 hover:brightness-110 transition"
+            >
+              <span>
+                {isLastCard
+                  ? "¡Ya las vi! Empezar a practicar"
+                  : "Siguiente frase"}
+              </span>
+              <ArrowRight className="w-5 h-5" />
+            </button>
+          </div>
+        </main>
+      </div>
+    );
+  }
+
   if (!currentExercise) {
     return null;
   }
@@ -423,9 +520,6 @@ export default function ElasticSessionPlayer({
 
   return (
     <div className="min-h-dvh flex flex-col bg-obsidian-900 text-slate-100">
-      {/* =====================================================================
-          BARRA SUPERIOR ELÁSTICA (Temporizador Suave + Progreso + Cierre 1 Min)
-         ===================================================================== */}
       <header className="sticky top-0 z-30 bg-obsidian-950/95 backdrop-blur-md border-b border-obsidian-800 pt-safe pl-safe pr-safe">
         <div className="max-w-7xl mx-auto px-4 py-3 space-y-2.5">
           <div className="flex items-center justify-between gap-2">
@@ -433,10 +527,10 @@ export default function ElasticSessionPlayer({
               <button
                 type="button"
                 onClick={() => onExit(latestSkillVector)}
-                className="min-h-[40px] px-2.5 rounded-xl bg-obsidian-850 hover:bg-obsidian-800 border border-obsidian-700 text-slate-300 flex items-center gap-1.5 text-xs"
+                className="min-h-[40px] px-3 rounded-xl bg-obsidian-850 hover:bg-obsidian-800 border border-obsidian-700 text-slate-200 flex items-center gap-1.5 text-xs font-semibold"
               >
                 <ArrowLeft className="w-4 h-4" />
-                <span className="hidden sm:inline">Tablero</span>
+                <span>Volver</span>
               </button>
 
               <span className="px-2.5 py-1 rounded-lg bg-fluent-indigo/20 border border-fluent-indigo/40 text-indigo-300 text-xs font-semibold">
@@ -593,31 +687,32 @@ export default function ElasticSessionPlayer({
 
             {/* Direct Typing Input (`listening_cloze`, `guided_rewrite`, `active_recall_typing`) */}
             {!isChoiceType && (
-              <div className="space-y-2">
+              <div className="space-y-2.5">
                 <input
                   ref={textInputRef}
                   type="text"
                   disabled={feedback !== null}
                   value={typedAnswer}
                   onChange={(e) => setTypedAnswer(e.target.value)}
-                  placeholder={
-                    currentExercise.exercise_type === "guided_rewrite"
-                      ? "Escribe la oración natural completa en inglés..."
-                      : "Escribe la expresión exacta en inglés..."
-                  }
+                  placeholder="Escribe aquí en inglés..."
                   autoCapitalize="none"
                   autoCorrect="off"
                   spellCheck={false}
                   className="w-full min-h-[54px] px-4 rounded-2xl bg-obsidian-900 border border-obsidian-700 text-base text-white placeholder:text-slate-500 focus:outline-none focus:border-fluent-emerald"
                 />
-                <p className="text-[11px] text-slate-400">
-                  Foco léxico:{" "}
-                  <span className="text-slate-300 font-mono">
-                    {currentExercise.grammar_tag}
-                  </span>{" "}
-                  · Pulsa <kbd className="px-1 rounded bg-obsidian-800">Enter</kbd>{" "}
-                  para validar.
-                </p>
+                {feedback === null &&
+                  currentExercise.accepted_answers &&
+                  currentExercise.accepted_answers.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setTypedAnswer(currentExercise.accepted_answers?.[0] ?? "")
+                      }
+                      className="text-xs font-medium text-indigo-300 hover:text-white underline underline-offset-4"
+                    >
+                      💡 ¿No sabes cómo se escribe? Toca aquí para ver la respuesta
+                    </button>
+                  )}
               </div>
             )}
 

@@ -167,6 +167,19 @@ async def test_private_invite_code_blocks_unauthorized_registration(
             },
         )
         assert allowed.status_code == 201
+
+        bad_pin = await api_client.post(
+            "/api/v1/auth/quick-access",
+            json={"access_code": "0000"},
+        )
+        assert bad_pin.status_code == 401
+
+        good_pin = await api_client.post(
+            "/api/v1/auth/quick-access",
+            json={"access_code": "LEFT2026"},
+        )
+        assert good_pin.status_code == 200
+        assert "access_token" in good_pin.json()
     finally:
         monkeypatch.delenv("ACCESS_INVITE_CODE", raising=False)
         config_mod.get_settings.cache_clear()
